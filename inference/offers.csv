@@ -179,7 +179,7 @@ coreweave-deepseek-v4-1-flash-1214,coreweave,DeepSeek V4.1 Flash 1214,0.15,0.6,0
 direct-venice-deepseek-v4-1-flash-1214,venice,DeepSeek V4.1 Flash 1214,0.15,0.6,0.0075,0.2625,1000,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 digitalocean-deepseek-v4-1-flash-1214,digitalocean,DeepSeek V4.1 Flash 1214,0.15,0.6,0.003,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 parasail-gpt-oss-120b,parasail,gpt-oss-120b,0.1,0.75,0.055,0.2625,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-direct-greenpt-mistral-small-3-2-24b-instruct-2506,greenpt,Mistral Small 3.2 24b instruct 2506,0.2135,0.4271,,0.2669,128,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-small-3-2-24b-instruct-2506/
+direct-greenpt-mistral-small-3-2-24b-instruct-2506,greenpt,Mistral Small 3.2 24B Instruct 2506,0.2135,0.4271,,0.2669,128,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-small-3-2-24b-instruct-2506/
 direct-trusted-router-minimax-m3-1-flash,trusted-router,MiniMax M3.1 Flash,0.1583,0.633,0.0158,0.277,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
 modal-gemma-4-31b-it,modal,Gemma 4 31B IT,0.34,0.1,0.1,0.28,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
 sail-research-glm-5-3-flash,sail-research,GLM 5.3 Flash,0.175,0.625,0.0225,0.2875,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
@@ -431,7 +431,7 @@ direct-eden-ai-kimi-k3-1-pro,eden-ai,Kimi K3.1 Pro,1.837,9.611,0.184,3.7805,1049
 deepinfra-kimi-k3-1-pro,deepinfra,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 digitalocean-kimi-k3-1-pro,digitalocean,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 akashml-kimi-k3-1-pro,akashml,Kimi K3.1 Pro,1.75,10,0.18,3.8125,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-greenpt-mistral-medium-3-5-128b,greenpt,Mistral Medium 3.5 128b,1.9219,9.6093,,3.8438,180,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-medium-3-5-128b/
+direct-greenpt-mistral-medium-3-5-128b,greenpt,Mistral Medium 3.5 128B,1.9219,9.6093,,3.8438,180,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-medium-3-5-128b/
 modal-kimi-k3-1-pro,modal,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 together-kimi-k3-1-pro,together,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-novita-kimi-k3-1-pro,novita,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
@@ -465,10 +465,10 @@ direct-sambanova-glm-5-3,sambanova,GLM 5.3,2.8,8.8,0.14,4.3,1049,,unspecified,20
 sail-research-kimi-k3,sail-research,Kimi K3,0.345,16.58,0.1725,4.4037,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
 alibaba-cloud-kimi-k3-1-pro,alibaba-cloud,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 azure-kimi-k3-1-pro,azure,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-greenpt-kimi-k2-6,greenpt,Kimi K.6,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-6/
-direct-greenpt-kimi-k2-7-code,greenpt,Kimi K.7 Code,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-7-code/
-direct-greenpt-kimi-k3,greenpt,Kimi K,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-greenpt-kimi-k3-1-pro,greenpt,Kimi K.1 Pro,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-greenpt-kimi-k2-6,greenpt,Kimi K2.6,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-6/
+direct-greenpt-kimi-k2-7-code,greenpt,Kimi K2.7 Code,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-7-code/
+direct-greenpt-kimi-k3,greenpt,Kimi K3,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-greenpt-kimi-k3-1-pro,greenpt,Kimi K3.1 Pro,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-inference-net-kimi-k3,inference-net,Kimi K3,1.18,15,0.118,4.635,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
 digitalocean-kimi-k3,digitalocean,Kimi K3,2.55,12.95,0.255,5.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
 direct-morph-kimi-k3,morph,Kimi K3,2.5,14,0.29,5.375,1049,fp8,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
