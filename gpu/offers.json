@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-28",
   "source": "https://offers.ninja/gpu/",
-  "count": 570,
+  "count": 554,
   "records": [
     {
       "id": "salad-rtx-3080-10gb-lowest",
@@ -709,22 +709,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/salad/"
     },
     {
-      "id": "gpufind-lium-3090",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX 3090 24GB",
-      "gpu": "RTX 3090 24GB",
-      "vramGb": 24,
-      "usdPerHour": 0.14,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "salad-rtx-4070-ti-super-16gb-low",
       "provider": "salad",
       "providerName": "Salad",
@@ -787,22 +771,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://omegagradient.com/compute.html",
       "offersNinjaUrl": "https://offers.ninja/provider/omegagradient/"
-    },
-    {
-      "id": "gpufind-lium-a4000",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX A4000 16GB",
-      "gpu": "RTX A4000 16GB",
-      "vramGb": 16,
-      "usdPerHour": 0.14,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "salad-rtx-5090-laptop-24gb-low",
@@ -1333,22 +1301,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/salad/"
     },
     {
-      "id": "gpufind-lium-a4500",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX A4500 20GB",
-      "gpu": "RTX A4500 20GB",
-      "vramGb": 20,
-      "usdPerHour": 0.18,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "salad-rtx-4070-ti-super-16gb-medium",
       "provider": "salad",
       "providerName": "Salad",
@@ -1877,22 +1829,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/salad/"
     },
     {
-      "id": "gpufind-lium-pro-4000-blackwell",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX PRO 4000 Blackwell 24GB",
-      "gpu": "RTX PRO 4000 Blackwell 24GB",
-      "vramGb": 24,
-      "usdPerHour": 0.26,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "salad-rtx-5080-16gb-medium",
       "provider": "salad",
       "providerName": "Salad",
@@ -2003,22 +1939,6 @@
       "verifiedAt": "2026-12-24",
       "sourceUrl": "https://omegagradient.com/compute.html",
       "offersNinjaUrl": "https://offers.ninja/provider/omegagradient/"
-    },
-    {
-      "id": "gpufind-lium-rtx-4090",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX 4090 24GB",
-      "gpu": "RTX 4090 24GB",
-      "vramGb": 24,
-      "usdPerHour": 0.3,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "gpufind-gpuhub-4080-super",
@@ -2147,22 +2067,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://salad.com/pricing/",
       "offersNinjaUrl": "https://offers.ninja/provider/salad/"
-    },
-    {
-      "id": "gpufind-lium-l40",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA L40 48GB",
-      "gpu": "L40 48GB",
-      "vramGb": 48,
-      "usdPerHour": 0.33,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-11-24",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "gpufind-vastai-l4",
@@ -2373,38 +2277,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/omegagradient/"
     },
     {
-      "id": "gpufind-lium-l40s",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA L40S 48GB",
-      "gpu": "L40S 48GB",
-      "vramGb": 48,
-      "usdPerHour": 0.38,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
-      "id": "gpufind-lium-rtx-5090",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX 5090 32GB",
-      "gpu": "RTX 5090 32GB",
-      "vramGb": 32,
-      "usdPerHour": 0.38,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "gpufind-packetai-rtx-4090",
       "provider": "packetai",
       "providerName": "packet.ai",
@@ -2499,38 +2371,6 @@
       "verifiedAt": "2026-12-20",
       "sourceUrl": "https://gpu.ai/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/gpuai/"
-    },
-    {
-      "id": "gpufind-lium-rtx-a6000",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX A6000 48GB",
-      "gpu": "RTX A6000 48GB",
-      "vramGb": 48,
-      "usdPerHour": 0.42,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
-      "id": "gpufind-lium-pro-4500-blackwell",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX PRO 4500 Blackwell 32GB",
-      "gpu": "RTX PRO 4500 Blackwell 32GB",
-      "vramGb": 32,
-      "usdPerHour": 0.42,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "gpufind-aws-t4",
@@ -3299,22 +3139,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://cerebrium.ai/",
       "offersNinjaUrl": "https://offers.ninja/provider/cerebrium/"
-    },
-    {
-      "id": "gpufind-lium-6000-ada",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX 6000 Ada 48GB",
-      "gpu": "RTX 6000 Ada 48GB",
-      "vramGb": 48,
-      "usdPerHour": 0.6,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "salad-rtx-5090-32gb-high",
@@ -5061,22 +4885,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/lambda/"
     },
     {
-      "id": "gpufind-lium-rtx-pro-6000",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA RTX PRO 6000 Blackwell 96GB",
-      "gpu": "RTX PRO 6000 Blackwell 96GB",
-      "vramGb": 96,
-      "usdPerHour": 1.29,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "gpufind-gpuhub-a800",
       "provider": "gpuhub",
       "providerName": "GPUhub",
@@ -5123,22 +4931,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://packet.ai/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/packetai/"
-    },
-    {
-      "id": "gpufind-lium-a100",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA A100 SXM4 80GB",
-      "gpu": "A100 SXM4 80GB",
-      "vramGb": 80,
-      "usdPerHour": 1.3,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "gpufind-cyfutureai-l40s",
@@ -6629,22 +6421,6 @@
       "offersNinjaUrl": "https://offers.ninja/provider/digitalocean/"
     },
     {
-      "id": "gpufind-lium-h100",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA H100 SXM5 80GB",
-      "gpu": "H100 SXM5 80GB",
-      "vramGb": 80,
-      "usdPerHour": 2.6,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
-    },
-    {
       "id": "gpufind-runcrate-a40",
       "provider": "runcrate",
       "providerName": "Runcrate",
@@ -7171,22 +6947,6 @@
       "verifiedAt": "2026-12-27",
       "sourceUrl": "https://www.daytona.io/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/daytona/"
-    },
-    {
-      "id": "gpufind-lium-h200",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA H200 NVL 141GB",
-      "gpu": "H200 NVL 141GB",
-      "vramGb": 141,
-      "usdPerHour": 3.39,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "modal-rtxpro6000",
@@ -8195,22 +7955,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://www.together.ai/",
       "offersNinjaUrl": "https://offers.ninja/provider/together/"
-    },
-    {
-      "id": "gpufind-lium-b200",
-      "provider": "lium",
-      "providerName": "Lium",
-      "name": "NVIDIA B200 SXM6 180GB",
-      "gpu": "B200 SXM6 180GB",
-      "vramGb": 180,
-      "usdPerHour": 6,
-      "tier": "on-demand",
-      "billing": "second",
-      "preemptible": false,
-      "region": "global",
-      "verifiedAt": "2026-12-22",
-      "sourceUrl": "https://lium.io/",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "id": "gpufind-oci-mi300x",

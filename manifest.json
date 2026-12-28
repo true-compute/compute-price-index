@@ -3,9 +3,9 @@
   "generatedAt": "2026-12-28",
   "site": "https://offers.ninja",
   "counts": {
-    "providers": 226,
+    "providers": 225,
     "vps": 1845,
-    "gpu": 570,
+    "gpu": 554,
     "inferenceDeduplicated": 512,
     "inferenceRawRoutes": 723,
     "sandboxes": 56,

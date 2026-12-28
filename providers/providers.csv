@@ -55,7 +55,6 @@ vastai,Vast.ai,gpu,https://console.vast.ai/api/v0/bundles/,https://offers.ninja/
 gpuai,GPU.ai,gpu,https://gpu.ai/pricing,https://offers.ninja/provider/gpuai/
 omegagradient,Omega Gradient,gpu,https://omegagradient.com/api/market/catalog,https://offers.ninja/provider/omegagradient/
 runcrate,Runcrate,gpu,https://www.runcrate.ai/api/gpu-pricing,https://offers.ninja/provider/runcrate/
-lium,Lium,gpu,https://lium.io/pricing.json,https://offers.ninja/provider/lium/
 massedcompute,Massed Compute,gpu,https://vm.massedcompute.com/pricing,https://offers.ninja/provider/massedcompute/
 akash,Akash Network,gpu,https://console-api.akash.network/v1/gpu-prices,https://offers.ninja/provider/akash/
 openrelay,OpenRelay,gpu,https://api.openrelay.inc/v1/public/pricing,https://offers.ninja/provider/openrelay/

@@ -43,12 +43,10 @@ gpufind-vastai-5070,vastai,RTX 5070 12GB,12,0.13,on-demand,second,false,global,2
 gpufind-omegagradient-5060,omegagradient,RTX 5060 8GB,8,0.13,on-demand,second,false,global,2026-12-26,https://offers.ninja/provider/omegagradient/
 gpufind-omegagradient-4060-ti,omegagradient,RTX 4060 Ti 16GB,16,0.13,on-demand,second,false,global,2026-12-26,https://offers.ninja/provider/omegagradient/
 salad-rtx-4070-12gb-medium,salad,RTX 4070,12,0.133,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
-gpufind-lium-3090,lium,RTX 3090 24GB,24,0.14,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 salad-rtx-4070-ti-super-16gb-low,salad,RTX 4070 Ti Super,16,0.14,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 salad-rtx-3090-ti-24gb-low,salad,RTX 3090 Ti,24,0.14,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 salad-rtx-4060-ti-16gb-high,salad,RTX 4060 Ti,16,0.14,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/salad/
 gpufind-omegagradient-4070,omegagradient,RTX 4070 12GB,12,0.14,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/omegagradient/
-gpufind-lium-a4000,lium,RTX A4000 16GB,16,0.14,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 salad-rtx-5090-laptop-24gb-low,salad,RTX 5090 Laptop,24,0.145,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 gpufind-omegagradient-a4000,omegagradient,RTX A4000 16GB,16,0.15,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/omegagradient/
 salad-rtx-5080-16gb-lowest,salad,RTX 5080,16,0.15,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
@@ -82,7 +80,6 @@ gpufind-omegagradient-5060-ti,omegagradient,RTX 5060 Ti 16GB,16,0.18,on-demand,s
 gpufind-akash-v100,akash,Tesla V100 32GB,32,0.18,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/akash/
 gpufind-openrelay-3090,openrelay,RTX 3090 24GB,24,0.18,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/openrelay/
 salad-rtx-3090-ti-24gb-medium,salad,RTX 3090 Ti,24,0.18,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
-gpufind-lium-a4500,lium,RTX A4500 20GB,20,0.18,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 salad-rtx-4070-ti-super-16gb-medium,salad,RTX 4070 Ti Super,16,0.19,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 salad-rtx-5090-laptop-24gb-medium,salad,RTX 5090 Laptop,24,0.19,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 salad-rtx-3080-ti-12gb-high,salad,RTX 3080 Ti,12,0.195,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/salad/
@@ -116,7 +113,6 @@ salad-rtx-5090-32gb-lowest,salad,RTX 5090,32,0.25,on-demand,second,true,global,2
 gpufind-omegagradient-3090,omegagradient,RTX 3090 24GB,24,0.25,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/omegagradient/
 gpufind-akash-3090-ti,akash,RTX 3090 Ti 24GB,24,0.25,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/akash/
 salad-rtx-4090-24gb-low,salad,RTX 4090,24,0.253,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
-gpufind-lium-pro-4000-blackwell,lium,RTX PRO 4000 Blackwell 24GB,24,0.26,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 salad-rtx-5080-16gb-medium,salad,RTX 5080,16,0.263,on-demand,second,true,global,2026-12-28,https://offers.ninja/provider/salad/
 runpod-sec-rtxa5000,runpod,RTX A5000,24,0.27,secure,second,false,global,2026-12-28,https://offers.ninja/provider/runpod/
 gpufind-vastai-pro-4000-blackwell,vastai,RTX PRO 4000 Blackwell 24GB,24,0.27,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/vastai/
@@ -124,7 +120,6 @@ salad-rtx-5070-ti-16gb-high,salad,RTX 5070 Ti,16,0.27,on-demand,second,false,glo
 salad-rtx-4080-16gb-high,salad,RTX 4080,16,0.27,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/salad/
 gpufind-gpuai-a4500,gpuai,RTX A4500 20GB,20,0.29,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
 gpufind-omegagradient-4070-ti,omegagradient,RTX 4070 Ti 12GB,12,0.29,on-demand,second,false,global,2026-12-24,https://offers.ninja/provider/omegagradient/
-gpufind-lium-rtx-4090,lium,RTX 4090 24GB,24,0.3,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-gpuhub-4080-super,gpuhub,RTX 4080 Super 32GB,32,0.3,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/gpuhub/
 gpufind-omegagradient-4080,omegagradient,RTX 4080 16GB,16,0.3,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/omegagradient/
 gpufind-gpuai-rtx-4090,gpuai,RTX 4090 24GB,24,0.31,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
@@ -133,7 +128,6 @@ gpufind-akash-4000-ada,akash,RTX 4000 Ada 20GB,20,0.31,on-demand,second,false,gl
 gpufind-gpuai-a5000,gpuai,RTX A5000 24GB,24,0.32,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
 gpufind-swissgpu-4080,swissgpu,RTX 4080 16GB,16,0.32,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/swissgpu/
 salad-rtx-5080-16gb-high,salad,RTX 5080,16,0.32,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/salad/
-gpufind-lium-l40,lium,L40 48GB,48,0.33,on-demand,second,false,global,2026-11-24,https://offers.ninja/provider/lium/
 gpufind-vastai-l4,vastai,L4 24GB,24,0.33,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/vastai/
 runpod-com-rtx4090,runpod,RTX 4090,24,0.34,community,second,false,global,2026-11-24,https://offers.ninja/provider/runpod/
 gpufind-akash-rtx-4090,akash,RTX 4090 24GB,24,0.34,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/akash/
@@ -147,16 +141,12 @@ gpufind-vastai-pro-4500-blackwell,vastai,RTX PRO 4500 Blackwell 32GB,32,0.37,on-
 gpufind-gpuai-l4,gpuai,L4 24GB,24,0.37,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
 gpufind-hetzner-pro-4000-blackwell-sff,hetzner,RTX PRO 4000 Blackwell SFF 24GB,24,0.37,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/hetzner/
 gpufind-omegagradient-pro-4000-blackwell,omegagradient,RTX PRO 4000 Blackwell 24GB,24,0.37,on-demand,second,false,global,2026-12-24,https://offers.ninja/provider/omegagradient/
-gpufind-lium-l40s,lium,L40S 48GB,48,0.38,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
-gpufind-lium-rtx-5090,lium,RTX 5090 32GB,32,0.38,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-packetai-rtx-4090,packetai,RTX 4090 24GB,24,0.39,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/packetai/
 gpufind-swissgpu-3090,swissgpu,RTX 3090 24GB,24,0.4,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/swissgpu/
 gpufind-seeweb-l4,seeweb,L4 24GB,24,0.41,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/seeweb/
 gpufind-jarvislabs-a30,jarvislabs,A30 24GB,24,0.41,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/jarvislabs/
 gpufind-vastai-rtx-a6000,vastai,RTX A6000 48GB,48,0.42,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/vastai/
 gpufind-gpuai-pro-4500-blackwell,gpuai,RTX PRO 4500 Blackwell 32GB,32,0.42,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
-gpufind-lium-rtx-a6000,lium,RTX A6000 48GB,48,0.42,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
-gpufind-lium-pro-4500-blackwell,lium,RTX PRO 4500 Blackwell 32GB,32,0.42,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-aws-t4,aws,Tesla T4 16GB,16,0.42,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/aws/
 gpufind-gpuai-rtx-a6000,gpuai,RTX A6000 48GB,48,0.43,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
 gpufind-runcrate-rtx-4090,runcrate,RTX 4090 24GB,24,0.43,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/runcrate/
@@ -205,7 +195,6 @@ gpufind-swissgpu-rtx-5090,swissgpu,RTX 5090 32GB,32,0.58,on-demand,second,false,
 gpufind-sesterce-rtx-a6000,sesterce,RTX A6000 48GB,48,0.58,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/sesterce/
 runpod-sec-a40,runpod,A40,48,0.59,secure,second,false,global,2026-12-28,https://offers.ninja/provider/runpod/
 gpufind-cerebrium-t4,cerebrium,Tesla T4 16GB,16,0.59,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/cerebrium/
-gpufind-lium-6000-ada,lium,RTX 6000 Ada 48GB,48,0.6,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 salad-rtx-5090-32gb-high,salad,RTX 5090,32,0.6,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/salad/
 gpufind-openrelay-rtx-5090,openrelay,RTX 5090 32GB,32,0.61,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/openrelay/
 gpufind-vastai-6000-ada,vastai,RTX 6000 Ada 48GB,48,0.62,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/vastai/
@@ -315,11 +304,9 @@ gpufind-upcloud-l40s,upcloud,L40S 48GB,48,1.27,on-demand,second,false,global,202
 gpufind-runcrate-l40,runcrate,L40 48GB,48,1.28,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/runcrate/
 daytona-od-rtx5090,daytona,RTX 5090,32,1.29,on-demand,second,false,global,2026-12-27,https://offers.ninja/provider/daytona/
 lambda-1x-a10,lambda,A10,24,1.29,1x-node,minute,false,us,2026-12-28,https://offers.ninja/provider/lambda/
-gpufind-lium-rtx-pro-6000,lium,RTX PRO 6000 Blackwell 96GB,96,1.29,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-gpuhub-a800,gpuhub,A800 80GB,80,1.29,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/gpuhub/
 gpufind-civo-l40s,civo,L40S 48GB,48,1.29,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/civo/
 gpufind-packetai-a100,packetai,A100 80GB,80,1.29,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/packetai/
-gpufind-lium-a100,lium,A100 SXM4 80GB,80,1.3,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-cyfutureai-l40s,cyfutureai,L40S 48GB,48,1.31,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/cyfutureai/
 gpufind-vastai-rtx-pro-6000,vastai,RTX PRO 6000 Blackwell 96GB,96,1.34,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/vastai/
 gpufind-seeweb-rtx-pro-6000,seeweb,RTX PRO 6000 Blackwell 96GB,96,1.34,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/seeweb/
@@ -413,7 +400,6 @@ gpufind-sesterce-gh200,sesterce,GH200 96GB,96,2.52,on-demand,second,false,global
 gpufind-akash-h100,akash,H100 SXM5 80GB,80,2.56,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/akash/
 lambda-1x-gh200,lambda,GH200,96,2.59,1x-node,minute,false,us,2026-12-28,https://offers.ninja/provider/lambda/
 gpufind-digitalocean-mi300x,digitalocean,Instinct MI300X 192GB,192,2.59,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/digitalocean/
-gpufind-lium-h100,lium,H100 SXM5 80GB,80,2.6,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 gpufind-runcrate-a40,runcrate,A40 48GB,48,2.66,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/runcrate/
 gpufind-swissgpu-rtx-pro-6000,swissgpu,RTX PRO 6000 Blackwell 96GB,96,2.66,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/swissgpu/
 modal-a100-80,modal,"A100, 80 GB",80,2.689,serverless,second,false,us,2026-12-27,https://offers.ninja/provider/modal/
@@ -447,7 +433,6 @@ vultr-vcg-l40s-32c-375g-96vram,vultr,NVIDIA L40S,48,3.342,on-demand,hour,false,u
 gpufind-aws-rtx-pro-6000,aws,RTX PRO 6000 Blackwell 96GB,96,3.36,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/aws/
 latitude-g3-h100-small,latitude,H100 80GB,80,3.37,1x-node,hour,false,global,2026-12-28,https://offers.ninja/provider/latitude/
 daytona-od-rtxpro6000,daytona,RTX PRO 6000,96,3.39,on-demand,second,false,global,2026-12-27,https://offers.ninja/provider/daytona/
-gpufind-lium-h200,lium,H200 NVL 141GB,141,3.39,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/lium/
 modal-rtxpro6000,modal,RTX PRO 6000,96,3.391,serverless,second,false,us,2026-12-27,https://offers.ninja/provider/modal/
 gpufind-gpuai-h200,gpuai,H200 NVL 141GB,141,3.42,on-demand,second,false,global,2026-12-20,https://offers.ninja/provider/gpuai/
 gpufind-crusoe-mi300x,crusoe,Instinct MI300X 192GB,192,3.45,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/crusoe/
@@ -511,7 +496,6 @@ gpufind-verda-h100,verda,H100 SXM5 80GB,80,5.68,on-demand,second,false,global,20
 gpufind-beam-b200,beam,B200 SXM6 180GB,180,5.71,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/beam/
 runpod-com-b200,runpod,B200,180,5.98,community,second,false,global,2026-11-24,https://offers.ninja/provider/runpod/
 gpufind-together-h200,together,H200 SXM5 141GB,141,5.99,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/together/
-gpufind-lium-b200,lium,B200 SXM6 180GB,180,6,on-demand,second,false,global,2026-12-22,https://offers.ninja/provider/lium/
 gpufind-oci-mi300x,oci,Instinct MI300X 192GB,192,6,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/oci/
 gpufind-fal-h200,fal,H200 SXM5 141GB,141,6,on-demand,second,false,global,2026-12-28,https://offers.ninja/provider/fal/
 latitude-g4-rtx6kpro-large,latitude,RTX PRO 6000,96,6,8x-node,hour,false,global,2026-12-28,https://offers.ninja/provider/latitude/

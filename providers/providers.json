@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-28",
-  "count": 226,
+  "count": 225,
   "records": [
     {
       "slug": "hetzner",
@@ -523,15 +523,6 @@
       ],
       "url": "https://www.runcrate.ai/api/gpu-pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/runcrate/"
-    },
-    {
-      "slug": "lium",
-      "name": "Lium",
-      "categories": [
-        "gpu"
-      ],
-      "url": "https://lium.io/pricing.json",
-      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
     },
     {
       "slug": "massedcompute",
