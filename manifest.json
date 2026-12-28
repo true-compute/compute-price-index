@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28",
+  "site": "https://offers.ninja",
+  "counts": {
+    "providers": 226,
+    "vps": 1845,
+    "gpu": 570,
+    "inferenceDeduplicated": 512,
+    "inferenceRawRoutes": 723,
+    "sandboxes": 56,
+    "codingPlans": 70,
+    "freeCredits": 88
+  },
+  "benchmarks": {
+    "vpsMedianUsdPerGbRam": 2.38,
+    "vpsCheapestMonthlyUsd": 0.44,
+    "vpsCheapest4GbMonthlyUsd": 2.22,
+    "h100MinUsdHr": 1.6,
+    "h100MedianUsdHr": 3.46,
+    "h100MaxUsdHr": 6.98
+  },
+  "license": "CC-BY-4.0",
+  "attribution": "Cite offers.ninja (https://offers.ninja/) and the linked official provider source.",
+  "files": {
+    "vps": [
+      "vps/offers.csv",
+      "vps/offers.json",
+      "vps/price-index.csv",
+      "vps/price-index.json"
+    ],
+    "gpu": [
+      "gpu/offers.csv",
+      "gpu/offers.json"
+    ],
+    "inference": [
+      "inference/offers.csv",
+      "inference/offers.json"
+    ],
+    "sandboxes": [
+      "sandboxes/offers.csv",
+      "sandboxes/offers.json"
+    ],
+    "codingPlans": [
+      "coding-plans/offers.csv",
+      "coding-plans/offers.json"
+    ],
+    "freeCredits": [
+      "free-credits/offers.csv",
+      "free-credits/offers.json"
+    ],
+    "providers": [
+      "providers/providers.csv",
+      "providers/providers.json"
+    ]
+  }
+}

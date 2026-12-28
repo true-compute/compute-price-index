@@ -1,0 +1,1207 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28",
+  "source": "https://offers.ninja/free-credits/",
+  "count": 88,
+  "records": [
+    {
+      "id": "gemini-developer-api-free-tier",
+      "provider": "google",
+      "title": "Gemini Developer API free tier",
+      "areas": [
+        "ai-api"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/gemini-developer-api-free-tier/"
+    },
+    {
+      "id": "groqcloud-free-plan",
+      "provider": "groq",
+      "title": "GroqCloud Free Plan",
+      "areas": [
+        "ai-api"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://console.groq.com/docs/rate-limits",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/groqcloud-free-plan/"
+    },
+    {
+      "id": "cloudflare-workers-ai-free-allocation",
+      "provider": "cloudflare",
+      "title": "Workers AI daily free allocation",
+      "areas": [
+        "ai-api",
+        "coding-tools"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-workers-ai-free-allocation/"
+    },
+    {
+      "id": "cohere-trial-key",
+      "provider": "cohere",
+      "title": "Cohere trial key",
+      "areas": [
+        "ai-api"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://docs.cohere.com/docs/rate-limits",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cohere-trial-key/"
+    },
+    {
+      "id": "openrouter-free-models",
+      "provider": "openrouter",
+      "title": "OpenRouter :free models",
+      "areas": [
+        "ai-api"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://openrouter.ai/docs/api_reference/limits",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/openrouter-free-models/"
+    },
+    {
+      "id": "azure-for-students",
+      "provider": "azure",
+      "title": "$100 Azure for Students",
+      "areas": [
+        "cloud-platform",
+        "vps",
+        "coding-tools"
+      ],
+      "type": "student-benefit",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://azure.microsoft.com/en-us/free/students",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/azure-for-students/"
+    },
+    {
+      "id": "cloudflare-workers-free",
+      "provider": "cloudflare",
+      "title": "Workers Free plan",
+      "areas": [
+        "cloud-platform",
+        "coding-tools",
+        "serverless"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-workers-free/"
+    },
+    {
+      "id": "github-student-developer-pack",
+      "provider": "github",
+      "title": "GitHub Student Developer Pack",
+      "areas": [
+        "cloud-platform",
+        "coding-tools"
+      ],
+      "type": "student-benefit",
+      "cardRequired": "conditional",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://education.github.com/pack/offers",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/github-student-developer-pack/"
+    },
+    {
+      "id": "railway-free-and-trial",
+      "provider": "railway",
+      "title": "Railway Free plan",
+      "areas": [
+        "cloud-platform",
+        "coding-tools",
+        "databases",
+        "managed-postgres",
+        "managed-mysql",
+        "managed-redis"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://docs.railway.com/pricing/free-plan",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/railway-free-and-trial/"
+    },
+    {
+      "id": "render-free-web-services",
+      "provider": "render",
+      "title": "Render Free web services",
+      "areas": [
+        "cloud-platform",
+        "coding-tools"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://render.com/docs/free",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/render-free-web-services/"
+    },
+    {
+      "id": "supabase-free-plan",
+      "provider": "supabase",
+      "title": "Supabase Free plan",
+      "areas": [
+        "cloud-platform",
+        "coding-tools",
+        "databases",
+        "managed-postgres",
+        "object-storage"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://supabase.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/supabase-free-plan/"
+    },
+    {
+      "id": "github-codespaces-included-quota",
+      "provider": "github",
+      "title": "Codespaces personal included quota",
+      "areas": [
+        "cloud-platform",
+        "coding-tools"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-29",
+      "sourceUrl": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/github-codespaces-included-quota/"
+    },
+    {
+      "id": "neon-free-plan",
+      "provider": "neon",
+      "title": "Neon Free plan",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://neon.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/neon-free-plan/"
+    },
+    {
+      "id": "aiven-postgresql-free",
+      "provider": "aiven",
+      "title": "Free PostgreSQL",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://aiven.io/free-tier",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/aiven-postgresql-free/"
+    },
+    {
+      "id": "railway-free-databases",
+      "provider": "railway",
+      "title": "Databases on Railway Free",
+      "areas": [
+        "databases",
+        "managed-postgres",
+        "managed-mysql",
+        "managed-redis"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.railway.com/pricing/free-plan",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/railway-free-databases/"
+    },
+    {
+      "id": "upstash-redis-free",
+      "provider": "upstash",
+      "title": "Upstash Redis Free",
+      "areas": [
+        "databases",
+        "managed-redis",
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://upstash.com/docs/redis/overall/billing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/upstash-redis-free/"
+    },
+    {
+      "id": "redis-cloud-essentials-free",
+      "provider": "redis",
+      "title": "Redis Cloud Essentials Free",
+      "areas": [
+        "databases",
+        "managed-redis",
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://redis.io/docs/latest/operate/rc/subscriptions/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/redis-cloud-essentials-free/"
+    },
+    {
+      "id": "aiven-valkey-free",
+      "provider": "aiven",
+      "title": "Free Valkey",
+      "areas": [
+        "databases",
+        "managed-redis",
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://aiven.io/free-tier",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/aiven-valkey-free/"
+    },
+    {
+      "id": "render-key-value-free",
+      "provider": "render",
+      "title": "Render Key Value Free",
+      "areas": [
+        "databases",
+        "managed-redis"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://render.com/docs/free",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/render-key-value-free/"
+    },
+    {
+      "id": "backblaze-b2-free",
+      "provider": "backblaze",
+      "title": "B2 Cloud Storage free allowance",
+      "areas": [
+        "object-storage"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.backblaze.com/cloud-storage/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/backblaze-b2-free/"
+    },
+    {
+      "id": "fastly-object-storage-free",
+      "provider": "fastly",
+      "title": "Fastly Object Storage free allowance",
+      "areas": [
+        "object-storage"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.fastly.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/fastly-object-storage-free/"
+    },
+    {
+      "id": "vercel-hobby-plan",
+      "provider": "vercel",
+      "title": "Vercel Hobby plan",
+      "areas": [
+        "serverless"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://vercel.com/docs/plans/hobby",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/vercel-hobby-plan/"
+    },
+    {
+      "id": "netlify-free-plan",
+      "provider": "netlify",
+      "title": "Netlify Free plan",
+      "areas": [
+        "serverless"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.netlify.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/netlify-free-plan/"
+    },
+    {
+      "id": "sentry-developer-free",
+      "provider": "sentry",
+      "title": "Sentry Developer plan",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://sentry.io/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/sentry-developer-free/"
+    },
+    {
+      "id": "better-stack-free",
+      "provider": "betterstack",
+      "title": "Better Stack Free",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://betterstack.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/better-stack-free/"
+    },
+    {
+      "id": "grafana-cloud-free",
+      "provider": "grafana",
+      "title": "Grafana Cloud Free",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://grafana.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/grafana-cloud-free/"
+    },
+    {
+      "id": "uptimerobot-free",
+      "provider": "uptimerobot",
+      "title": "UptimeRobot Free",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://uptimerobot.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/uptimerobot-free/"
+    },
+    {
+      "id": "healthchecks-hobbyist",
+      "provider": "healthchecks",
+      "title": "Healthchecks Hobbyist",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://healthchecks.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/healthchecks-hobbyist/"
+    },
+    {
+      "id": "resend-free",
+      "provider": "resend",
+      "title": "Resend Free",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://resend.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/resend-free/"
+    },
+    {
+      "id": "postmark-free",
+      "provider": "postmark",
+      "title": "Postmark Free",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://postmarkapp.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/postmark-free/"
+    },
+    {
+      "id": "mailtrap-email-sending-free",
+      "provider": "mailtrap",
+      "title": "Mailtrap Email Sending Free",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://mailtrap.io/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/mailtrap-email-sending-free/"
+    },
+    {
+      "id": "mailgun-free",
+      "provider": "mailgun",
+      "title": "Mailgun Free",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.mailgun.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/mailgun-free/"
+    },
+    {
+      "id": "github-actions-free-allowance",
+      "provider": "github",
+      "title": "GitHub Actions included compute",
+      "areas": [
+        "ci-cd"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/github-actions-free-allowance/"
+    },
+    {
+      "id": "circleci-free",
+      "provider": "circleci",
+      "title": "CircleCI Free",
+      "areas": [
+        "ci-cd"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://circleci.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/circleci-free/"
+    },
+    {
+      "id": "buildkite-free",
+      "provider": "buildkite",
+      "title": "Buildkite Free",
+      "areas": [
+        "ci-cd"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://buildkite.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/buildkite-free/"
+    },
+    {
+      "id": "google-colab-free",
+      "provider": "google",
+      "title": "Google Colab free notebooks",
+      "areas": [
+        "gpu"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://research.google.com/colaboratory/faq.html",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/google-colab-free/"
+    },
+    {
+      "id": "kaggle-notebooks-free",
+      "provider": "kaggle",
+      "title": "Kaggle Notebooks free GPU and TPU",
+      "areas": [
+        "gpu"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.kaggle.com/docs/notebooks",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/kaggle-notebooks-free/"
+    },
+    {
+      "id": "huggingface-zerogpu-free",
+      "provider": "huggingface",
+      "title": "ZeroGPU free daily quota",
+      "areas": [
+        "gpu"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://huggingface.co/docs/hub/spaces-zerogpu",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/huggingface-zerogpu-free/"
+    },
+    {
+      "id": "e2b-hobby-credit",
+      "provider": "e2b",
+      "title": "E2B Hobby sandbox credit",
+      "areas": [
+        "sandboxes"
+      ],
+      "type": "signup-credit",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://e2b.dev/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/e2b-hobby-credit/"
+    },
+    {
+      "id": "daytona-free-trial",
+      "provider": "daytona",
+      "title": "Daytona free compute trial",
+      "areas": [
+        "sandboxes"
+      ],
+      "type": "free-trial",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.daytona.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/daytona-free-trial/"
+    },
+    {
+      "id": "browserbase-free",
+      "provider": "browserbase",
+      "title": "Browserbase Free",
+      "areas": [
+        "sandboxes"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.browserbase.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/browserbase-free/"
+    },
+    {
+      "id": "browserless-free",
+      "provider": "browserless",
+      "title": "Browserless Free",
+      "areas": [
+        "sandboxes"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.browserless.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/browserless-free/"
+    },
+    {
+      "id": "cloudflare-browser-run-free",
+      "provider": "cloudflare",
+      "title": "Browser Run free allowance",
+      "areas": [
+        "sandboxes"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://developers.cloudflare.com/browser-run/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-browser-run-free/"
+    },
+    {
+      "id": "cloudflare-dns-free",
+      "provider": "cloudflare",
+      "title": "Cloudflare DNS Free",
+      "areas": [
+        "domains"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.cloudflare.com/dns/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-dns-free/"
+    },
+    {
+      "id": "hurricane-electric-free-dns",
+      "provider": "hurricane-electric",
+      "title": "Hurricane Electric Free DNS",
+      "areas": [
+        "domains"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://dns.he.net/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/hurricane-electric-free-dns/"
+    },
+    {
+      "id": "namecom-student-domain",
+      "provider": "namecom",
+      "title": "Student Pack free domain",
+      "areas": [
+        "domains"
+      ],
+      "type": "student-benefit",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://education.github.com/pack?tag=Domains",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/namecom-student-domain/"
+    },
+    {
+      "id": "namecheap-student-me-domain",
+      "provider": "namecheap",
+      "title": "Student Pack .me domain",
+      "areas": [
+        "domains"
+      ],
+      "type": "student-benefit",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://education.github.com/pack?tag=Domains",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/namecheap-student-me-domain/"
+    },
+    {
+      "id": "tech-student-domain",
+      "provider": "tech",
+      "title": "Student Pack .TECH domain",
+      "areas": [
+        "domains"
+      ],
+      "type": "student-benefit",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://education.github.com/pack?tag=Domains",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/tech-student-domain/"
+    },
+    {
+      "id": "mongodb-atlas-free-tier",
+      "provider": "mongodb",
+      "title": "MongoDB Atlas Free (M0)",
+      "areas": [
+        "databases",
+        "document-databases",
+        "vector-search",
+        "search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.mongodb.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/mongodb-atlas-free-tier/"
+    },
+    {
+      "id": "firebase-firestore-spark",
+      "provider": "firebase",
+      "title": "Cloud Firestore Spark free quota",
+      "areas": [
+        "databases",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://firebase.google.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/firebase-firestore-spark/"
+    },
+    {
+      "id": "appwrite-cloud-free",
+      "provider": "appwrite",
+      "title": "Appwrite Cloud Free",
+      "areas": [
+        "databases",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://appwrite.io/pricing.md",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/appwrite-cloud-free/"
+    },
+    {
+      "id": "convex-free",
+      "provider": "convex",
+      "title": "Convex Free plan",
+      "areas": [
+        "databases",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.convex.dev/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/convex-free/"
+    },
+    {
+      "id": "couchbase-capella-free-tier",
+      "provider": "couchbase",
+      "title": "Couchbase Capella Free Tier",
+      "areas": [
+        "databases",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.couchbase.com/cloud/billing/billing.html",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/couchbase-capella-free-tier/"
+    },
+    {
+      "id": "turso-cloud-free",
+      "provider": "turso",
+      "title": "Turso Cloud Free",
+      "areas": [
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://turso.tech/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/turso-cloud-free/"
+    },
+    {
+      "id": "cloudflare-d1-free",
+      "provider": "cloudflare",
+      "title": "Cloudflare D1 Workers Free",
+      "areas": [
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-d1-free/"
+    },
+    {
+      "id": "sqlite-cloud-free",
+      "provider": "sqlite-cloud",
+      "title": "SQLite Cloud Free",
+      "areas": [
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://sqlitecloud.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/sqlite-cloud-free/"
+    },
+    {
+      "id": "surrealdb-earth-free",
+      "provider": "surrealdb",
+      "title": "SurrealDB Earth Free",
+      "areas": [
+        "databases",
+        "document-databases",
+        "vector-search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://surrealdb.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/surrealdb-earth-free/"
+    },
+    {
+      "id": "singlestore-shared-free",
+      "provider": "singlestore",
+      "title": "SingleStore Helios Shared free cluster",
+      "areas": [
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.singlestore.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/singlestore-shared-free/"
+    },
+    {
+      "id": "pinecone-starter",
+      "provider": "pinecone",
+      "title": "Pinecone Starter",
+      "areas": [
+        "vector-search",
+        "search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.pinecone.io/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/pinecone-starter/"
+    },
+    {
+      "id": "qdrant-cloud-free",
+      "provider": "qdrant",
+      "title": "Qdrant Cloud Free Tier",
+      "areas": [
+        "vector-search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://qdrant.tech/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/qdrant-cloud-free/"
+    },
+    {
+      "id": "weaviate-cloud-free",
+      "provider": "weaviate",
+      "title": "Weaviate Cloud Free cluster",
+      "areas": [
+        "vector-search",
+        "search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://weaviate.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/weaviate-cloud-free/"
+    },
+    {
+      "id": "zilliz-cloud-free",
+      "provider": "zilliz",
+      "title": "Zilliz Cloud Free cluster",
+      "areas": [
+        "vector-search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://zilliz.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/zilliz-cloud-free/"
+    },
+    {
+      "id": "upstash-vector-free",
+      "provider": "upstash",
+      "title": "Upstash Vector Free",
+      "areas": [
+        "vector-search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://upstash.com/pricing/vector",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/upstash-vector-free/"
+    },
+    {
+      "id": "aiven-opensearch-free",
+      "provider": "aiven",
+      "title": "Aiven for OpenSearch Free",
+      "areas": [
+        "search",
+        "vector-search",
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://aiven.io/free-opensearch",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/aiven-opensearch-free/"
+    },
+    {
+      "id": "algolia-free",
+      "provider": "algolia",
+      "title": "Algolia Free plan",
+      "areas": [
+        "search"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.algolia.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/algolia-free/"
+    },
+    {
+      "id": "yugabytedb-aeon-serverless-postgres",
+      "provider": "yugabyte",
+      "title": "YugabyteDB Aeon Serverless Postgres",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/yugabytedb-aeon-serverless-postgres/"
+    },
+    {
+      "id": "prisma-postgres-free",
+      "provider": "prisma",
+      "title": "Prisma Postgres Free",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.prisma.io/docs/postgres",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/prisma-postgres-free/"
+    },
+    {
+      "id": "tidb-cloud-starter-mysql-free",
+      "provider": "tidb-cloud",
+      "title": "TiDB Cloud Starter MySQL-compatible free quota",
+      "areas": [
+        "databases",
+        "managed-mysql"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.pingcap.com/tidbcloud/serverless-faqs/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/tidb-cloud-starter-mysql-free/"
+    },
+    {
+      "id": "tidb-cloud-starter-postgresql-preview",
+      "provider": "tidb-cloud",
+      "title": "TiDB Cloud Starter Postgres preview",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.pingcap.com/tidbcloud/starter/?plan=starter&compatibility=postgresql",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/tidb-cloud-starter-postgresql-preview/"
+    },
+    {
+      "id": "cloudflare-workers-kv-free",
+      "provider": "cloudflare",
+      "title": "Cloudflare Workers KV Free",
+      "areas": [
+        "databases",
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://developers.cloudflare.com/kv/platform/limits/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/cloudflare-workers-kv-free/"
+    },
+    {
+      "id": "vercel-global-config-hobby",
+      "provider": "vercel",
+      "title": "Vercel Global Config Hobby allowance",
+      "areas": [
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://vercel.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/vercel-global-config-hobby/"
+    },
+    {
+      "id": "firebase-realtime-database-spark",
+      "provider": "firebase",
+      "title": "Firebase Realtime Database Spark quota",
+      "areas": [
+        "databases",
+        "key-value"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://firebase.google.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/firebase-realtime-database-spark/"
+    },
+    {
+      "id": "ibm-cloudant-lite",
+      "provider": "ibm",
+      "title": "IBM Cloudant Lite",
+      "areas": [
+        "databases",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-ibm-cloud-public",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/ibm-cloudant-lite/"
+    },
+    {
+      "id": "layerbase-free-databases",
+      "provider": "layerbase",
+      "title": "Layerbase Free database hosting",
+      "areas": [
+        "databases",
+        "managed-postgres",
+        "managed-redis",
+        "document-databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://layerbase.com/free-database-hosting",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/layerbase-free-databases/"
+    },
+    {
+      "id": "hornethive-postgres-free",
+      "provider": "hornethive",
+      "title": "HornetHive Free PostgreSQL",
+      "areas": [
+        "databases",
+        "managed-postgres"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://hornethive.io/free-postgresql-database",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/hornethive-postgres-free/"
+    },
+    {
+      "id": "brevo-free",
+      "provider": "brevo",
+      "title": "Brevo Free plan",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.brevo.com/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/brevo-free/"
+    },
+    {
+      "id": "bitbucket-pipelines-free",
+      "provider": "bitbucket",
+      "title": "Bitbucket Pipelines Free",
+      "areas": [
+        "ci-cd"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://support.atlassian.com/bitbucket-cloud/docs/limitations-of-bitbucket-pipelines/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/bitbucket-pipelines-free/"
+    },
+    {
+      "id": "codemagic-free",
+      "provider": "codemagic",
+      "title": "Codemagic Free plan",
+      "areas": [
+        "ci-cd"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "unknown",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://docs.codemagic.io/billing/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/codemagic-free/"
+    },
+    {
+      "id": "tigris-object-storage-free",
+      "provider": "tigris",
+      "title": "Tigris Object Storage Free",
+      "areas": [
+        "object-storage"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://tigrisdata.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/tigris-object-storage-free/"
+    },
+    {
+      "id": "filebase-free",
+      "provider": "filebase",
+      "title": "Filebase Free tier",
+      "areas": [
+        "object-storage"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://filebase.com/docs/account/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/filebase-free/"
+    },
+    {
+      "id": "ovhcloud-ai-endpoints-anonymous",
+      "provider": "ovh",
+      "title": "OVHcloud AI Endpoints anonymous access",
+      "areas": [
+        "ai-api"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-11-30",
+      "sourceUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/ovhcloud-ai-endpoints-anonymous/"
+    },
+    {
+      "id": "neo4j-auradb-free",
+      "provider": "neo4j",
+      "title": "AuraDB Free",
+      "areas": [
+        "databases"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://neo4j.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/neo4j-auradb-free/"
+    },
+    {
+      "id": "aws-amplify-gen3-basic",
+      "provider": "aws-amplify",
+      "title": "Amplify Gen 3 Basic",
+      "areas": [
+        "cloud-platform",
+        "serverless"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://aws.amazon.com/amplify/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/aws-amplify-gen3-basic/"
+    },
+    {
+      "id": "gitlab-free",
+      "provider": "gitlab",
+      "title": "GitLab Free",
+      "areas": [
+        "ci-cd",
+        "coding-tools"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "conditional",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://about.gitlab.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/gitlab-free/"
+    },
+    {
+      "id": "mailjet-free-plan",
+      "provider": "mailjet",
+      "title": "Mailjet Free",
+      "areas": [
+        "email"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://www.mailjet.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/mailjet-free-plan/"
+    },
+    {
+      "id": "new-relic-free",
+      "provider": "new-relic",
+      "title": "New Relic Free",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://newrelic.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/new-relic-free/"
+    },
+    {
+      "id": "posthog-free",
+      "provider": "posthog",
+      "title": "PostHog Free",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://posthog.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/posthog-free/"
+    },
+    {
+      "id": "axiom-personal-free",
+      "provider": "axiom",
+      "title": "Axiom Personal",
+      "areas": [
+        "monitoring"
+      ],
+      "type": "ongoing-free-tier",
+      "cardRequired": "no",
+      "verifiedAt": "2026-12-10",
+      "sourceUrl": "https://axiom.co/pricing",
+      "offersNinjaUrl": "https://offers.ninja/free-credits/offers/axiom-personal-free/"
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28",
+  "source": "https://offers.ninja/coding-plans/",
+  "count": 70,
+  "records": [
+    {
+      "id": "opencode-go",
+      "provider": "opencode",
+      "plan": "OpenCode Go",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://opencode.ai/console/go"
+    },
+    {
+      "id": "opencode-go-plus",
+      "provider": "opencode",
+      "plan": "OpenCode Go Plus",
+      "price": {
+        "amount": 40,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://opencode.ai/console/go"
+    },
+    {
+      "id": "opencode-go-teams",
+      "provider": "opencode",
+      "plan": "OpenCode Go Teams",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "seatsIncluded": 1
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://opencode.ai/console/go"
+    },
+    {
+      "id": "command-code-go",
+      "provider": "command-code",
+      "plan": "Command Code Go",
+      "price": {
+        "amount": 1,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://commandcode.ai/pricing"
+    },
+    {
+      "id": "command-code-goat",
+      "provider": "command-code",
+      "plan": "Command Code GOAT",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://commandcode.ai/pricing"
+    },
+    {
+      "id": "command-code-pro",
+      "provider": "command-code",
+      "plan": "Command Code Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://commandcode.ai/pricing"
+    },
+    {
+      "id": "command-code-max-10x",
+      "provider": "command-code",
+      "plan": "Command Code Max 10x",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://commandcode.ai/pricing"
+    },
+    {
+      "id": "command-code-max-20x",
+      "provider": "command-code",
+      "plan": "Command Code Max 20x",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://commandcode.ai/pricing"
+    },
+    {
+      "id": "claude-pro",
+      "provider": "anthropic",
+      "plan": "Claude Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://claude.com/pricing"
+    },
+    {
+      "id": "claude-max",
+      "provider": "anthropic",
+      "plan": "Claude Max",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://claude.com/pricing"
+    },
+    {
+      "id": "claude-ultra",
+      "provider": "anthropic",
+      "plan": "Claude Ultra",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://claude.com/pricing"
+    },
+    {
+      "id": "chatgpt-plus",
+      "provider": "openai",
+      "plan": "ChatGPT Plus",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+      "id": "chatgpt-pro-100",
+      "provider": "openai",
+      "plan": "ChatGPT Pro 100",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+      "id": "chatgpt-pro-200",
+      "provider": "openai",
+      "plan": "ChatGPT Pro 200",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+      "id": "chatgpt-pro-500",
+      "provider": "openai",
+      "plan": "ChatGPT Pro 500",
+      "price": {
+        "amount": 500,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+      "id": "google-ai-pro",
+      "provider": "google",
+      "plan": "Google AI Pro",
+      "price": {
+        "amount": 19.99,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://antigravity.google/pricing"
+    },
+    {
+      "id": "google-ai-ultra-5x",
+      "provider": "google",
+      "plan": "Google AI Ultra 5x",
+      "price": {
+        "amount": 99.99,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://antigravity.google/pricing"
+    },
+    {
+      "id": "google-ai-ultra-20x",
+      "provider": "google",
+      "plan": "Google AI Ultra 20x",
+      "price": {
+        "amount": 199.99,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://antigravity.google/pricing"
+    },
+    {
+      "id": "github-copilot-pro",
+      "provider": "github",
+      "plan": "GitHub Copilot Pro",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://github.com/features/copilot/plans"
+    },
+    {
+      "id": "github-copilot-pro-plus",
+      "provider": "github",
+      "plan": "GitHub Copilot Pro+",
+      "price": {
+        "amount": 39,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://github.com/features/copilot/plans"
+    },
+    {
+      "id": "github-copilot-max",
+      "provider": "github",
+      "plan": "GitHub Copilot Max",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://github.com/features/copilot/plans"
+    },
+    {
+      "id": "kilo-pass-starter",
+      "provider": "kilo-code",
+      "plan": "Kilo Pass Starter",
+      "price": {
+        "amount": 19,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kilo.ai/pricing"
+    },
+    {
+      "id": "kilo-pass-pro",
+      "provider": "kilo-code",
+      "plan": "Kilo Pass Pro",
+      "price": {
+        "amount": 49,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kilo.ai/pricing"
+    },
+    {
+      "id": "kilo-pass-expert",
+      "provider": "kilo-code",
+      "plan": "Kilo Pass Expert",
+      "price": {
+        "amount": 199,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kilo.ai/pricing"
+    },
+    {
+      "id": "amp-megawatt",
+      "provider": "amp",
+      "plan": "Amp Megawatt",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://ampcode.com/pricing"
+    },
+    {
+      "id": "amp-gigawatt",
+      "provider": "amp",
+      "plan": "Amp Gigawatt",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://ampcode.com/pricing"
+    },
+    {
+      "id": "jetbrains-ai-pro",
+      "provider": "jetbrains",
+      "plan": "JetBrains AI Pro",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.jetbrains.com/ai-ides/buy/"
+    },
+    {
+      "id": "jetbrains-ai-ultimate",
+      "provider": "jetbrains",
+      "plan": "JetBrains AI Ultimate",
+      "price": {
+        "amount": 30,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.jetbrains.com/ai-ides/buy/"
+    },
+    {
+      "id": "cline-pass",
+      "provider": "cline",
+      "plan": "ClinePass",
+      "price": {
+        "amount": 9.99,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://docs.cline.bot/getting-started/clinepass"
+    },
+    {
+      "id": "cursor-plus",
+      "provider": "cursor",
+      "plan": "Cursor Plus",
+      "price": {
+        "amount": 8,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://cursor.com/pricing"
+    },
+    {
+      "id": "cursor-premium",
+      "provider": "cursor",
+      "plan": "Cursor Premium",
+      "price": {
+        "amount": 30,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://cursor.com/pricing"
+    },
+    {
+      "id": "cursor-super",
+      "provider": "cursor",
+      "plan": "Cursor Super",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://cursor.com/pricing"
+    },
+    {
+      "id": "cursor-ultra",
+      "provider": "cursor",
+      "plan": "Cursor Ultra",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://cursor.com/pricing"
+    },
+    {
+      "id": "devin-pro",
+      "provider": "devin",
+      "plan": "Devin Desktop Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://devin.ai/pricing"
+    },
+    {
+      "id": "devin-max",
+      "provider": "devin",
+      "plan": "Devin Desktop Max",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://devin.ai/pricing"
+    },
+    {
+      "id": "glm-coding-lite",
+      "provider": "z-ai",
+      "plan": "GLM Coding Lite",
+      "price": {
+        "amount": 18,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $151.20/yr ($12.60/mo); quarterly $43.20/quarter."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://z.ai/subscribe"
+    },
+    {
+      "id": "glm-coding-pro",
+      "provider": "z-ai",
+      "plan": "GLM Coding Pro",
+      "price": {
+        "amount": 80,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $672/yr ($56/mo); quarterly $192/quarter."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://z.ai/subscribe"
+    },
+    {
+      "id": "glm-coding-max",
+      "provider": "z-ai",
+      "plan": "GLM Coding Max",
+      "price": {
+        "amount": 168,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $1,411.20/yr ($117.60/mo); quarterly $403.20/quarter."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://z.ai/subscribe"
+    },
+    {
+      "id": "kimi-code-plus",
+      "provider": "kimi",
+      "plan": "Kimi Plus",
+      "price": {
+        "amount": 19,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $180/yr ($15/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.kimi.ai/help/membership/membership-pricing"
+    },
+    {
+      "id": "kimi-code-pro",
+      "provider": "kimi",
+      "plan": "Kimi Pro",
+      "price": {
+        "amount": 39,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $372/yr ($31/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.kimi.ai/help/membership/membership-pricing"
+    },
+    {
+      "id": "kimi-code-max",
+      "provider": "kimi",
+      "plan": "Kimi Max",
+      "price": {
+        "amount": 99,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $948/yr ($79/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.kimi.ai/help/membership/membership-pricing"
+    },
+    {
+      "id": "kimi-code-ultra",
+      "provider": "kimi",
+      "plan": "Kimi Ultra",
+      "price": {
+        "amount": 199,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $1,908/yr ($159/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.kimi.ai/help/membership/membership-pricing"
+    },
+    {
+      "id": "alibaba-coding-pro",
+      "provider": "alibaba",
+      "plan": "Alibaba Coding Plan Pro",
+      "price": {
+        "amount": 50,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "International list price; limited slots restock daily."
+      },
+      "availability": "limited",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.alibabacloud.com/help/en/model-studio/coding-plan"
+    },
+    {
+      "id": "meta-muse-everyday",
+      "provider": "meta",
+      "plan": "Muse Code Everyday",
+      "price": {
+        "amount": 5,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://dev.meta.ai/products/muse-code"
+    },
+    {
+      "id": "meta-muse-high",
+      "provider": "meta",
+      "plan": "Muse Code High",
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://dev.meta.ai/products/muse-code"
+    },
+    {
+      "id": "meta-muse-power",
+      "provider": "meta",
+      "plan": "Muse Code Power",
+      "price": {
+        "amount": 50,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://dev.meta.ai/products/muse-code"
+    },
+    {
+      "id": "meta-muse-maximum",
+      "provider": "meta",
+      "plan": "Muse Code Maximum",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://dev.meta.ai/products/muse-code"
+    },
+    {
+      "id": "minimax-m-go",
+      "provider": "minimax",
+      "plan": "MiniMax M Plan Go",
+      "price": {
+        "amount": 22,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $220/yr ($18.33/mo); two months free."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://platform.minimax.io/docs/m-plan/monthly-offer"
+    },
+    {
+      "id": "minimax-m-explore",
+      "provider": "minimax",
+      "plan": "MiniMax M Plan Explore",
+      "price": {
+        "amount": 55,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $550/yr ($45.83/mo); two months free."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://platform.minimax.io/docs/m-plan/monthly-offer"
+    },
+    {
+      "id": "minimax-m-build",
+      "provider": "minimax",
+      "plan": "MiniMax M Plan Build",
+      "price": {
+        "amount": 132,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $1,320/yr ($110/mo); two months free."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://platform.minimax.io/docs/m-plan/monthly-offer"
+    },
+    {
+      "id": "trae-pro",
+      "provider": "trae",
+      "plan": "TRAE Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual billing saves 17%."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.trae.ai/pricing"
+    },
+    {
+      "id": "trae-pro-plus",
+      "provider": "trae",
+      "plan": "TRAE Pro+",
+      "price": {
+        "amount": 60,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual billing saves 17%."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.trae.ai/pricing"
+    },
+    {
+      "id": "trae-ultra",
+      "provider": "trae",
+      "plan": "TRAE Ultra",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual billing saves 17%."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.trae.ai/pricing"
+    },
+    {
+      "id": "kiro-pro",
+      "provider": "kiro",
+      "plan": "Kiro Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kiro.dev/pricing"
+    },
+    {
+      "id": "kiro-pro-plus",
+      "provider": "kiro",
+      "plan": "Kiro Pro+",
+      "price": {
+        "amount": 40,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kiro.dev/pricing"
+    },
+    {
+      "id": "kiro-pro-max",
+      "provider": "kiro",
+      "plan": "Kiro Pro Max",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kiro.dev/pricing"
+    },
+    {
+      "id": "kiro-power",
+      "provider": "kiro",
+      "plan": "Kiro Power",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://kiro.dev/pricing"
+    },
+    {
+      "id": "factory-pro",
+      "provider": "factory",
+      "plan": "Factory Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://factory.ai/pricing"
+    },
+    {
+      "id": "factory-plus",
+      "provider": "factory",
+      "plan": "Factory Plus",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://factory.ai/pricing"
+    },
+    {
+      "id": "factory-max",
+      "provider": "factory",
+      "plan": "Factory Max",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://factory.ai/pricing"
+    },
+    {
+      "id": "warp-build",
+      "provider": "warp",
+      "plan": "Warp Build",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $18/mo ($216/yr)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.warp.dev/pricing"
+    },
+    {
+      "id": "warp-max",
+      "provider": "warp",
+      "plan": "Warp Max",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $180/mo ($2,160/yr)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.warp.dev/pricing"
+    },
+    {
+      "id": "augment-standard",
+      "provider": "augment",
+      "plan": "Augment Standard",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "seatsIncluded": 50
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.augmentcode.com/pricing"
+    },
+    {
+      "id": "augment-business",
+      "provider": "augment",
+      "plan": "Augment Business",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "seatsIncluded": 50
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.augmentcode.com/pricing"
+    },
+    {
+      "id": "ollama-pro",
+      "provider": "ollama",
+      "plan": "Ollama Cloud Pro",
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $200/yr ($16.67/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://ollama.com/pricing"
+    },
+    {
+      "id": "ollama-max",
+      "provider": "ollama",
+      "plan": "Ollama Cloud Max",
+      "price": {
+        "amount": 100,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://ollama.com/pricing"
+    },
+    {
+      "id": "codebuddy-pro",
+      "provider": "codebuddy",
+      "plan": "CodeBuddy Pro",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "billingNote": "Annual $96/yr ($8/mo)."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.codebuddy.ai/docs/ide/Account/pricing"
+    },
+    {
+      "id": "codebuddy-team",
+      "provider": "codebuddy",
+      "plan": "CodeBuddy Team",
+      "price": {
+        "amount": 40,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false,
+        "seatsIncluded": 1,
+        "billingNote": "Per seat; $480/seat/year."
+      },
+      "availability": "available",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.codebuddy.ai/docs/ide/Account/pricing"
+    },
+    {
+      "id": "cerebras-code-pro",
+      "provider": "cerebras",
+      "plan": "Cerebras Code Pro",
+      "price": {
+        "amount": 50,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "sold-out",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.cerebras.ai/code"
+    },
+    {
+      "id": "cerebras-code-max",
+      "provider": "cerebras",
+      "plan": "Cerebras Code Max",
+      "price": {
+        "amount": 200,
+        "currency": "USD",
+        "interval": "month",
+        "taxIncluded": false
+      },
+      "availability": "sold-out",
+      "verifiedAt": "2026-11-25",
+      "pricingUrl": "https://www.cerebras.ai/code"
+    }
+  ]
+}

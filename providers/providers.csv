@@ -1,0 +1,227 @@
+slug,name,categories,url,offers_ninja_url
+hetzner,Hetzner,vps|gpu,https://www.hetzner.com/cloud/,https://offers.ninja/provider/hetzner/
+netcup,netcup,vps,https://www.netcup.com/en/server/vps,https://offers.ninja/provider/netcup/
+contabo,Contabo,vps,https://contabo.com/en/vps/,https://offers.ninja/provider/contabo/
+runpod,RunPod,gpu,https://www.runpod.io/pricing,https://offers.ninja/provider/runpod/
+lambda,Lambda,gpu,https://lambdalabs.com/service/gpu-cloud,https://offers.ninja/provider/lambda/
+modal,Modal,gpu|sandboxes|inference,https://modal.com/pricing,https://offers.ninja/provider/modal/
+daytona,Daytona,gpu|sandboxes,https://www.daytona.io/pricing,https://offers.ninja/provider/daytona/
+e2b,E2B,sandboxes,https://e2b.dev/pricing,https://offers.ninja/provider/e2b/
+openrouter,OpenRouter,inference,https://openrouter.ai/,https://offers.ninja/provider/openrouter/
+deepinfra,DeepInfra,inference,https://deepinfra.com/,https://offers.ninja/provider/deepinfra/
+groq,Groq,inference,https://groq.com/,https://offers.ninja/provider/groq/
+together,Together AI,inference|gpu|sandboxes,https://www.together.ai/,https://offers.ninja/provider/together/
+fireworks,Fireworks AI,inference,https://fireworks.ai/,https://offers.ninja/provider/fireworks/
+cerebras,Cerebras,inference,https://www.cerebras.ai/,https://offers.ninja/provider/cerebras/
+nebius,Nebius,inference|gpu,https://nebius.com/,https://offers.ninja/provider/nebius/
+siliconflow,SiliconFlow,inference,https://siliconflow.com/,https://offers.ninja/provider/siliconflow/
+coreweave,CoreWeave,inference|gpu,https://www.coreweave.com/,https://offers.ninja/provider/coreweave/
+sambanova,SambaNova,inference,https://sambanova.ai/,https://offers.ninja/provider/sambanova/
+bedrock,Amazon Bedrock,inference,https://aws.amazon.com/bedrock/,https://offers.ninja/provider/bedrock/
+google,Google Vertex AI,inference,https://cloud.google.com/vertex-ai,https://offers.ninja/provider/google/
+cloudflare,Cloudflare Workers AI,inference|sandboxes,https://developers.cloudflare.com/workers-ai/,https://offers.ninja/provider/cloudflare/
+digitalocean,DigitalOcean,inference|gpu|vps,https://www.digitalocean.com/,https://offers.ninja/provider/digitalocean/
+parasail,Parasail,inference,https://parasail.io/,https://offers.ninja/provider/parasail/
+mistral,Mistral,inference,https://mistral.ai/,https://offers.ninja/provider/mistral/
+crusoe,Crusoe,inference|gpu,https://crusoe.ai/,https://offers.ninja/provider/crusoe/
+baseten,BaseTen,inference|gpu|sandboxes,https://www.baseten.co/,https://offers.ninja/provider/baseten/
+novita,Novita AI,inference|sandboxes,https://novita.ai/,https://offers.ninja/provider/novita/
+z-ai,Z.ai,inference,https://z.ai/,https://offers.ninja/provider/z-ai/
+azure,Azure,inference|gpu,https://azure.microsoft.com/,https://offers.ninja/provider/azure/
+servury,Servury,vps,https://servury.com/,https://offers.ninja/provider/servury/
+dedirock,DediRock,vps,https://billing.dedirock.com/aff.php?aff=1110,https://offers.ninja/provider/dedirock/
+datapasa,Datapasa,vps,https://datapasa.com/,https://offers.ninja/provider/datapasa/
+vpspioneer,VPSPioneer,vps,https://vpspioneer.com/,https://offers.ninja/provider/vpspioneer/
+softshellweb,SoftShellWeb,vps,https://softshellweb.com/,https://offers.ninja/provider/softshellweb/
+alibaba-cloud,Alibaba Cloud,inference,https://www.alibabacloud.com/,https://offers.ninja/provider/alibaba-cloud/
+deepseek,DeepSeek,inference,https://www.deepseek.com/,https://offers.ninja/provider/deepseek/
+relace,Relace,inference,https://relace.ai/,https://offers.ninja/provider/relace/
+wafer,Wafer,inference,https://wafer.ai/,https://offers.ninja/provider/wafer/
+sail-research,Sail Research,inference,https://sailresearch.com/,https://offers.ninja/provider/sail-research/
+morph,Morph,inference|sandboxes,https://morphllm.com/,https://offers.ninja/provider/morph/
+akashml,AkashML,inference,https://akashml.com/,https://offers.ninja/provider/akashml/
+makora,Makora,inference,https://makora.com/,https://offers.ninja/provider/makora/
+io-net,io.net,inference,https://io.net/,https://offers.ninja/provider/io-net/
+streamlake,StreamLake,inference,https://streamlake.ai/,https://offers.ninja/provider/streamlake/
+venice,Venice,inference,https://venice.ai/,https://offers.ninja/provider/venice/
+baidu,Baidu Qianfan,inference,https://cloud.baidu.com/,https://offers.ninja/provider/baidu/
+tenstorrent,Tenstorrent,inference,https://tenstorrent.com/,https://offers.ninja/provider/tenstorrent/
+inceptron,Inceptron,inference,https://inceptron.io/,https://offers.ninja/provider/inceptron/
+primeintellect,PrimeIntellect,inference,https://primeintellect.ai/,https://offers.ninja/provider/primeintellect/
+near-ai,Near AI,inference,https://near.ai/,https://offers.ninja/provider/near-ai/
+reka-ai,Reka AI,inference,https://reka.ai/,https://offers.ninja/provider/reka-ai/
+darkbloom,Darkbloom,inference,https://darkbloom.dev/,https://offers.ninja/provider/darkbloom/
+vastai,Vast.ai,gpu,https://console.vast.ai/api/v0/bundles/,https://offers.ninja/provider/vastai/
+gpuai,GPU.ai,gpu,https://gpu.ai/pricing,https://offers.ninja/provider/gpuai/
+omegagradient,Omega Gradient,gpu,https://omegagradient.com/api/market/catalog,https://offers.ninja/provider/omegagradient/
+runcrate,Runcrate,gpu,https://www.runcrate.ai/api/gpu-pricing,https://offers.ninja/provider/runcrate/
+lium,Lium,gpu,https://lium.io/pricing.json,https://offers.ninja/provider/lium/
+massedcompute,Massed Compute,gpu,https://vm.massedcompute.com/pricing,https://offers.ninja/provider/massedcompute/
+akash,Akash Network,gpu,https://console-api.akash.network/v1/gpu-prices,https://offers.ninja/provider/akash/
+openrelay,OpenRelay,gpu,https://api.openrelay.inc/v1/public/pricing,https://offers.ninja/provider/openrelay/
+hexgrid,HexGrid,gpu,https://hexgrid.cloud/gpus,https://offers.ninja/provider/hexgrid/
+spheron,Spheron,gpu,https://www.spheron.ai/pricing/,https://offers.ninja/provider/spheron/
+verda,Verdaiformerly DataCrunch,gpu,https://verda.com/pricing,https://offers.ninja/provider/verda/
+aws,Amazon Web Services,gpu|vps,https://aws.amazon.com/,https://offers.ninja/provider/aws/
+seeweb,Seeweb,gpu,https://www.seeweb.it/en/products/cloud-server-gpu,https://offers.ninja/provider/seeweb/
+acecloud,AceCloud,gpu,https://acecloud.ai/pricing/linux/inr/noida/nvidia-h200-nvl/,https://offers.ninja/provider/acecloud/
+oci,Oracle Cloud Infrastructure,gpu,https://www.oracle.com/,https://offers.ninja/provider/oci/
+hyperstack,Hyperstack,gpu,https://www.hyperstack.cloud/,https://offers.ninja/provider/hyperstack/
+cyfutureai,Cyfuture AI,gpu,https://cyfuture.ai/pricing,https://offers.ninja/provider/cyfutureai/
+oblivus,Oblivus,gpu,https://oblivus.com/pricing,https://offers.ninja/provider/oblivus/
+cerebrium,Cerebrium,gpu,https://cerebrium.ai/pricing,https://offers.ninja/provider/cerebrium/
+denvr,Denvr Cloud,gpu,https://www.denvrdata.com/pricing,https://offers.ninja/provider/denvr/
+koyeb,Koyeb,gpu,https://www.koyeb.com/pricing,https://offers.ninja/provider/koyeb/
+geodd,Geodd,gpu,https://geodd.io/pricing,https://offers.ninja/provider/geodd/
+swissgpu,SwissGPU,gpu,https://www.swissgpu.ch/pricing,https://offers.ninja/provider/swissgpu/
+jarvislabs,JarvisLabs,gpu,https://jarvislabs.ai/pricing,https://offers.ninja/provider/jarvislabs/
+gpuhub,GPUhub,gpu,https://www.gpuhub.com/api/v1/gpu%5Ftype/gpu-offerings,https://offers.ninja/provider/gpuhub/
+northflank,Northflank,sandboxes|gpu,https://northflank.com/,https://offers.ninja/provider/northflank/
+ovh,OVHcloud,gpu|vps,https://www.ovhcloud.com/,https://offers.ninja/provider/ovh/
+civo,Civo,gpu,https://www.civo.com/pricing,https://offers.ninja/provider/civo/
+gcore,Gcore,gpu,https://gcore.com/pricing/ai,https://offers.ninja/provider/gcore/
+fal,Fal,gpu,https://fal.ai/pricing,https://offers.ninja/provider/fal/
+upcloud,UpCloud,gpu|vps,https://api.upcloud.com/1.3/price,https://offers.ninja/provider/upcloud/
+thundercompute,Thunder Compute,gpu,https://www.thundercompute.com/pricing,https://offers.ninja/provider/thundercompute/
+leafcloud,Leafcloud,gpu,https://leaf.cloud/pricing/,https://offers.ninja/provider/leafcloud/
+hyperai,HyperAI,gpu,https://hyper.ai/en/pricing,https://offers.ninja/provider/hyperai/
+packetai,packet.ai,gpu,https://packet.ai/pricing,https://offers.ninja/provider/packetai/
+replicate,Replicate,gpu,https://replicate.com/pricing,https://offers.ninja/provider/replicate/
+beam,Beam,sandboxes|gpu,https://beam.cloud/,https://offers.ninja/provider/beam/
+enverge,Enverge,gpu,https://enverge.ai/gpu-pricing,https://offers.ninja/provider/enverge/
+sesterce,Sesterce,gpu,https://sesterce.com/,https://offers.ninja/provider/sesterce/
+linode,Linode / Akamai,gpu,https://www.linode.com/,https://offers.ninja/provider/linode/
+runloop,Runloop,sandboxes,https://www.runloop.ai/,https://offers.ninja/provider/runloop/
+vercel,Vercel,sandboxes,https://vercel.com/,https://offers.ninja/provider/vercel/
+sprites,Sprites,sandboxes,https://sprites.dev/,https://offers.ninja/provider/sprites/
+superserve,Superserve,sandboxes,https://superserve.ai/,https://offers.ninja/provider/superserve/
+freestyle,Freestyle,sandboxes,https://freestyle.sh/,https://offers.ninja/provider/freestyle/
+boat,Boat,sandboxes,https://boat.dev/,https://offers.ninja/provider/boat/
+tensorlake,Tensorlake,sandboxes,https://tensorlake.ai/,https://offers.ninja/provider/tensorlake/
+platinum,Platinum,sandboxes,https://platinum.dev/,https://offers.ninja/provider/platinum/
+railway,Railway,sandboxes,https://railway.com/,https://offers.ninja/provider/railway/
+bagevm,BAGEVM,vps,https://www.bagevm.com/,https://offers.ninja/provider/bagevm/
+enderhost,EnderHost,vps,https://enderhost.co/,https://offers.ninja/provider/enderhost/
+servitro,Servitro,vps,https://servitro.com/,https://offers.ninja/provider/servitro/
+kimi,Moonshot AI,inference,https://moonshot.ai/,https://offers.ninja/provider/kimi/
+vds-net,VDS.NET,vps,https://vds.net/,https://offers.ninja/provider/vds-net/
+racknerd,RackNerd,vps,https://my.racknerd.com/aff.php?aff=22785,https://offers.ninja/provider/racknerd/
+dewlance,Dewlance,vps,https://dewlance.com/,https://offers.ninja/provider/dewlance/
+centrixnodes,Centrixnodes,vps,https://centrixnodes.net/,https://offers.ninja/provider/centrixnodes/
+pawnhoster,Pawnhoster,vps,https://pawnhoster.com/,https://offers.ninja/provider/pawnhoster/
+vm6,Vm6,vps,https://vm6.co.uk/,https://offers.ninja/provider/vm6/
+smokyhosts,Smokyhosts,vps,https://smokyhosts.com/,https://offers.ninja/provider/smokyhosts/
+cloudblast,Cloudblast,vps,https://cloudblast.io/,https://offers.ninja/provider/cloudblast/
+infrawire,Infrawire,vps,https://infrawire.net/,https://offers.ninja/provider/infrawire/
+linceris,Linceris,vps,https://linceris.com/,https://offers.ninja/provider/linceris/
+noez,Noez,vps,https://noez.de/,https://offers.ninja/provider/noez/
+hostsailor,Hostsailor,vps,https://hostsailor.com/,https://offers.ninja/provider/hostsailor/
+airnode,Airnode,vps,https://airnode.nl/,https://offers.ninja/provider/airnode/
+paradisehosting,Paradisehosting,vps,https://paradisehosting.xyz/,https://offers.ninja/provider/paradisehosting/
+quickservers,Quickservers,vps,https://quickservers.net/,https://offers.ninja/provider/quickservers/
+hostaddon,Hostaddon,vps,https://hostaddon.com/,https://offers.ninja/provider/hostaddon/
+cubepath,Cubepath,vps,https://cubepath.com/,https://offers.ninja/provider/cubepath/
+mejiro,Mejiro,vps,https://mejiro.io/,https://offers.ninja/provider/mejiro/
+rafftechnologies,Rafftechnologies,vps,https://rafftechnologies.com/,https://offers.ninja/provider/rafftechnologies/
+littlecreekhosting,Littlecreekhosting,vps,https://littlecreekhosting.com/,https://offers.ninja/provider/littlecreekhosting/
+myhbd,Myhbd,vps,https://myhbd.net/,https://offers.ninja/provider/myhbd/
+solidvps,Solidvps,vps,https://solidvps.com/,https://offers.ninja/provider/solidvps/
+prohosting24,ProHosting24,vps,https://prohosting24.de/,https://offers.ninja/provider/prohosting24/
+cloudcone,CloudCone,vps,https://cloudcone.com/,https://offers.ninja/provider/cloudcone/
+rackoona,Rackoona,vps,https://rackoona.com/,https://offers.ninja/provider/rackoona/
+hosthatch,Hosthatch,vps,https://hosthatch.com/,https://offers.ninja/provider/hosthatch/
+purevoltage,Purevoltage,vps,https://purevoltage.com/,https://offers.ninja/provider/purevoltage/
+hostbrr,Hostbrr,vps,https://hostbrr.com/,https://offers.ninja/provider/hostbrr/
+d4networks,D4 Networks,vps,https://d4networks.com/,https://offers.ninja/provider/d4networks/
+ava,Ava,vps,https://ava.hosting/,https://offers.ninja/provider/ava/
+deluxhost,DeluxHost,vps,https://deluxhost.net/,https://offers.ninja/provider/deluxhost/
+dartnode,DartNode,vps,https://dartnode.com/,https://offers.ninja/provider/dartnode/
+ethernetservers,Ethernetservers,vps,https://ethernetservers.com/,https://offers.ninja/provider/ethernetservers/
+netzdachs,Netzdachs,vps,https://netzdachs.com/,https://offers.ninja/provider/netzdachs/
+serverscamp,Serverscamp,vps,https://serverscamp.com/,https://offers.ninja/provider/serverscamp/
+vpslayer,Vpslayer,vps,https://vpslayer.net/,https://offers.ninja/provider/vpslayer/
+khanwebhost,Khanwebhost,vps,https://khanwebhost.com/,https://offers.ninja/provider/khanwebhost/
+hostdare,Hostdare,vps,https://hostdare.com/,https://offers.ninja/provider/hostdare/
+xeniahosting,XeniaHosting,vps,https://xeniahosting.com/,https://offers.ninja/provider/xeniahosting/
+fourplex,Fourplex,vps,https://fourplex.net/,https://offers.ninja/provider/fourplex/
+hostnoc,Hostnoc,vps,https://hostnoc.com/,https://offers.ninja/provider/hostnoc/
+tnahosting,Tnahosting,vps,https://tnahosting.net/,https://offers.ninja/provider/tnahosting/
+hostpapa,Hostpapa,vps,https://hostpapa.ca/,https://offers.ninja/provider/hostpapa/
+aspirehosting,Aspirehosting,vps,https://aspirehosting.net/,https://offers.ninja/provider/aspirehosting/
+metricservers,Metricservers,vps,https://metricservers.co.uk/,https://offers.ninja/provider/metricservers/
+hostishere,Hostishere,vps,https://hostishere.com/,https://offers.ninja/provider/hostishere/
+hostnamaste,Hostnamaste,vps,https://hostnamaste.com/,https://offers.ninja/provider/hostnamaste/
+privatebyte,Privatebyte,vps,https://privatebyte.com/,https://offers.ninja/provider/privatebyte/
+packetsdecreaser,Packets Decreaser,vps,https://packets-decreaser.net/,https://offers.ninja/provider/packetsdecreaser/
+novacloudhosting,Novacloud Hosting,vps,https://novacloud-hosting.com/,https://offers.ninja/provider/novacloudhosting/
+koanode,Koanode,vps,https://koanode.com/,https://offers.ninja/provider/koanode/
+orangevps,Orangevps,vps,https://orangevps.com/,https://offers.ninja/provider/orangevps/
+chunkserve,ChunkServe,vps,https://chunkserve.com/,https://offers.ninja/provider/chunkserve/
+bero-host,BERO Host,vps,https://bero-host.de/,https://offers.ninja/provider/bero-host/
+royal-server,Royal Server,vps,https://royal-server.ro/,https://offers.ninja/provider/royal-server/
+nolimitcloud,NolimitHost,vps,https://nolimitcloud.eu/,https://offers.ninja/provider/nolimitcloud/
+calibernode,CaliberNode,vps,https://calibernode.com/,https://offers.ninja/provider/calibernode/
+arct,Arct,vps,https://arct.cloud/,https://offers.ninja/provider/arct/
+clusterhosting,ClusterHosting,vps,https://clusterhosting.cloud/,https://offers.ninja/provider/clusterhosting/
+interserver,InterServer,vps,https://www.interserver.net/,https://offers.ninja/provider/interserver/
+hostwinds,Hostwinds,vps,https://www.hostwinds.com/,https://offers.ninja/provider/hostwinds/
+virmach,VirMach,vps,https://virmach.com/,https://offers.ninja/provider/virmach/
+hosteons,HostEONS,vps,https://hosteons.com/,https://offers.ninja/provider/hosteons/
+aruba-cloud,Aruba Cloud,vps,https://www.arubacloud.com/,https://offers.ninja/provider/aruba-cloud/
+cloudfanatic,CloudFanatic,vps,https://cloudfanatic.net/,https://offers.ninja/provider/cloudfanatic/
+ionos,IONOS,vps,https://www.ionos.com,https://offers.ninja/provider/ionos/
+hostkey,HOSTKEY,vps,https://hostkey.com,https://offers.ninja/provider/hostkey/
+hostpro,HostPro,vps,https://hostpro.com,https://offers.ninja/provider/hostpro/
+myvirtualserver,myVirtualserver,vps,https://myvirtualserver.com,https://offers.ninja/provider/myvirtualserver/
+liteserver,LiteServer,vps,https://liteserver.nl,https://offers.ninja/provider/liteserver/
+hostup,HostUp,vps,https://hostup.se,https://offers.ninja/provider/hostup/
+hostinger,Hostinger,vps,https://www.hostinger.com,https://offers.ninja/provider/hostinger/
+hostworld,Hostworld,vps,https://hostworld.uk,https://offers.ninja/provider/hostworld/
+unesty,Unesty,vps,https://unesty.net,https://offers.ninja/provider/unesty/
+bytehosting,ByteHosting,vps,https://bytehosting.cloud,https://offers.ninja/provider/bytehosting/
+instabox,InstaBox,sandboxes,https://instabox.sh/,https://offers.ninja/provider/instabox/
+upstash,Upstash Box,sandboxes,https://upstash.com/,https://offers.ninja/provider/upstash/
+lizard,Lizard,sandboxes,https://lizard.build/,https://offers.ninja/provider/lizard/
+decart,Decart,inference,https://decart.ai/,https://offers.ninja/provider/decart/
+cohere,Cohere,inference,https://cohere.com/,https://offers.ninja/provider/cohere/
+inference-net,Inference.net,inference,https://inference.net/,https://offers.ninja/provider/inference-net/
+friendli-ai,FriendliAI,inference,https://friendli.ai/,https://offers.ninja/provider/friendli-ai/
+entrim,Entrim,inference,https://entrim.ai/,https://offers.ninja/provider/entrim/
+trusted-router,TrustedRouter,inference,https://trustedrouter.com/,https://offers.ninja/provider/trusted-router/
+blaxel,Blaxel,sandboxes,https://blaxel.ai/,https://offers.ninja/provider/blaxel/
+codesandbox,CodeSandbox,sandboxes,https://codesandbox.io/,https://offers.ninja/provider/codesandbox/
+boxd,boxd,sandboxes,https://boxd.sh/,https://offers.ninja/provider/boxd/
+hopx,HopX,sandboxes,https://hopx.ai/,https://offers.ninja/provider/hopx/
+tenki,Luxor Agent Cloud,sandboxes,https://luxor.ai/,https://offers.ninja/provider/tenki/
+eden-ai,Eden AI,inference,https://edenai.co/,https://offers.ninja/provider/eden-ai/
+vpsnerds,Vpsnerds,vps,https://vpsnerds.com/,https://offers.ninja/provider/vpsnerds/
+serverhost,Serverhost,vps,https://serverhost.com/,https://offers.ninja/provider/serverhost/
+cometvps,Cometvps,vps,https://cometvps.com/,https://offers.ninja/provider/cometvps/
+hostodo,Hostodo,vps,https://hostodo.com/,https://offers.ninja/provider/hostodo/
+kamatera,Kamatera,vps,https://www.kamatera.com/,https://offers.ninja/provider/kamatera/
+salad,Salad,gpu,https://salad.com/,https://offers.ninja/provider/salad/
+thetaedgecloud,Theta EdgeCloud,gpu,https://www.thetaedgecloud.com/,https://offers.ninja/provider/thetaedgecloud/
+e2e-networks,E2E Networks,gpu,https://www.e2enetworks.com/,https://offers.ninja/provider/e2e-networks/
+latitude,Latitude.sh,gpu,https://www.latitude.sh/,https://offers.ninja/provider/latitude/
+vultr,Vultr,vps|gpu,https://www.vultr.com/,https://offers.ninja/provider/vultr/
+scaleway,Scaleway,vps,https://www.scaleway.com/,https://offers.ninja/provider/scaleway/
+cherry-servers,Cherry Servers,vps,https://www.cherryservers.com/,https://offers.ninja/provider/cherry-servers/
+oplink,Oplink,vps,https://oplink.net/,https://offers.ninja/provider/oplink/
+liveterminal,Liveterminal,vps,https://liveterminal.ai/,https://offers.ninja/provider/liveterminal/
+greenwebpage,Greenwebpage,vps,https://greenwebpage.com/,https://offers.ninja/provider/greenwebpage/
+servarica,Servarica,vps,https://servarica.com/,https://offers.ninja/provider/servarica/
+cloudserver,Cloudserver,vps,https://cloudserver.net/,https://offers.ninja/provider/cloudserver/
+boxcompute,BoxCompute,sandboxes,https://boxcompute.ai/,https://offers.ninja/provider/boxcompute/
+ouiheberg,OuiHeberg,vps,https://www.ouiheberg.com/en?ref=1416,https://offers.ninja/provider/ouiheberg/
+minimax,MiniMax,inference,https://www.minimax.io/,https://offers.ninja/provider/minimax/
+anthropic,Anthropic,inference,https://www.anthropic.com/,https://offers.ninja/provider/anthropic/
+openai,OpenAI,inference,https://openai.com/,https://offers.ninja/provider/openai/
+xai,xAI,inference,https://x.ai/,https://offers.ninja/provider/xai/
+google-ai-studio,Google AI Studio,inference,https://aistudio.google.com/,https://offers.ninja/provider/google-ai-studio/
+x-zoneservers,x-zoneservers,vps,https://x-zoneservers.com/vps-hosting,https://offers.ninja/provider/x-zoneservers/
+phylex,Phylex,vps,https://phylex.net/api/proxy/plans?type=kvm,https://offers.ninja/provider/phylex/
+hyperbolic,Hyperbolic,inference,https://hyperbolic.xyz/,https://offers.ninja/provider/hyperbolic/
+nexonhost-nexonhost-srl-romania-founded-2015,"NexonHost (NexonHost SRL, Romania, founded 2015)",vps,https://nexonhost.com/virtual-servers/linux-vps,https://offers.ninja/provider/nexonhost-nexonhost-srl-romania-founded-2015/
+weasel,Weasel,vps,https://weasel.cloud/en/vps/,https://offers.ninja/provider/weasel/
+orgo,Orgo,sandboxes,https://orgo.ai/,https://offers.ninja/provider/orgo/
+docker,Docker,sandboxes,https://www.docker.com/,https://offers.ninja/provider/docker/

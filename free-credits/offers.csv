@@ -1,0 +1,89 @@
+id,provider,title,areas,type,card_required,verified_at,offers_ninja_url
+gemini-developer-api-free-tier,google,Gemini Developer API free tier,ai-api,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/gemini-developer-api-free-tier/
+groqcloud-free-plan,groq,GroqCloud Free Plan,ai-api,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/groqcloud-free-plan/
+cloudflare-workers-ai-free-allocation,cloudflare,Workers AI daily free allocation,ai-api|coding-tools,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/cloudflare-workers-ai-free-allocation/
+cohere-trial-key,cohere,Cohere trial key,ai-api,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/cohere-trial-key/
+openrouter-free-models,openrouter,OpenRouter :free models,ai-api,ongoing-free-tier,unknown,2026-11-29,https://offers.ninja/free-credits/offers/openrouter-free-models/
+azure-for-students,azure,$100 Azure for Students,cloud-platform|vps|coding-tools,student-benefit,no,2026-11-29,https://offers.ninja/free-credits/offers/azure-for-students/
+cloudflare-workers-free,cloudflare,Workers Free plan,cloud-platform|coding-tools|serverless,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/cloudflare-workers-free/
+github-student-developer-pack,github,GitHub Student Developer Pack,cloud-platform|coding-tools,student-benefit,conditional,2026-11-29,https://offers.ninja/free-credits/offers/github-student-developer-pack/
+railway-free-and-trial,railway,Railway Free plan,cloud-platform|coding-tools|databases|managed-postgres|managed-mysql|managed-redis,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/railway-free-and-trial/
+render-free-web-services,render,Render Free web services,cloud-platform|coding-tools,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/render-free-web-services/
+supabase-free-plan,supabase,Supabase Free plan,cloud-platform|coding-tools|databases|managed-postgres|object-storage,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/supabase-free-plan/
+github-codespaces-included-quota,github,Codespaces personal included quota,cloud-platform|coding-tools,ongoing-free-tier,no,2026-11-29,https://offers.ninja/free-credits/offers/github-codespaces-included-quota/
+neon-free-plan,neon,Neon Free plan,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/neon-free-plan/
+aiven-postgresql-free,aiven,Free PostgreSQL,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/aiven-postgresql-free/
+railway-free-databases,railway,Databases on Railway Free,databases|managed-postgres|managed-mysql|managed-redis,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/railway-free-databases/
+upstash-redis-free,upstash,Upstash Redis Free,databases|managed-redis|key-value,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/upstash-redis-free/
+redis-cloud-essentials-free,redis,Redis Cloud Essentials Free,databases|managed-redis|key-value,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/redis-cloud-essentials-free/
+aiven-valkey-free,aiven,Free Valkey,databases|managed-redis|key-value,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/aiven-valkey-free/
+render-key-value-free,render,Render Key Value Free,databases|managed-redis,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/render-key-value-free/
+backblaze-b2-free,backblaze,B2 Cloud Storage free allowance,object-storage,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/backblaze-b2-free/
+fastly-object-storage-free,fastly,Fastly Object Storage free allowance,object-storage,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/fastly-object-storage-free/
+vercel-hobby-plan,vercel,Vercel Hobby plan,serverless,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/vercel-hobby-plan/
+netlify-free-plan,netlify,Netlify Free plan,serverless,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/netlify-free-plan/
+sentry-developer-free,sentry,Sentry Developer plan,monitoring,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/sentry-developer-free/
+better-stack-free,betterstack,Better Stack Free,monitoring,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/better-stack-free/
+grafana-cloud-free,grafana,Grafana Cloud Free,monitoring,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/grafana-cloud-free/
+uptimerobot-free,uptimerobot,UptimeRobot Free,monitoring,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/uptimerobot-free/
+healthchecks-hobbyist,healthchecks,Healthchecks Hobbyist,monitoring,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/healthchecks-hobbyist/
+resend-free,resend,Resend Free,email,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/resend-free/
+postmark-free,postmark,Postmark Free,email,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/postmark-free/
+mailtrap-email-sending-free,mailtrap,Mailtrap Email Sending Free,email,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/mailtrap-email-sending-free/
+mailgun-free,mailgun,Mailgun Free,email,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/mailgun-free/
+github-actions-free-allowance,github,GitHub Actions included compute,ci-cd,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/github-actions-free-allowance/
+circleci-free,circleci,CircleCI Free,ci-cd,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/circleci-free/
+buildkite-free,buildkite,Buildkite Free,ci-cd,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/buildkite-free/
+google-colab-free,google,Google Colab free notebooks,gpu,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/google-colab-free/
+kaggle-notebooks-free,kaggle,Kaggle Notebooks free GPU and TPU,gpu,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/kaggle-notebooks-free/
+huggingface-zerogpu-free,huggingface,ZeroGPU free daily quota,gpu,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/huggingface-zerogpu-free/
+e2b-hobby-credit,e2b,E2B Hobby sandbox credit,sandboxes,signup-credit,no,2026-11-30,https://offers.ninja/free-credits/offers/e2b-hobby-credit/
+daytona-free-trial,daytona,Daytona free compute trial,sandboxes,free-trial,no,2026-11-30,https://offers.ninja/free-credits/offers/daytona-free-trial/
+browserbase-free,browserbase,Browserbase Free,sandboxes,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/browserbase-free/
+browserless-free,browserless,Browserless Free,sandboxes,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/browserless-free/
+cloudflare-browser-run-free,cloudflare,Browser Run free allowance,sandboxes,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/cloudflare-browser-run-free/
+cloudflare-dns-free,cloudflare,Cloudflare DNS Free,domains,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/cloudflare-dns-free/
+hurricane-electric-free-dns,hurricane-electric,Hurricane Electric Free DNS,domains,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/hurricane-electric-free-dns/
+namecom-student-domain,namecom,Student Pack free domain,domains,student-benefit,unknown,2026-11-30,https://offers.ninja/free-credits/offers/namecom-student-domain/
+namecheap-student-me-domain,namecheap,Student Pack .me domain,domains,student-benefit,unknown,2026-11-30,https://offers.ninja/free-credits/offers/namecheap-student-me-domain/
+tech-student-domain,tech,Student Pack .TECH domain,domains,student-benefit,unknown,2026-11-30,https://offers.ninja/free-credits/offers/tech-student-domain/
+mongodb-atlas-free-tier,mongodb,MongoDB Atlas Free (M0),databases|document-databases|vector-search|search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/mongodb-atlas-free-tier/
+firebase-firestore-spark,firebase,Cloud Firestore Spark free quota,databases|document-databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/firebase-firestore-spark/
+appwrite-cloud-free,appwrite,Appwrite Cloud Free,databases|document-databases,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/appwrite-cloud-free/
+convex-free,convex,Convex Free plan,databases|document-databases,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/convex-free/
+couchbase-capella-free-tier,couchbase,Couchbase Capella Free Tier,databases|document-databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/couchbase-capella-free-tier/
+turso-cloud-free,turso,Turso Cloud Free,databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/turso-cloud-free/
+cloudflare-d1-free,cloudflare,Cloudflare D1 Workers Free,databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/cloudflare-d1-free/
+sqlite-cloud-free,sqlite-cloud,SQLite Cloud Free,databases,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/sqlite-cloud-free/
+surrealdb-earth-free,surrealdb,SurrealDB Earth Free,databases|document-databases|vector-search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/surrealdb-earth-free/
+singlestore-shared-free,singlestore,SingleStore Helios Shared free cluster,databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/singlestore-shared-free/
+pinecone-starter,pinecone,Pinecone Starter,vector-search|search,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/pinecone-starter/
+qdrant-cloud-free,qdrant,Qdrant Cloud Free Tier,vector-search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/qdrant-cloud-free/
+weaviate-cloud-free,weaviate,Weaviate Cloud Free cluster,vector-search|search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/weaviate-cloud-free/
+zilliz-cloud-free,zilliz,Zilliz Cloud Free cluster,vector-search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/zilliz-cloud-free/
+upstash-vector-free,upstash,Upstash Vector Free,vector-search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/upstash-vector-free/
+aiven-opensearch-free,aiven,Aiven for OpenSearch Free,search|vector-search|databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/aiven-opensearch-free/
+algolia-free,algolia,Algolia Free plan,search,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/algolia-free/
+yugabytedb-aeon-serverless-postgres,yugabyte,YugabyteDB Aeon Serverless Postgres,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/yugabytedb-aeon-serverless-postgres/
+prisma-postgres-free,prisma,Prisma Postgres Free,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/prisma-postgres-free/
+tidb-cloud-starter-mysql-free,tidb-cloud,TiDB Cloud Starter MySQL-compatible free quota,databases|managed-mysql,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/tidb-cloud-starter-mysql-free/
+tidb-cloud-starter-postgresql-preview,tidb-cloud,TiDB Cloud Starter Postgres preview,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/tidb-cloud-starter-postgresql-preview/
+cloudflare-workers-kv-free,cloudflare,Cloudflare Workers KV Free,databases|key-value,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/cloudflare-workers-kv-free/
+vercel-global-config-hobby,vercel,Vercel Global Config Hobby allowance,key-value,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/vercel-global-config-hobby/
+firebase-realtime-database-spark,firebase,Firebase Realtime Database Spark quota,databases|key-value,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/firebase-realtime-database-spark/
+ibm-cloudant-lite,ibm,IBM Cloudant Lite,databases|document-databases,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/ibm-cloudant-lite/
+layerbase-free-databases,layerbase,Layerbase Free database hosting,databases|managed-postgres|managed-redis|document-databases,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/layerbase-free-databases/
+hornethive-postgres-free,hornethive,HornetHive Free PostgreSQL,databases|managed-postgres,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/hornethive-postgres-free/
+brevo-free,brevo,Brevo Free plan,email,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/brevo-free/
+bitbucket-pipelines-free,bitbucket,Bitbucket Pipelines Free,ci-cd,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/bitbucket-pipelines-free/
+codemagic-free,codemagic,Codemagic Free plan,ci-cd,ongoing-free-tier,unknown,2026-11-30,https://offers.ninja/free-credits/offers/codemagic-free/
+tigris-object-storage-free,tigris,Tigris Object Storage Free,object-storage,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/tigris-object-storage-free/
+filebase-free,filebase,Filebase Free tier,object-storage,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/filebase-free/
+ovhcloud-ai-endpoints-anonymous,ovh,OVHcloud AI Endpoints anonymous access,ai-api,ongoing-free-tier,no,2026-11-30,https://offers.ninja/free-credits/offers/ovhcloud-ai-endpoints-anonymous/
+neo4j-auradb-free,neo4j,AuraDB Free,databases,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/neo4j-auradb-free/
+aws-amplify-gen3-basic,aws-amplify,Amplify Gen 3 Basic,cloud-platform|serverless,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/aws-amplify-gen3-basic/
+gitlab-free,gitlab,GitLab Free,ci-cd|coding-tools,ongoing-free-tier,conditional,2026-12-10,https://offers.ninja/free-credits/offers/gitlab-free/
+mailjet-free-plan,mailjet,Mailjet Free,email,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/mailjet-free-plan/
+new-relic-free,new-relic,New Relic Free,monitoring,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/new-relic-free/
+posthog-free,posthog,PostHog Free,monitoring,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/posthog-free/
+axiom-personal-free,axiom,Axiom Personal,monitoring,ongoing-free-tier,no,2026-12-10,https://offers.ninja/free-credits/offers/axiom-personal-free/

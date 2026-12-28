@@ -1,0 +1,2064 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28",
+  "count": 226,
+  "records": [
+    {
+      "slug": "hetzner",
+      "name": "Hetzner",
+      "categories": [
+        "vps",
+        "gpu"
+      ],
+      "url": "https://www.hetzner.com/cloud/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hetzner/"
+    },
+    {
+      "slug": "netcup",
+      "name": "netcup",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.netcup.com/en/server/vps",
+      "offersNinjaUrl": "https://offers.ninja/provider/netcup/"
+    },
+    {
+      "slug": "contabo",
+      "name": "Contabo",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://contabo.com/en/vps/",
+      "offersNinjaUrl": "https://offers.ninja/provider/contabo/"
+    },
+    {
+      "slug": "runpod",
+      "name": "RunPod",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.runpod.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/runpod/"
+    },
+    {
+      "slug": "lambda",
+      "name": "Lambda",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://lambdalabs.com/service/gpu-cloud",
+      "offersNinjaUrl": "https://offers.ninja/provider/lambda/"
+    },
+    {
+      "slug": "modal",
+      "name": "Modal",
+      "categories": [
+        "gpu",
+        "sandboxes",
+        "inference"
+      ],
+      "url": "https://modal.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/modal/"
+    },
+    {
+      "slug": "daytona",
+      "name": "Daytona",
+      "categories": [
+        "gpu",
+        "sandboxes"
+      ],
+      "url": "https://www.daytona.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/daytona/"
+    },
+    {
+      "slug": "e2b",
+      "name": "E2B",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://e2b.dev/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/e2b/"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://openrouter.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/openrouter/"
+    },
+    {
+      "slug": "deepinfra",
+      "name": "DeepInfra",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://deepinfra.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/deepinfra/"
+    },
+    {
+      "slug": "groq",
+      "name": "Groq",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://groq.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/groq/"
+    },
+    {
+      "slug": "together",
+      "name": "Together AI",
+      "categories": [
+        "inference",
+        "gpu",
+        "sandboxes"
+      ],
+      "url": "https://www.together.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/together/"
+    },
+    {
+      "slug": "fireworks",
+      "name": "Fireworks AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://fireworks.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/fireworks/"
+    },
+    {
+      "slug": "cerebras",
+      "name": "Cerebras",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.cerebras.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cerebras/"
+    },
+    {
+      "slug": "nebius",
+      "name": "Nebius",
+      "categories": [
+        "inference",
+        "gpu"
+      ],
+      "url": "https://nebius.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/nebius/"
+    },
+    {
+      "slug": "siliconflow",
+      "name": "SiliconFlow",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://siliconflow.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/siliconflow/"
+    },
+    {
+      "slug": "coreweave",
+      "name": "CoreWeave",
+      "categories": [
+        "inference",
+        "gpu"
+      ],
+      "url": "https://www.coreweave.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/coreweave/"
+    },
+    {
+      "slug": "sambanova",
+      "name": "SambaNova",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://sambanova.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/sambanova/"
+    },
+    {
+      "slug": "bedrock",
+      "name": "Amazon Bedrock",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://aws.amazon.com/bedrock/",
+      "offersNinjaUrl": "https://offers.ninja/provider/bedrock/"
+    },
+    {
+      "slug": "google",
+      "name": "Google Vertex AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://cloud.google.com/vertex-ai",
+      "offersNinjaUrl": "https://offers.ninja/provider/google/"
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "categories": [
+        "inference",
+        "sandboxes"
+      ],
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cloudflare/"
+    },
+    {
+      "slug": "digitalocean",
+      "name": "DigitalOcean",
+      "categories": [
+        "inference",
+        "gpu",
+        "vps"
+      ],
+      "url": "https://www.digitalocean.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/digitalocean/"
+    },
+    {
+      "slug": "parasail",
+      "name": "Parasail",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://parasail.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/parasail/"
+    },
+    {
+      "slug": "mistral",
+      "name": "Mistral",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://mistral.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/mistral/"
+    },
+    {
+      "slug": "crusoe",
+      "name": "Crusoe",
+      "categories": [
+        "inference",
+        "gpu"
+      ],
+      "url": "https://crusoe.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/crusoe/"
+    },
+    {
+      "slug": "baseten",
+      "name": "BaseTen",
+      "categories": [
+        "inference",
+        "gpu",
+        "sandboxes"
+      ],
+      "url": "https://www.baseten.co/",
+      "offersNinjaUrl": "https://offers.ninja/provider/baseten/"
+    },
+    {
+      "slug": "novita",
+      "name": "Novita AI",
+      "categories": [
+        "inference",
+        "sandboxes"
+      ],
+      "url": "https://novita.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/novita/"
+    },
+    {
+      "slug": "z-ai",
+      "name": "Z.ai",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://z.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/z-ai/"
+    },
+    {
+      "slug": "azure",
+      "name": "Azure",
+      "categories": [
+        "inference",
+        "gpu"
+      ],
+      "url": "https://azure.microsoft.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/azure/"
+    },
+    {
+      "slug": "servury",
+      "name": "Servury",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://servury.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/servury/"
+    },
+    {
+      "slug": "dedirock",
+      "name": "DediRock",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://billing.dedirock.com/aff.php?aff=1110",
+      "offersNinjaUrl": "https://offers.ninja/provider/dedirock/"
+    },
+    {
+      "slug": "datapasa",
+      "name": "Datapasa",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://datapasa.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/datapasa/"
+    },
+    {
+      "slug": "vpspioneer",
+      "name": "VPSPioneer",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://vpspioneer.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vpspioneer/"
+    },
+    {
+      "slug": "softshellweb",
+      "name": "SoftShellWeb",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://softshellweb.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/softshellweb/"
+    },
+    {
+      "slug": "alibaba-cloud",
+      "name": "Alibaba Cloud",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.alibabacloud.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/alibaba-cloud/"
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.deepseek.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/deepseek/"
+    },
+    {
+      "slug": "relace",
+      "name": "Relace",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://relace.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/relace/"
+    },
+    {
+      "slug": "wafer",
+      "name": "Wafer",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://wafer.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/wafer/"
+    },
+    {
+      "slug": "sail-research",
+      "name": "Sail Research",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://sailresearch.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/sail-research/"
+    },
+    {
+      "slug": "morph",
+      "name": "Morph",
+      "categories": [
+        "inference",
+        "sandboxes"
+      ],
+      "url": "https://morphllm.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/morph/"
+    },
+    {
+      "slug": "akashml",
+      "name": "AkashML",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://akashml.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/akashml/"
+    },
+    {
+      "slug": "makora",
+      "name": "Makora",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://makora.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/makora/"
+    },
+    {
+      "slug": "io-net",
+      "name": "io.net",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://io.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/io-net/"
+    },
+    {
+      "slug": "streamlake",
+      "name": "StreamLake",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://streamlake.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/streamlake/"
+    },
+    {
+      "slug": "venice",
+      "name": "Venice",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://venice.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/venice/"
+    },
+    {
+      "slug": "baidu",
+      "name": "Baidu Qianfan",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://cloud.baidu.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/baidu/"
+    },
+    {
+      "slug": "tenstorrent",
+      "name": "Tenstorrent",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://tenstorrent.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/tenstorrent/"
+    },
+    {
+      "slug": "inceptron",
+      "name": "Inceptron",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://inceptron.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/inceptron/"
+    },
+    {
+      "slug": "primeintellect",
+      "name": "PrimeIntellect",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://primeintellect.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/primeintellect/"
+    },
+    {
+      "slug": "near-ai",
+      "name": "Near AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://near.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/near-ai/"
+    },
+    {
+      "slug": "reka-ai",
+      "name": "Reka AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://reka.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/reka-ai/"
+    },
+    {
+      "slug": "darkbloom",
+      "name": "Darkbloom",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://darkbloom.dev/",
+      "offersNinjaUrl": "https://offers.ninja/provider/darkbloom/"
+    },
+    {
+      "slug": "vastai",
+      "name": "Vast.ai",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://console.vast.ai/api/v0/bundles/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vastai/"
+    },
+    {
+      "slug": "gpuai",
+      "name": "GPU.ai",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://gpu.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/gpuai/"
+    },
+    {
+      "slug": "omegagradient",
+      "name": "Omega Gradient",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://omegagradient.com/api/market/catalog",
+      "offersNinjaUrl": "https://offers.ninja/provider/omegagradient/"
+    },
+    {
+      "slug": "runcrate",
+      "name": "Runcrate",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.runcrate.ai/api/gpu-pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/runcrate/"
+    },
+    {
+      "slug": "lium",
+      "name": "Lium",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://lium.io/pricing.json",
+      "offersNinjaUrl": "https://offers.ninja/provider/lium/"
+    },
+    {
+      "slug": "massedcompute",
+      "name": "Massed Compute",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://vm.massedcompute.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/massedcompute/"
+    },
+    {
+      "slug": "akash",
+      "name": "Akash Network",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://console-api.akash.network/v1/gpu-prices",
+      "offersNinjaUrl": "https://offers.ninja/provider/akash/"
+    },
+    {
+      "slug": "openrelay",
+      "name": "OpenRelay",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://api.openrelay.inc/v1/public/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/openrelay/"
+    },
+    {
+      "slug": "hexgrid",
+      "name": "HexGrid",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://hexgrid.cloud/gpus",
+      "offersNinjaUrl": "https://offers.ninja/provider/hexgrid/"
+    },
+    {
+      "slug": "spheron",
+      "name": "Spheron",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.spheron.ai/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/provider/spheron/"
+    },
+    {
+      "slug": "verda",
+      "name": "Verdaiformerly DataCrunch",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://verda.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/verda/"
+    },
+    {
+      "slug": "aws",
+      "name": "Amazon Web Services",
+      "categories": [
+        "gpu",
+        "vps"
+      ],
+      "url": "https://aws.amazon.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/aws/"
+    },
+    {
+      "slug": "seeweb",
+      "name": "Seeweb",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.seeweb.it/en/products/cloud-server-gpu",
+      "offersNinjaUrl": "https://offers.ninja/provider/seeweb/"
+    },
+    {
+      "slug": "acecloud",
+      "name": "AceCloud",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://acecloud.ai/pricing/linux/inr/noida/nvidia-h200-nvl/",
+      "offersNinjaUrl": "https://offers.ninja/provider/acecloud/"
+    },
+    {
+      "slug": "oci",
+      "name": "Oracle Cloud Infrastructure",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.oracle.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/oci/"
+    },
+    {
+      "slug": "hyperstack",
+      "name": "Hyperstack",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.hyperstack.cloud/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hyperstack/"
+    },
+    {
+      "slug": "cyfutureai",
+      "name": "Cyfuture AI",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://cyfuture.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/cyfutureai/"
+    },
+    {
+      "slug": "oblivus",
+      "name": "Oblivus",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://oblivus.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/oblivus/"
+    },
+    {
+      "slug": "cerebrium",
+      "name": "Cerebrium",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://cerebrium.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/cerebrium/"
+    },
+    {
+      "slug": "denvr",
+      "name": "Denvr Cloud",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.denvrdata.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/denvr/"
+    },
+    {
+      "slug": "koyeb",
+      "name": "Koyeb",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.koyeb.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/koyeb/"
+    },
+    {
+      "slug": "geodd",
+      "name": "Geodd",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://geodd.io/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/geodd/"
+    },
+    {
+      "slug": "swissgpu",
+      "name": "SwissGPU",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.swissgpu.ch/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/swissgpu/"
+    },
+    {
+      "slug": "jarvislabs",
+      "name": "JarvisLabs",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://jarvislabs.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/jarvislabs/"
+    },
+    {
+      "slug": "gpuhub",
+      "name": "GPUhub",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.gpuhub.com/api/v1/gpu%5Ftype/gpu-offerings",
+      "offersNinjaUrl": "https://offers.ninja/provider/gpuhub/"
+    },
+    {
+      "slug": "northflank",
+      "name": "Northflank",
+      "categories": [
+        "sandboxes",
+        "gpu"
+      ],
+      "url": "https://northflank.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
+    },
+    {
+      "slug": "ovh",
+      "name": "OVHcloud",
+      "categories": [
+        "gpu",
+        "vps"
+      ],
+      "url": "https://www.ovhcloud.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/ovh/"
+    },
+    {
+      "slug": "civo",
+      "name": "Civo",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.civo.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/civo/"
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://gcore.com/pricing/ai",
+      "offersNinjaUrl": "https://offers.ninja/provider/gcore/"
+    },
+    {
+      "slug": "fal",
+      "name": "Fal",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://fal.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/fal/"
+    },
+    {
+      "slug": "upcloud",
+      "name": "UpCloud",
+      "categories": [
+        "gpu",
+        "vps"
+      ],
+      "url": "https://api.upcloud.com/1.3/price",
+      "offersNinjaUrl": "https://offers.ninja/provider/upcloud/"
+    },
+    {
+      "slug": "thundercompute",
+      "name": "Thunder Compute",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.thundercompute.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/thundercompute/"
+    },
+    {
+      "slug": "leafcloud",
+      "name": "Leafcloud",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://leaf.cloud/pricing/",
+      "offersNinjaUrl": "https://offers.ninja/provider/leafcloud/"
+    },
+    {
+      "slug": "hyperai",
+      "name": "HyperAI",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://hyper.ai/en/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/hyperai/"
+    },
+    {
+      "slug": "packetai",
+      "name": "packet.ai",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://packet.ai/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/packetai/"
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://replicate.com/pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/replicate/"
+    },
+    {
+      "slug": "beam",
+      "name": "Beam",
+      "categories": [
+        "sandboxes",
+        "gpu"
+      ],
+      "url": "https://beam.cloud/",
+      "offersNinjaUrl": "https://offers.ninja/provider/beam/"
+    },
+    {
+      "slug": "enverge",
+      "name": "Enverge",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://enverge.ai/gpu-pricing",
+      "offersNinjaUrl": "https://offers.ninja/provider/enverge/"
+    },
+    {
+      "slug": "sesterce",
+      "name": "Sesterce",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://sesterce.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/sesterce/"
+    },
+    {
+      "slug": "linode",
+      "name": "Linode / Akamai",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.linode.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/linode/"
+    },
+    {
+      "slug": "runloop",
+      "name": "Runloop",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://www.runloop.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/runloop/"
+    },
+    {
+      "slug": "vercel",
+      "name": "Vercel",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://vercel.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vercel/"
+    },
+    {
+      "slug": "sprites",
+      "name": "Sprites",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://sprites.dev/",
+      "offersNinjaUrl": "https://offers.ninja/provider/sprites/"
+    },
+    {
+      "slug": "superserve",
+      "name": "Superserve",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://superserve.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/superserve/"
+    },
+    {
+      "slug": "freestyle",
+      "name": "Freestyle",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://freestyle.sh/",
+      "offersNinjaUrl": "https://offers.ninja/provider/freestyle/"
+    },
+    {
+      "slug": "boat",
+      "name": "Boat",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://boat.dev/",
+      "offersNinjaUrl": "https://offers.ninja/provider/boat/"
+    },
+    {
+      "slug": "tensorlake",
+      "name": "Tensorlake",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://tensorlake.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/tensorlake/"
+    },
+    {
+      "slug": "platinum",
+      "name": "Platinum",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://platinum.dev/",
+      "offersNinjaUrl": "https://offers.ninja/provider/platinum/"
+    },
+    {
+      "slug": "railway",
+      "name": "Railway",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://railway.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/railway/"
+    },
+    {
+      "slug": "bagevm",
+      "name": "BAGEVM",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.bagevm.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/bagevm/"
+    },
+    {
+      "slug": "enderhost",
+      "name": "EnderHost",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://enderhost.co/",
+      "offersNinjaUrl": "https://offers.ninja/provider/enderhost/"
+    },
+    {
+      "slug": "servitro",
+      "name": "Servitro",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://servitro.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/servitro/"
+    },
+    {
+      "slug": "kimi",
+      "name": "Moonshot AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://moonshot.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/kimi/"
+    },
+    {
+      "slug": "vds-net",
+      "name": "VDS.NET",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://vds.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vds-net/"
+    },
+    {
+      "slug": "racknerd",
+      "name": "RackNerd",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://my.racknerd.com/aff.php?aff=22785",
+      "offersNinjaUrl": "https://offers.ninja/provider/racknerd/"
+    },
+    {
+      "slug": "dewlance",
+      "name": "Dewlance",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://dewlance.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/dewlance/"
+    },
+    {
+      "slug": "centrixnodes",
+      "name": "Centrixnodes",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://centrixnodes.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/centrixnodes/"
+    },
+    {
+      "slug": "pawnhoster",
+      "name": "Pawnhoster",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://pawnhoster.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/pawnhoster/"
+    },
+    {
+      "slug": "vm6",
+      "name": "Vm6",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://vm6.co.uk/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vm6/"
+    },
+    {
+      "slug": "smokyhosts",
+      "name": "Smokyhosts",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://smokyhosts.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/smokyhosts/"
+    },
+    {
+      "slug": "cloudblast",
+      "name": "Cloudblast",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cloudblast.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cloudblast/"
+    },
+    {
+      "slug": "infrawire",
+      "name": "Infrawire",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://infrawire.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/infrawire/"
+    },
+    {
+      "slug": "linceris",
+      "name": "Linceris",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://linceris.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/linceris/"
+    },
+    {
+      "slug": "noez",
+      "name": "Noez",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://noez.de/",
+      "offersNinjaUrl": "https://offers.ninja/provider/noez/"
+    },
+    {
+      "slug": "hostsailor",
+      "name": "Hostsailor",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostsailor.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostsailor/"
+    },
+    {
+      "slug": "airnode",
+      "name": "Airnode",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://airnode.nl/",
+      "offersNinjaUrl": "https://offers.ninja/provider/airnode/"
+    },
+    {
+      "slug": "paradisehosting",
+      "name": "Paradisehosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://paradisehosting.xyz/",
+      "offersNinjaUrl": "https://offers.ninja/provider/paradisehosting/"
+    },
+    {
+      "slug": "quickservers",
+      "name": "Quickservers",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://quickservers.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/quickservers/"
+    },
+    {
+      "slug": "hostaddon",
+      "name": "Hostaddon",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostaddon.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostaddon/"
+    },
+    {
+      "slug": "cubepath",
+      "name": "Cubepath",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cubepath.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cubepath/"
+    },
+    {
+      "slug": "mejiro",
+      "name": "Mejiro",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://mejiro.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/mejiro/"
+    },
+    {
+      "slug": "rafftechnologies",
+      "name": "Rafftechnologies",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://rafftechnologies.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/rafftechnologies/"
+    },
+    {
+      "slug": "littlecreekhosting",
+      "name": "Littlecreekhosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://littlecreekhosting.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/littlecreekhosting/"
+    },
+    {
+      "slug": "myhbd",
+      "name": "Myhbd",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://myhbd.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/myhbd/"
+    },
+    {
+      "slug": "solidvps",
+      "name": "Solidvps",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://solidvps.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/solidvps/"
+    },
+    {
+      "slug": "prohosting24",
+      "name": "ProHosting24",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://prohosting24.de/",
+      "offersNinjaUrl": "https://offers.ninja/provider/prohosting24/"
+    },
+    {
+      "slug": "cloudcone",
+      "name": "CloudCone",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cloudcone.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cloudcone/"
+    },
+    {
+      "slug": "rackoona",
+      "name": "Rackoona",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://rackoona.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/rackoona/"
+    },
+    {
+      "slug": "hosthatch",
+      "name": "Hosthatch",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hosthatch.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hosthatch/"
+    },
+    {
+      "slug": "purevoltage",
+      "name": "Purevoltage",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://purevoltage.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/purevoltage/"
+    },
+    {
+      "slug": "hostbrr",
+      "name": "Hostbrr",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostbrr.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostbrr/"
+    },
+    {
+      "slug": "d4networks",
+      "name": "D4 Networks",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://d4networks.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/d4networks/"
+    },
+    {
+      "slug": "ava",
+      "name": "Ava",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://ava.hosting/",
+      "offersNinjaUrl": "https://offers.ninja/provider/ava/"
+    },
+    {
+      "slug": "deluxhost",
+      "name": "DeluxHost",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://deluxhost.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/deluxhost/"
+    },
+    {
+      "slug": "dartnode",
+      "name": "DartNode",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://dartnode.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/dartnode/"
+    },
+    {
+      "slug": "ethernetservers",
+      "name": "Ethernetservers",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://ethernetservers.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/ethernetservers/"
+    },
+    {
+      "slug": "netzdachs",
+      "name": "Netzdachs",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://netzdachs.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/netzdachs/"
+    },
+    {
+      "slug": "serverscamp",
+      "name": "Serverscamp",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://serverscamp.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/serverscamp/"
+    },
+    {
+      "slug": "vpslayer",
+      "name": "Vpslayer",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://vpslayer.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
+    },
+    {
+      "slug": "khanwebhost",
+      "name": "Khanwebhost",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://khanwebhost.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/khanwebhost/"
+    },
+    {
+      "slug": "hostdare",
+      "name": "Hostdare",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostdare.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostdare/"
+    },
+    {
+      "slug": "xeniahosting",
+      "name": "XeniaHosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://xeniahosting.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/xeniahosting/"
+    },
+    {
+      "slug": "fourplex",
+      "name": "Fourplex",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://fourplex.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/fourplex/"
+    },
+    {
+      "slug": "hostnoc",
+      "name": "Hostnoc",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostnoc.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostnoc/"
+    },
+    {
+      "slug": "tnahosting",
+      "name": "Tnahosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://tnahosting.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/tnahosting/"
+    },
+    {
+      "slug": "hostpapa",
+      "name": "Hostpapa",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostpapa.ca/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostpapa/"
+    },
+    {
+      "slug": "aspirehosting",
+      "name": "Aspirehosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://aspirehosting.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/aspirehosting/"
+    },
+    {
+      "slug": "metricservers",
+      "name": "Metricservers",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://metricservers.co.uk/",
+      "offersNinjaUrl": "https://offers.ninja/provider/metricservers/"
+    },
+    {
+      "slug": "hostishere",
+      "name": "Hostishere",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostishere.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostishere/"
+    },
+    {
+      "slug": "hostnamaste",
+      "name": "Hostnamaste",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostnamaste.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostnamaste/"
+    },
+    {
+      "slug": "privatebyte",
+      "name": "Privatebyte",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://privatebyte.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/privatebyte/"
+    },
+    {
+      "slug": "packetsdecreaser",
+      "name": "Packets Decreaser",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://packets-decreaser.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/packetsdecreaser/"
+    },
+    {
+      "slug": "novacloudhosting",
+      "name": "Novacloud Hosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://novacloud-hosting.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/novacloudhosting/"
+    },
+    {
+      "slug": "koanode",
+      "name": "Koanode",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://koanode.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/koanode/"
+    },
+    {
+      "slug": "orangevps",
+      "name": "Orangevps",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://orangevps.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/orangevps/"
+    },
+    {
+      "slug": "chunkserve",
+      "name": "ChunkServe",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://chunkserve.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/chunkserve/"
+    },
+    {
+      "slug": "bero-host",
+      "name": "BERO Host",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://bero-host.de/",
+      "offersNinjaUrl": "https://offers.ninja/provider/bero-host/"
+    },
+    {
+      "slug": "royal-server",
+      "name": "Royal Server",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://royal-server.ro/",
+      "offersNinjaUrl": "https://offers.ninja/provider/royal-server/"
+    },
+    {
+      "slug": "nolimitcloud",
+      "name": "NolimitHost",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://nolimitcloud.eu/",
+      "offersNinjaUrl": "https://offers.ninja/provider/nolimitcloud/"
+    },
+    {
+      "slug": "calibernode",
+      "name": "CaliberNode",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://calibernode.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/calibernode/"
+    },
+    {
+      "slug": "arct",
+      "name": "Arct",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://arct.cloud/",
+      "offersNinjaUrl": "https://offers.ninja/provider/arct/"
+    },
+    {
+      "slug": "clusterhosting",
+      "name": "ClusterHosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://clusterhosting.cloud/",
+      "offersNinjaUrl": "https://offers.ninja/provider/clusterhosting/"
+    },
+    {
+      "slug": "interserver",
+      "name": "InterServer",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.interserver.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/interserver/"
+    },
+    {
+      "slug": "hostwinds",
+      "name": "Hostwinds",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.hostwinds.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostwinds/"
+    },
+    {
+      "slug": "virmach",
+      "name": "VirMach",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://virmach.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/virmach/"
+    },
+    {
+      "slug": "hosteons",
+      "name": "HostEONS",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hosteons.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hosteons/"
+    },
+    {
+      "slug": "aruba-cloud",
+      "name": "Aruba Cloud",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.arubacloud.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/aruba-cloud/"
+    },
+    {
+      "slug": "cloudfanatic",
+      "name": "CloudFanatic",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cloudfanatic.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cloudfanatic/"
+    },
+    {
+      "slug": "ionos",
+      "name": "IONOS",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.ionos.com",
+      "offersNinjaUrl": "https://offers.ninja/provider/ionos/"
+    },
+    {
+      "slug": "hostkey",
+      "name": "HOSTKEY",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostkey.com",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostkey/"
+    },
+    {
+      "slug": "hostpro",
+      "name": "HostPro",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostpro.com",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostpro/"
+    },
+    {
+      "slug": "myvirtualserver",
+      "name": "myVirtualserver",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://myvirtualserver.com",
+      "offersNinjaUrl": "https://offers.ninja/provider/myvirtualserver/"
+    },
+    {
+      "slug": "liteserver",
+      "name": "LiteServer",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://liteserver.nl",
+      "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
+    },
+    {
+      "slug": "hostup",
+      "name": "HostUp",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostup.se",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostup/"
+    },
+    {
+      "slug": "hostinger",
+      "name": "Hostinger",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.hostinger.com",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostinger/"
+    },
+    {
+      "slug": "hostworld",
+      "name": "Hostworld",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostworld.uk",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostworld/"
+    },
+    {
+      "slug": "unesty",
+      "name": "Unesty",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://unesty.net",
+      "offersNinjaUrl": "https://offers.ninja/provider/unesty/"
+    },
+    {
+      "slug": "bytehosting",
+      "name": "ByteHosting",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://bytehosting.cloud",
+      "offersNinjaUrl": "https://offers.ninja/provider/bytehosting/"
+    },
+    {
+      "slug": "instabox",
+      "name": "InstaBox",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://instabox.sh/",
+      "offersNinjaUrl": "https://offers.ninja/provider/instabox/"
+    },
+    {
+      "slug": "upstash",
+      "name": "Upstash Box",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://upstash.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/upstash/"
+    },
+    {
+      "slug": "lizard",
+      "name": "Lizard",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://lizard.build/",
+      "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
+    },
+    {
+      "slug": "decart",
+      "name": "Decart",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://decart.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/decart/"
+    },
+    {
+      "slug": "cohere",
+      "name": "Cohere",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://cohere.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cohere/"
+    },
+    {
+      "slug": "inference-net",
+      "name": "Inference.net",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://inference.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/inference-net/"
+    },
+    {
+      "slug": "friendli-ai",
+      "name": "FriendliAI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://friendli.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/friendli-ai/"
+    },
+    {
+      "slug": "entrim",
+      "name": "Entrim",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://entrim.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/entrim/"
+    },
+    {
+      "slug": "trusted-router",
+      "name": "TrustedRouter",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://trustedrouter.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/trusted-router/"
+    },
+    {
+      "slug": "blaxel",
+      "name": "Blaxel",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://blaxel.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/blaxel/"
+    },
+    {
+      "slug": "codesandbox",
+      "name": "CodeSandbox",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://codesandbox.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/codesandbox/"
+    },
+    {
+      "slug": "boxd",
+      "name": "boxd",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://boxd.sh/",
+      "offersNinjaUrl": "https://offers.ninja/provider/boxd/"
+    },
+    {
+      "slug": "hopx",
+      "name": "HopX",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://hopx.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hopx/"
+    },
+    {
+      "slug": "tenki",
+      "name": "Luxor Agent Cloud",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://luxor.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/tenki/"
+    },
+    {
+      "slug": "eden-ai",
+      "name": "Eden AI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://edenai.co/",
+      "offersNinjaUrl": "https://offers.ninja/provider/eden-ai/"
+    },
+    {
+      "slug": "vpsnerds",
+      "name": "Vpsnerds",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://vpsnerds.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vpsnerds/"
+    },
+    {
+      "slug": "serverhost",
+      "name": "Serverhost",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://serverhost.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
+    },
+    {
+      "slug": "cometvps",
+      "name": "Cometvps",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cometvps.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cometvps/"
+    },
+    {
+      "slug": "hostodo",
+      "name": "Hostodo",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://hostodo.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hostodo/"
+    },
+    {
+      "slug": "kamatera",
+      "name": "Kamatera",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.kamatera.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/kamatera/"
+    },
+    {
+      "slug": "salad",
+      "name": "Salad",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://salad.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/salad/"
+    },
+    {
+      "slug": "thetaedgecloud",
+      "name": "Theta EdgeCloud",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.thetaedgecloud.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/thetaedgecloud/"
+    },
+    {
+      "slug": "e2e-networks",
+      "name": "E2E Networks",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.e2enetworks.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/e2e-networks/"
+    },
+    {
+      "slug": "latitude",
+      "name": "Latitude.sh",
+      "categories": [
+        "gpu"
+      ],
+      "url": "https://www.latitude.sh/",
+      "offersNinjaUrl": "https://offers.ninja/provider/latitude/"
+    },
+    {
+      "slug": "vultr",
+      "name": "Vultr",
+      "categories": [
+        "vps",
+        "gpu"
+      ],
+      "url": "https://www.vultr.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/vultr/"
+    },
+    {
+      "slug": "scaleway",
+      "name": "Scaleway",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.scaleway.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/scaleway/"
+    },
+    {
+      "slug": "cherry-servers",
+      "name": "Cherry Servers",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.cherryservers.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cherry-servers/"
+    },
+    {
+      "slug": "oplink",
+      "name": "Oplink",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://oplink.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/oplink/"
+    },
+    {
+      "slug": "liveterminal",
+      "name": "Liveterminal",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://liveterminal.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/liveterminal/"
+    },
+    {
+      "slug": "greenwebpage",
+      "name": "Greenwebpage",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://greenwebpage.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/greenwebpage/"
+    },
+    {
+      "slug": "servarica",
+      "name": "Servarica",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://servarica.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/servarica/"
+    },
+    {
+      "slug": "cloudserver",
+      "name": "Cloudserver",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://cloudserver.net/",
+      "offersNinjaUrl": "https://offers.ninja/provider/cloudserver/"
+    },
+    {
+      "slug": "boxcompute",
+      "name": "BoxCompute",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://boxcompute.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/boxcompute/"
+    },
+    {
+      "slug": "ouiheberg",
+      "name": "OuiHeberg",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.ouiheberg.com/en?ref=1416",
+      "offersNinjaUrl": "https://offers.ninja/provider/ouiheberg/"
+    },
+    {
+      "slug": "minimax",
+      "name": "MiniMax",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.minimax.io/",
+      "offersNinjaUrl": "https://offers.ninja/provider/minimax/"
+    },
+    {
+      "slug": "anthropic",
+      "name": "Anthropic",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.anthropic.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/anthropic/"
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://openai.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/openai/"
+    },
+    {
+      "slug": "xai",
+      "name": "xAI",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://x.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/xai/"
+    },
+    {
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://aistudio.google.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/google-ai-studio/"
+    },
+    {
+      "slug": "x-zoneservers",
+      "name": "x-zoneservers",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://x-zoneservers.com/vps-hosting",
+      "offersNinjaUrl": "https://offers.ninja/provider/x-zoneservers/"
+    },
+    {
+      "slug": "phylex",
+      "name": "Phylex",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://phylex.net/api/proxy/plans?type=kvm",
+      "offersNinjaUrl": "https://offers.ninja/provider/phylex/"
+    },
+    {
+      "slug": "hyperbolic",
+      "name": "Hyperbolic",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://hyperbolic.xyz/",
+      "offersNinjaUrl": "https://offers.ninja/provider/hyperbolic/"
+    },
+    {
+      "slug": "nexonhost-nexonhost-srl-romania-founded-2015",
+      "name": "NexonHost (NexonHost SRL, Romania, founded 2015)",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://nexonhost.com/virtual-servers/linux-vps",
+      "offersNinjaUrl": "https://offers.ninja/provider/nexonhost-nexonhost-srl-romania-founded-2015/"
+    },
+    {
+      "slug": "weasel",
+      "name": "Weasel",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://weasel.cloud/en/vps/",
+      "offersNinjaUrl": "https://offers.ninja/provider/weasel/"
+    },
+    {
+      "slug": "orgo",
+      "name": "Orgo",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://orgo.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/orgo/"
+    },
+    {
+      "slug": "docker",
+      "name": "Docker",
+      "categories": [
+        "sandboxes"
+      ],
+      "url": "https://www.docker.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/docker/"
+    }
+  ]
+}

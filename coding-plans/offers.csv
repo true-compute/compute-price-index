@@ -1,0 +1,71 @@
+id,provider,plan,price_json,availability,verified_at,pricing_url
+opencode-go,opencode,OpenCode Go,"{""amount"":10,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://opencode.ai/console/go
+opencode-go-plus,opencode,OpenCode Go Plus,"{""amount"":40,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://opencode.ai/console/go
+opencode-go-teams,opencode,OpenCode Go Teams,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""seatsIncluded"":1}",available,2026-11-25,https://opencode.ai/console/go
+command-code-go,command-code,Command Code Go,"{""amount"":1,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://commandcode.ai/pricing
+command-code-goat,command-code,Command Code GOAT,"{""amount"":10,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://commandcode.ai/pricing
+command-code-pro,command-code,Command Code Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://commandcode.ai/pricing
+command-code-max-10x,command-code,Command Code Max 10x,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://commandcode.ai/pricing
+command-code-max-20x,command-code,Command Code Max 20x,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://commandcode.ai/pricing
+claude-pro,anthropic,Claude Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://claude.com/pricing
+claude-max,anthropic,Claude Max,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://claude.com/pricing
+claude-ultra,anthropic,Claude Ultra,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://claude.com/pricing
+chatgpt-plus,openai,ChatGPT Plus,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://learn.chatgpt.com/docs/pricing
+chatgpt-pro-100,openai,ChatGPT Pro 100,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://learn.chatgpt.com/docs/pricing
+chatgpt-pro-200,openai,ChatGPT Pro 200,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://learn.chatgpt.com/docs/pricing
+chatgpt-pro-500,openai,ChatGPT Pro 500,"{""amount"":500,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://learn.chatgpt.com/docs/pricing
+google-ai-pro,google,Google AI Pro,"{""amount"":19.99,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://antigravity.google/pricing
+google-ai-ultra-5x,google,Google AI Ultra 5x,"{""amount"":99.99,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://antigravity.google/pricing
+google-ai-ultra-20x,google,Google AI Ultra 20x,"{""amount"":199.99,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://antigravity.google/pricing
+github-copilot-pro,github,GitHub Copilot Pro,"{""amount"":10,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://github.com/features/copilot/plans
+github-copilot-pro-plus,github,GitHub Copilot Pro+,"{""amount"":39,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://github.com/features/copilot/plans
+github-copilot-max,github,GitHub Copilot Max,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://github.com/features/copilot/plans
+kilo-pass-starter,kilo-code,Kilo Pass Starter,"{""amount"":19,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kilo.ai/pricing
+kilo-pass-pro,kilo-code,Kilo Pass Pro,"{""amount"":49,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kilo.ai/pricing
+kilo-pass-expert,kilo-code,Kilo Pass Expert,"{""amount"":199,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kilo.ai/pricing
+amp-megawatt,amp,Amp Megawatt,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://ampcode.com/pricing
+amp-gigawatt,amp,Amp Gigawatt,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://ampcode.com/pricing
+jetbrains-ai-pro,jetbrains,JetBrains AI Pro,"{""amount"":10,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://www.jetbrains.com/ai-ides/buy/
+jetbrains-ai-ultimate,jetbrains,JetBrains AI Ultimate,"{""amount"":30,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://www.jetbrains.com/ai-ides/buy/
+cline-pass,cline,ClinePass,"{""amount"":9.99,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://docs.cline.bot/getting-started/clinepass
+cursor-plus,cursor,Cursor Plus,"{""amount"":8,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://cursor.com/pricing
+cursor-premium,cursor,Cursor Premium,"{""amount"":30,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://cursor.com/pricing
+cursor-super,cursor,Cursor Super,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://cursor.com/pricing
+cursor-ultra,cursor,Cursor Ultra,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://cursor.com/pricing
+devin-pro,devin,Devin Desktop Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://devin.ai/pricing
+devin-max,devin,Devin Desktop Max,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://devin.ai/pricing
+glm-coding-lite,z-ai,GLM Coding Lite,"{""amount"":18,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $151.20/yr ($12.60/mo); quarterly $43.20/quarter.""}",available,2026-11-25,https://z.ai/subscribe
+glm-coding-pro,z-ai,GLM Coding Pro,"{""amount"":80,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $672/yr ($56/mo); quarterly $192/quarter.""}",available,2026-11-25,https://z.ai/subscribe
+glm-coding-max,z-ai,GLM Coding Max,"{""amount"":168,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $1,411.20/yr ($117.60/mo); quarterly $403.20/quarter.""}",available,2026-11-25,https://z.ai/subscribe
+kimi-code-plus,kimi,Kimi Plus,"{""amount"":19,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $180/yr ($15/mo).""}",available,2026-11-25,https://www.kimi.ai/help/membership/membership-pricing
+kimi-code-pro,kimi,Kimi Pro,"{""amount"":39,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $372/yr ($31/mo).""}",available,2026-11-25,https://www.kimi.ai/help/membership/membership-pricing
+kimi-code-max,kimi,Kimi Max,"{""amount"":99,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $948/yr ($79/mo).""}",available,2026-11-25,https://www.kimi.ai/help/membership/membership-pricing
+kimi-code-ultra,kimi,Kimi Ultra,"{""amount"":199,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $1,908/yr ($159/mo).""}",available,2026-11-25,https://www.kimi.ai/help/membership/membership-pricing
+alibaba-coding-pro,alibaba,Alibaba Coding Plan Pro,"{""amount"":50,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""International list price; limited slots restock daily.""}",limited,2026-11-25,https://www.alibabacloud.com/help/en/model-studio/coding-plan
+meta-muse-everyday,meta,Muse Code Everyday,"{""amount"":5,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://dev.meta.ai/products/muse-code
+meta-muse-high,meta,Muse Code High,"{""amount"":15,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://dev.meta.ai/products/muse-code
+meta-muse-power,meta,Muse Code Power,"{""amount"":50,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://dev.meta.ai/products/muse-code
+meta-muse-maximum,meta,Muse Code Maximum,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://dev.meta.ai/products/muse-code
+minimax-m-go,minimax,MiniMax M Plan Go,"{""amount"":22,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $220/yr ($18.33/mo); two months free.""}",available,2026-11-25,https://platform.minimax.io/docs/m-plan/monthly-offer
+minimax-m-explore,minimax,MiniMax M Plan Explore,"{""amount"":55,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $550/yr ($45.83/mo); two months free.""}",available,2026-11-25,https://platform.minimax.io/docs/m-plan/monthly-offer
+minimax-m-build,minimax,MiniMax M Plan Build,"{""amount"":132,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $1,320/yr ($110/mo); two months free.""}",available,2026-11-25,https://platform.minimax.io/docs/m-plan/monthly-offer
+trae-pro,trae,TRAE Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual billing saves 17%.""}",available,2026-11-25,https://www.trae.ai/pricing
+trae-pro-plus,trae,TRAE Pro+,"{""amount"":60,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual billing saves 17%.""}",available,2026-11-25,https://www.trae.ai/pricing
+trae-ultra,trae,TRAE Ultra,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual billing saves 17%.""}",available,2026-11-25,https://www.trae.ai/pricing
+kiro-pro,kiro,Kiro Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kiro.dev/pricing
+kiro-pro-plus,kiro,Kiro Pro+,"{""amount"":40,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kiro.dev/pricing
+kiro-pro-max,kiro,Kiro Pro Max,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kiro.dev/pricing
+kiro-power,kiro,Kiro Power,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://kiro.dev/pricing
+factory-pro,factory,Factory Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://factory.ai/pricing
+factory-plus,factory,Factory Plus,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://factory.ai/pricing
+factory-max,factory,Factory Max,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://factory.ai/pricing
+warp-build,warp,Warp Build,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $18/mo ($216/yr).""}",available,2026-11-25,https://www.warp.dev/pricing
+warp-max,warp,Warp Max,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $180/mo ($2,160/yr).""}",available,2026-11-25,https://www.warp.dev/pricing
+augment-standard,augment,Augment Standard,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""seatsIncluded"":50}",available,2026-11-25,https://www.augmentcode.com/pricing
+augment-business,augment,Augment Business,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""seatsIncluded"":50}",available,2026-11-25,https://www.augmentcode.com/pricing
+ollama-pro,ollama,Ollama Cloud Pro,"{""amount"":20,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $200/yr ($16.67/mo).""}",available,2026-11-25,https://ollama.com/pricing
+ollama-max,ollama,Ollama Cloud Max,"{""amount"":100,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",available,2026-11-25,https://ollama.com/pricing
+codebuddy-pro,codebuddy,CodeBuddy Pro,"{""amount"":10,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""billingNote"":""Annual $96/yr ($8/mo).""}",available,2026-11-25,https://www.codebuddy.ai/docs/ide/Account/pricing
+codebuddy-team,codebuddy,CodeBuddy Team,"{""amount"":40,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false,""seatsIncluded"":1,""billingNote"":""Per seat; $480/seat/year.""}",available,2026-11-25,https://www.codebuddy.ai/docs/ide/Account/pricing
+cerebras-code-pro,cerebras,Cerebras Code Pro,"{""amount"":50,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",sold-out,2026-11-25,https://www.cerebras.ai/code
+cerebras-code-max,cerebras,Cerebras Code Max,"{""amount"":200,""currency"":""USD"",""interval"":""month"",""taxIncluded"":false}",sold-out,2026-11-25,https://www.cerebras.ai/code
