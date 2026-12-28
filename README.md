@@ -34,7 +34,7 @@ Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastru
 curl -sL https://offers.ninja/vps/price-index.json | jq .
 
 # Or download the CSV directly from this repo
-curl -sLO https://raw.githubusercontent.com/<OWNER>/<REPO>/main/vps/offers.csv
+curl -sLO https://raw.githubusercontent.com/true-compute/compute-price-index/main/vps/offers.csv
 ```
 
 ## Citation & License
