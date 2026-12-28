@@ -3,11 +3,11 @@
   "generatedAt": "2026-12-28",
   "site": "https://offers.ninja",
   "counts": {
-    "providers": 225,
+    "providers": 226,
     "vps": 1845,
     "gpu": 554,
-    "inferenceDeduplicated": 512,
-    "inferenceRawRoutes": 723,
+    "inferenceDeduplicated": 534,
+    "inferenceRawRoutes": 745,
     "sandboxes": 56,
     "codingPlans": 70,
     "freeCredits": 88

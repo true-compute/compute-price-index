@@ -3,7 +3,7 @@
 Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastructure pricing, exported daily from **[offers.ninja](https://offers.ninja/)**.
 
 - **Last updated:** `2026-12-28`
-- **Coverage:** **225** providers · **1845** VPS plans · **554** GPU routes · **512** deduplicated LLM API routes (723 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
+- **Coverage:** **226** providers · **1845** VPS plans · **554** GPU routes · **534** deduplicated LLM API routes (745 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
 - **Interactive web index, TCO calculators & comparisons:** [https://offers.ninja](https://offers.ninja/)
 - **Live JSON/CSV API:** [https://offers.ninja/data/manifest.json](https://offers.ninja/data/manifest.json)
 - **Methodology & verification rules:** [https://offers.ninja/methodology/](https://offers.ninja/methodology/)

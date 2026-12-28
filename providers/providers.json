@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-28",
-  "count": 225,
+  "count": 226,
   "records": [
     {
       "slug": "hetzner",
@@ -2050,6 +2050,15 @@
       ],
       "url": "https://www.docker.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/docker/"
+    },
+    {
+      "slug": "greenpt",
+      "name": "GreenPT",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://www.greenpt.com/api",
+      "offersNinjaUrl": "https://offers.ninja/provider/greenpt/"
     }
   ]
 }
