@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "site": "https://offers.ninja",
   "counts": {
     "providers": 226,
-    "vps": 1845,
+    "vps": 1844,
     "gpu": 554,
     "inferenceDeduplicated": 534,
     "inferenceRawRoutes": 745,

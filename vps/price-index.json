@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-28",
-  "offers": 1845,
+  "asOf": "2026-12-29",
+  "offers": 1844,
   "medianUsdMonth": 20.4,
   "rows": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "ramGb": 2,
-      "medianUsdMonth": 5,
-      "offers": 182,
+      "medianUsdMonth": 4.99,
+      "offers": 181,
       "providers": 65,
       "changePct": null
     },

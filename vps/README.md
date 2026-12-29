@@ -1,13 +1,13 @@
 # VPS Pricing Dataset
 
-Updated: **2026-12-28** · **1845** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
+Updated: **2026-12-29** · **1844** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
 
 ## RAM-Tier Medians
 
 | RAM | Median / mo | Offers | Providers |
 |---:|---:|---:|---:|
 | 1 GB | $2.67 | 90 | 38 |
-| 2 GB | $5.00 | 182 | 65 |
+| 2 GB | $4.99 | 181 | 65 |
 | 4 GB | $9.55 | 270 | 78 |
 | 8 GB | $15.99 | 276 | 75 |
 | 16 GB | $40.69 | 270 | 66 |

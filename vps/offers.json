@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": "https://offers.ninja/vps/",
-  "count": 1845,
+  "count": 1844,
   "records": [
     {
       "id": "khanwebhost-256-mb-nat-fr",
@@ -575,7 +575,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -966,7 +966,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -1242,7 +1242,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -1633,7 +1633,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -2806,7 +2806,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -3197,7 +3197,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -3381,7 +3381,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://hostodo.com/black-friday-2026",
       "offersNinjaUrl": "https://offers.ninja/provider/hostodo/"
     },
@@ -4876,7 +4876,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -7107,7 +7107,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://hostodo.com/black-friday-2026",
       "offersNinjaUrl": "https://offers.ninja/provider/hostodo/"
     },
@@ -7285,37 +7285,14 @@
       "vcpu": 2,
       "ramGb": 2,
       "storageGb": 25,
-      "storageType": "nvme",
+      "storageType": "NVMe",
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
       "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-11-24",
-      "sourceUrl": "https://www.vpslayer.net/",
-      "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
-    },
-    {
-      "id": "vpslayer-kvm-vps-2g-cd76f0a55bc8",
-      "provider": "vpslayer",
-      "providerName": "Vpslayer",
-      "name": "KVM VPS 2G",
-      "monthlyUsd": 5.87,
-      "perGbRamUsd": 2.94,
-      "billingUnit": "month",
-      "nativeAmount": 5.5,
-      "currency": "EUR",
-      "vcpu": 2,
-      "ramGb": 2,
-      "storageGb": 25,
-      "storageType": "NVMe",
-      "cpuModel": null,
-      "ramType": null,
-      "transferTb": null,
-      "region": "global",
-      "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -7935,7 +7912,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -8004,7 +7981,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -8257,7 +8234,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -10787,7 +10764,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://hostodo.com/black-friday-2026",
       "offersNinjaUrl": "https://offers.ninja/provider/hostodo/"
     },
@@ -10856,7 +10833,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -11454,7 +11431,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -11845,7 +11822,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -12188,10 +12165,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -13846,7 +13823,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -15088,7 +15065,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -19088,10 +19065,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -19320,7 +19297,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -20148,7 +20125,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -20263,7 +20240,7 @@
       "transferTb": null,
       "region": "global",
       "availability": "limited",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://serverhost.com/blackfriday/2026/ad.html",
       "offersNinjaUrl": "https://offers.ninja/provider/serverhost/"
     },
@@ -23644,7 +23621,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -24723,10 +24700,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -28175,7 +28152,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -28955,10 +28932,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -31993,7 +31970,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -32543,10 +32520,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -35073,10 +35050,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -35351,7 +35328,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -36246,10 +36223,10 @@
       "cpuModel": null,
       "ramType": null,
       "transferTb": null,
-      "region": "global",
+      "region": "nl",
       "availability": null,
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://www.vpslayer.net/",
+      "verifiedAt": "2026-12-28",
+      "sourceUrl": "https://www.vpslayer.net/services/vps-kvm",
       "offersNinjaUrl": "https://offers.ninja/provider/vpslayer/"
     },
     {
@@ -37214,7 +37191,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
@@ -40480,7 +40457,7 @@
       "transferTb": null,
       "region": "global",
       "availability": null,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-29",
       "sourceUrl": "https://liteserver.nl/specials",
       "offersNinjaUrl": "https://offers.ninja/provider/liteserver/"
     },
