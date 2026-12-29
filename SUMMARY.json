@@ -4,10 +4,10 @@
   "site": "https://offers.ninja",
   "counts": {
     "providers": 226,
-    "vps": 1844,
+    "vps": 1841,
     "gpu": 554,
-    "inferenceDeduplicated": 534,
-    "inferenceRawRoutes": 745,
+    "inferenceDeduplicated": 543,
+    "inferenceRawRoutes": 752,
     "sandboxes": 56,
     "codingPlans": 70,
     "freeCredits": 88

@@ -1,535 +1,544 @@
 id,provider,model,input_per_1m,output_per_1m,cached_input_per_1m,blended_per_1m,context_k,quantization,region,verified_at,offers_ninja_url
 direct-eden-ai-glm-5-3-flash,eden-ai,GLM 5.3 Flash,0.025,0.07,0.025,0.0363,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-trusted-router-glm-5-3-flash,trusted-router,GLM 5.3 Flash,0.0264,0.0739,0.0264,0.0383,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-or-deepseek-v4-1-flash-1214,openrouter,DeepSeek V4.1 Flash 1214,0.02,0.1,0.018,0.04,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-or-qwen4-35b-a3b,openrouter,Qwen4 35B A3B,0.02,0.15,,0.0525,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-venice-qwen4-35b-a3b,venice,Qwen4 35B A3B,0.02,0.15,,0.0525,500,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-darkbloom-qwen4-35b-a3b,darkbloom,Qwen4 35B A3B,0.024,0.144,0.0012,0.054,1049,int4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-darkbloom-gemma-4-26b-a4b-it,darkbloom,Gemma 4 26B A4B IT,0.0329,0.1206,0.0092,0.0548,262,int4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+or-deepseek-v4-1-flash-1214,openrouter,DeepSeek V4.1 Flash 1214,0.02,0.1,0.018,0.04,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+or-qwen4-35b-a3b,openrouter,Qwen4 35B A3B,0.02,0.15,,0.0525,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+venice-qwen4-35b-a3b,venice,Qwen4 35B A3B,0.02,0.15,,0.0525,500,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+darkbloom-qwen4-35b-a3b,darkbloom,Qwen4 35B A3B,0.024,0.144,0.0012,0.054,1049,int4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+darkbloom-gemma-4-26b-a4b-it,darkbloom,Gemma 4 26B A4B IT,0.0329,0.1206,0.0092,0.0548,262,int4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
 direct-trusted-router-deepseek-v4-1-flash-1017,trusted-router,DeepSeek V4.1 Flash 1017,0.0317,0.1266,0.01,0.0554,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-fireworks-glm-5-3-flash,fireworks,GLM 5.3 Flash,0.0375,0.125,0.0075,0.0594,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-near-ai-gpt-oss-120b,near-ai,gpt-oss-120b,0.03,0.15,0.015,0.06,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+fireworks-glm-5-3-flash,fireworks,GLM 5.3 Flash,0.0375,0.125,0.0075,0.0594,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+near-ai-gpt-oss-120b,near-ai,gpt-oss-120b,0.03,0.15,0.015,0.06,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 venice-gpt-oss-120b,venice,gpt-oss-120b,0.03,0.15,0.03,0.06,128,int4,unspecified,2026-12-07,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-or-hy4-flash,openrouter,Tencent Hy4 Flash,0.035,0.1405,0.0015,0.0614,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/hy4-flash/
-fireworks-hy4-flash,fireworks,Tencent Hy4 Flash,0.035,0.1405,0.0015,0.0614,524,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/hy4-flash/
+or-hy4-flash,openrouter,Tencent Hy4 Flash,0.035,0.1405,0.0015,0.0614,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/hy4-flash/
+fireworks-hy4-flash,fireworks,Tencent Hy4 Flash,0.035,0.1405,0.0015,0.0614,524,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/hy4-flash/
 direct-eden-ai-hy4-flash,eden-ai,Tencent Hy4 Flash,0.035,0.1405,0.0015,0.0614,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/hy4-flash/
-or-mistral-5-nano,openrouter,Mistral 5 Nano,0.042,0.12,0.005,0.0615,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-nano/
-mistral-mistral-5-nano,mistral,Mistral 5 Nano,0.042,0.12,0.005,0.0615,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-nano/
-coreweave-gpt-oss-120b,coreweave,gpt-oss-120b,0.03,0.17,0.03,0.065,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+or-mistral-5-nano,openrouter,Mistral 5 Nano,0.042,0.12,0.005,0.0615,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-nano/
+mistral-mistral-5-nano,mistral,Mistral 5 Nano,0.042,0.12,0.005,0.0615,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-nano/
+coreweave-gpt-oss-120b,coreweave,gpt-oss-120b,0.03,0.17,0.03,0.065,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-eden-ai-gpt-oss-120b,eden-ai,gpt-oss-120b,0.03,0.17,0.0045,0.065,131,,global,2026-12-16,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-primeintellect-qwen4-35b-a3b,primeintellect,Qwen4 35B A3B,0.03,0.18,0.0015,0.0675,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-direct-wafer-qwen4-35b-a3b,wafer,Qwen4 35B A3B,0.03,0.18,0.003,0.0675,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+baidu-deepseek-v4-1-flash-1214,baidu,DeepSeek V4.1 Flash 1214,0.0375,0.15,0.0008,0.0656,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+primeintellect-qwen4-35b-a3b,primeintellect,Qwen4 35B A3B,0.03,0.18,0.0015,0.0675,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+direct-wafer-qwen4-35b-a3b,wafer,Qwen4 35B A3B,0.03,0.18,0.003,0.0675,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
 direct-trusted-router-gpt-oss-120b,trusted-router,gpt-oss-120b,0.0317,0.1794,0.0317,0.0686,131,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-akashml-gpt-oss-120b,akashml,gpt-oss-120b,0.03,0.187,0.03,0.0693,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-deepinfra-gpt-oss-120b,deepinfra,gpt-oss-120b,0.037,0.17,0.0185,0.0703,131,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+akashml-gpt-oss-120b,akashml,gpt-oss-120b,0.03,0.187,0.03,0.0693,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+deepinfra-gpt-oss-120b,deepinfra,gpt-oss-120b,0.037,0.17,0.0185,0.0703,131,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-trusted-router-gemma-4-26b-a4b-it,trusted-router,Gemma 4 26B A4B IT,0.0457,0.1677,0.01,0.0762,262,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-wafer-glm-5-3-flash,wafer,GLM 5.3 Flash,0.042,0.184,0.041,0.0775,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-deepinfra-gemma-3-27b,deepinfra,Gemma 3 27B,0.064,0.128,,0.08,131,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-3-27b/
-or-gemma-4-26b-a4b-it,openrouter,Gemma 4 26B A4B IT,0.0563,0.1688,0.0281,0.0844,262,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+wafer-glm-5-3-flash,wafer,GLM 5.3 Flash,0.042,0.184,0.041,0.0775,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+deepinfra-gemma-3-27b,deepinfra,Gemma 3 27B,0.064,0.128,,0.08,131,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-3-27b/
 direct-trusted-router-hy4-flash,trusted-router,Tencent Hy4 Flash,0.0528,0.211,0.01,0.0923,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/hy4-flash/
-crusoe-gpt-oss-120b,crusoe,gpt-oss-120b,0.05,0.25,0.05,0.1,131,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+or-gemma-4-31b-it,openrouter,Gemma 4 31B IT,0.08,0.133,0.04,0.0932,262,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+or-gemma-4-26b-a4b-it,openrouter,Gemma 4 26B A4B IT,0.0638,0.1913,0.0319,0.0957,262,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+crusoe-gpt-oss-120b,crusoe,gpt-oss-120b,0.05,0.25,0.05,0.1,131,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-novita-gpt-oss-120b,novita,gpt-oss-120b,0.05,0.25,,0.1,131,,unspecified,2026-11-26,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-eden-ai-gemma-3-27b,eden-ai,Gemma 3 27B,0.08,0.16,,0.1,131,,global,2026-12-16,https://offers.ninja/inference/cheapest/gemma-3-27b/
-openai-gpt-6-luna,openai,GPT-6 Luna,0.05,0.25,0.005,0.1,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-makora-gemma-4-26b-a4b-it,makora,Gemma 4 26B A4B IT,0.06,0.22,0.021,0.1,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-cohere-deepseek-v4-1-flash-1017,cohere,DeepSeek V4.1 Flash,0.045,0.27,0.0025,0.1013,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+openai-gpt-6-luna,openai,GPT-6 Luna,0.05,0.25,0.005,0.1,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+makora-gemma-4-26b-a4b-it,makora,Gemma 4 26B A4B IT,0.06,0.22,0.021,0.1,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+direct-entrim-qwen4-35b-a3b,entrim,Qwen4 35B A3B,0.05,0.25,0.005,0.1,1049,fp4,si,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+cohere-deepseek-v4-1-flash-1017,cohere,DeepSeek V4.1 Flash,0.045,0.27,0.0025,0.1013,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-eden-ai-deepseek-v4-1-flash-1017-native-1048576-global,eden-ai,DeepSeek V4.1 Flash 1017,0.045,0.27,0.003,0.1013,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-morph-deepseek-v4-1-flash-1214,morph,DeepSeek V4.1 Flash 1214,0.045,0.27,0.002,0.1013,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+morph-deepseek-v4-1-flash-1214,morph,DeepSeek V4.1 Flash 1214,0.045,0.27,0.002,0.1013,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-primeintellect-glm-5-3-flash,primeintellect,GLM 5.3 Flash,0.0525,0.25,0.0105,0.1019,1049,,unspecified,2026-11-26,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-fireworks-deepseek-v4-1-flash-1214,fireworks,DeepSeek V4.1 Flash 1214,0.0375,0.3,0,0.1031,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+fireworks-deepseek-v4-1-flash-1214,fireworks,DeepSeek V4.1 Flash 1214,0.0375,0.3,0,0.1031,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+or-deepseek-v4-1-flash-1017,openrouter,DeepSeek V4.1 Flash,0.04,0.3,0.0111,0.105,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+wafer-deepseek-v4-1-flash-1017,wafer,DeepSeek V4.1 Flash,0.04,0.3,0.0111,0.105,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-eden-ai-qwen4-35b-a3b,eden-ai,Qwen4 35B A3B,0.04,0.3,0.0037,0.105,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-together-deepseek-v4-1-flash-1214,together,DeepSeek V4.1 Flash 1214,0.06,0.24,0.0012,0.105,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-trusted-router-gemma-3-27b,trusted-router,Gemma 3 27B,0.0844,0.1688,,0.1055,131,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemma-3-27b/
 direct-trusted-router-qwen4-35b-a3b,trusted-router,Qwen4 35B A3B,0.0411,0.306,0.01,0.1073,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-hyperbolic-deepseek-v4-1-flash-1214,hyperbolic,DeepSeek V4.1 Flash 1214,0.0635,0.2541,0.0013,0.1111,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-trusted-router-qwen3-8-27b,trusted-router,Qwen3.8 27B,0.0359,0.3376,0.01,0.1113,66,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-akashml-gemma-4-26b-a4b-it,akashml,Gemma 4 26B A4B IT,0.07,0.24,0.046,0.1125,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-wafer-deepseek-v4-1-flash-1017,wafer,DeepSeek V4.1 Flash,0.052,0.3,0.0144,0.114,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-wafer-deepseek-v4-1-flash-1214,wafer,DeepSeek V4.1 Flash 1214,0.036,0.35,0.01,0.1145,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-cohere-glm-5-3-flash,cohere,GLM 5.3 Flash,0.074,0.24,0.02,0.1155,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-deepinfra-deepseek-v4-1-flash-1017,deepinfra,DeepSeek V4.1 Flash,0.0784,0.2352,0.0023,0.1176,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-or-glm-5-3-flash,openrouter,GLM 5.3 Flash,0.075,0.25,0.015,0.1187,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+akashml-gemma-4-26b-a4b-it,akashml,Gemma 4 26B A4B IT,0.07,0.24,0.046,0.1125,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+wafer-deepseek-v4-1-flash-1214,wafer,DeepSeek V4.1 Flash 1214,0.036,0.35,0.0045,0.1145,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+cohere-glm-5-3-flash,cohere,GLM 5.3 Flash,0.074,0.24,0.02,0.1155,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+deepinfra-deepseek-v4-1-flash-1017,deepinfra,DeepSeek V4.1 Flash,0.0784,0.2352,0.0023,0.1176,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+or-glm-5-3-flash,openrouter,GLM 5.3 Flash,0.075,0.25,0.015,0.1187,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 tenstorrent-glm-5-3-flash,tenstorrent,GLM 5.3 Flash,0.075,0.25,0.015,0.1187,262,fp8,unspecified,2026-12-01,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-inference-net-gemma-4-26b-a4b-it,inference-net,Gemma 4 26B A4B IT,0.08,0.24,0.04,0.12,262,,unspecified,2026-12-23,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-hyperbolic-deepseek-v4-1-flash-1017,hyperbolic,DeepSeek V4.1 Flash,0.07,0.28,0.0014,0.1225,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-deepinfra-hy4-flash,deepinfra,Tencent Hy4 Flash,0.07,0.281,0.003,0.1228,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/hy4-flash/
-direct-novita-hy4-flash,novita,Tencent Hy4 Flash,0.07,0.281,0.003,0.1228,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/hy4-flash/
-or-mistral-5-flash,openrouter,Mistral 5 Flash,0.084,0.24,0.01,0.123,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-flash/
-mistral-mistral-5-flash,mistral,Mistral 5 Flash,0.084,0.24,0.01,0.123,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-flash/
-direct-venice-mistral-5-nano,venice,Mistral 5 Nano,0.084,0.24,0.01,0.123,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-nano/
-direct-novita-qwen4-35b-a3b,novita,Qwen4 35B A3B,0.057,0.339,0.02,0.1275,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-sail-research-deepseek-v4-1-flash-1214,sail-research,DeepSeek V4.1 Flash 1214,0.09,0.24,0.0006,0.1275,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-inference-net-gemma-3-27b,inference-net,Gemma 3 27B,0.09,0.25,,0.13,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-3-27b/
-direct-io-net-gemma-4-26b-a4b-it,io-net,Gemma 4 26B A4B IT,0.0852,0.2658,0.0426,0.1303,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+hyperbolic-deepseek-v4-1-flash-1214,hyperbolic,DeepSeek V4.1 Flash 1214,0.0699,0.2795,0.0014,0.1223,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+hyperbolic-deepseek-v4-1-flash-1017,hyperbolic,DeepSeek V4.1 Flash,0.07,0.28,0.0014,0.1225,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+deepinfra-hy4-flash,deepinfra,Tencent Hy4 Flash,0.07,0.281,0.003,0.1228,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/hy4-flash/
+direct-novita-hy4-flash,novita,Tencent Hy4 Flash,0.07,0.281,0.003,0.1228,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/hy4-flash/
+or-mistral-5-flash,openrouter,Mistral 5 Flash,0.084,0.24,0.01,0.123,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-flash/
+mistral-mistral-5-flash,mistral,Mistral 5 Flash,0.084,0.24,0.01,0.123,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-flash/
+direct-venice-mistral-5-nano,venice,Mistral 5 Nano,0.084,0.24,0.01,0.123,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-nano/
+direct-novita-qwen4-35b-a3b,novita,Qwen4 35B A3B,0.057,0.339,0.02,0.1275,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+sail-research-deepseek-v4-1-flash-1214,sail-research,DeepSeek V4.1 Flash 1214,0.09,0.24,0.0006,0.1275,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-inference-net-gemma-3-27b,inference-net,Gemma 3 27B,0.09,0.25,,0.13,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-3-27b/
 cloudflare-deepseek-v4-1-flash-1017,cloudflare,DeepSeek V4.1 Flash,0.075,0.3,0.003,0.1312,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-fireworks-deepseek-v4-1-flash-1017,fireworks,DeepSeek V4.1 Flash,0.075,0.3,0.0015,0.1312,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+fireworks-deepseek-v4-1-flash-1017,fireworks,DeepSeek V4.1 Flash,0.075,0.3,0.0015,0.1312,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-eden-ai-minimax-m3-1-flash,eden-ai,MiniMax M3.1 Flash,0.075,0.3,0.0075,0.1312,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-siliconflow-deepseek-v4-1-flash-1214,siliconflow,DeepSeek V4.1 Flash 1214,0.075,0.3,0.0015,0.1312,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-parasail-deepseek-v4-1-flash-1214,parasail,DeepSeek V4.1 Flash 1214,0.075,0.3,0.0015,0.1312,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+together-deepseek-v4-1-flash-1214,together,DeepSeek V4.1 Flash 1214,0.075,0.3,0.0015,0.1312,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+siliconflow-deepseek-v4-1-flash-1214,siliconflow,DeepSeek V4.1 Flash 1214,0.075,0.3,0.0015,0.1312,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+parasail-deepseek-v4-1-flash-1214,parasail,DeepSeek V4.1 Flash 1214,0.075,0.3,0.0015,0.1312,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-io-net-gemma-4-26b-a4b-it,io-net,Gemma 4 26B A4B IT,0.0868,0.2703,0.0434,0.1327,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
 novita-glm-5-3-flash,novita,GLM 5.3 Flash,0.084,0.28,0.0168,0.133,1049,fp8,unspecified,2026-11-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-modal-qwen4-35b-a3b,modal,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-akashml-qwen4-35b-a3b,akashml,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-alibaba-cloud-qwen4-35b-a3b,alibaba-cloud,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-direct-deepinfra-qwen4-35b-a3b,deepinfra,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-direct-morph-qwen4-35b-a3b,morph,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,us,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-coreweave-qwen4-35b-a3b,coreweave,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-deepinfra-gemma-4-26b-a4b-it,deepinfra,Gemma 4 26B A4B IT,0.07,0.34,,0.1375,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+modal-qwen4-35b-a3b,modal,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+akashml-qwen4-35b-a3b,akashml,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+alibaba-cloud-qwen4-35b-a3b,alibaba-cloud,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+direct-deepinfra-qwen4-35b-a3b,deepinfra,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+direct-morph-qwen4-35b-a3b,morph,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,fp8,us,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+coreweave-qwen4-35b-a3b,coreweave,Qwen4 35B A3B,0.06,0.36,0.003,0.135,1049,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+deepinfra-gemma-4-26b-a4b-it,deepinfra,Gemma 4 26B A4B IT,0.07,0.34,,0.1375,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
 direct-novita-gemma-3-27b,novita,Gemma 3 27B,0.119,0.2,,0.1392,98,,unspecified,2026-11-26,https://offers.ninja/inference/cheapest/gemma-3-27b/
-direct-venice-gemma-3-27b,venice,Gemma 3 27B,0.12,0.2,,0.14,198,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-3-27b/
+direct-venice-gemma-3-27b,venice,Gemma 3 27B,0.12,0.2,,0.14,198,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-3-27b/
 relace-deepseek-v4-1-flash-1017-fp4-1048576-priority,relace,DeepSeek V4.1 Flash,0.02,0.5,0.015,0.14,1049,fp4,unspecified,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-or-muse-ember-1-1,openrouter,Muse Ember 1.1,0.07,0.35,0.002,0.14,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/muse-ember-1-1/
-google-muse-ember-1-1,google,Muse Ember 1.1,0.07,0.35,0.002,0.14,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-ember-1-1/
-streamlake-glm-5-3-flash,streamlake,GLM 5.3 Flash,0.0885,0.295,0.0177,0.1401,1024,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-sail-research-deepseek-v4-1-flash-1017,sail-research,DeepSeek V4.1 Flash,0.09,0.3,0.0001,0.1425,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-cloudflare-deepseek-v4-1-flash-1214,cloudflare,DeepSeek V4.1 Flash 1214,0.125,0.2,0,0.1437,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-deepinfra-deepseek-v4-1-flash-1214,deepinfra,DeepSeek V4.1 Flash 1214,0.098,0.294,0.0029,0.147,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-io-net-qwen4-35b-a3b,io-net,Qwen4 35B A3B,0.066,0.394,0.033,0.148,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
-digitalocean-gpt-oss-120b,digitalocean,gpt-oss-120b,0.06,0.42,0.012,0.15,128,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-coreweave-gemma-4-26b-a4b-it,coreweave,Gemma 4 26B A4B IT,0.1,0.3,0.05,0.15,262,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-cloudflare-gemma-4-26b-a4b-it,cloudflare,Gemma 4 26B A4B IT,0.1,0.3,0.05,0.15,256,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-digitalocean-glm-5-3-flash,digitalocean,GLM 5.3 Flash,0.0975,0.325,0.0195,0.1544,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-or-gpt-oss-120b,openrouter,gpt-oss-120b,0.09,0.36,,0.1575,131,,global,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-google-gpt-oss-120b,google,gpt-oss-120b,0.09,0.36,,0.1575,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-direct-inference-net-deepseek-v4-1-flash-1214,inference-net,DeepSeek V4.1 Flash 1214,0.14,0.22,0.006,0.16,1040,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-coreweave-gemma-4-31b-it,coreweave,Gemma 4 31B IT,0.1,0.34,0.1,0.16,262,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-direct-entrim-glm-5-3-flash,entrim,GLM 5.3 Flash,0.1,0.35,0.0175,0.1625,1049,fp4,si,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+or-muse-ember-1-1,openrouter,Muse Ember 1.1,0.07,0.35,0.002,0.14,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/muse-ember-1-1/
+google-muse-ember-1-1,google,Muse Ember 1.1,0.07,0.35,0.002,0.14,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-ember-1-1/
+streamlake-glm-5-3-flash,streamlake,GLM 5.3 Flash,0.0885,0.295,0.0177,0.1401,1024,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+cloudflare-deepseek-v4-1-flash-1214,cloudflare,DeepSeek V4.1 Flash 1214,0.15,0.12,0.0038,0.1425,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+sail-research-deepseek-v4-1-flash-1017,sail-research,DeepSeek V4.1 Flash,0.09,0.3,0.0001,0.1425,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+deepinfra-deepseek-v4-1-flash-1214,deepinfra,DeepSeek V4.1 Flash 1214,0.098,0.294,0.0029,0.147,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-io-net-qwen4-35b-a3b,io-net,Qwen4 35B A3B,0.066,0.394,0.033,0.148,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-35b-a3b/
+digitalocean-gpt-oss-120b,digitalocean,gpt-oss-120b,0.06,0.42,0.012,0.15,128,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+coreweave-gemma-4-26b-a4b-it,coreweave,Gemma 4 26B A4B IT,0.1,0.3,0.05,0.15,262,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+cloudflare-gemma-4-26b-a4b-it,cloudflare,Gemma 4 26B A4B IT,0.1,0.3,0.05,0.15,256,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+digitalocean-glm-5-3-flash,digitalocean,GLM 5.3 Flash,0.0975,0.325,0.0195,0.1544,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+or-gpt-oss-120b,openrouter,gpt-oss-120b,0.09,0.36,,0.1575,131,,global,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+google-gpt-oss-120b,google,gpt-oss-120b,0.09,0.36,,0.1575,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+direct-inference-net-deepseek-v4-1-flash-1214,inference-net,DeepSeek V4.1 Flash 1214,0.14,0.22,0.006,0.16,1040,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+coreweave-gemma-4-31b-it,coreweave,Gemma 4 31B IT,0.1,0.34,0.1,0.16,262,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+direct-entrim-glm-5-3-flash,entrim,GLM 5.3 Flash,0.1,0.35,0.0175,0.1625,1049,fp4,si,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-primeintellect-gemma-3-27b,primeintellect,Gemma 3 27B,0.119,0.3,,0.1643,131,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/gemma-3-27b/
-direct-primeintellect-gemma-4-26b-a4b-it,primeintellect,Gemma 4 26B A4B IT,0.1,0.36,0.05,0.165,262,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-cohere-deepseek-v4-1-flash-1214,cohere,DeepSeek V4.1 Flash 1214,0.1,0.375,0.0025,0.1688,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-primeintellect-gemma-4-26b-a4b-it,primeintellect,Gemma 4 26B A4B IT,0.1,0.36,0.05,0.165,262,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+cohere-deepseek-v4-1-flash-1214,cohere,DeepSeek V4.1 Flash 1214,0.1,0.375,0.0025,0.1688,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-trusted-router-gemma-4-31b-it,trusted-router,Gemma 4 31B IT,0.1055,0.3587,0.1055,0.1688,262,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-venice-minimax-m3-1-flash,venice,MiniMax M3.1 Flash,0.0975,0.39,0.0098,0.1706,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-or-gemma-3-27b,openrouter,Gemma 3 27B,0.08,0.45,0.04,0.1725,131,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemma-3-27b/
-parasail-gemma-3-27b,parasail,Gemma 3 27B,0.08,0.45,0.04,0.1725,131,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-3-27b/
-siliconflow-glm-5-3-flash,siliconflow,GLM 5.3 Flash,0.1,0.4,0.03,0.175,1049,fp8,unspecified,2026-12-27,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-inference-net-glm-5-3-flash,inference-net,GLM 5.3 Flash,0.1,0.4,0.026,0.175,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+venice-minimax-m3-1-flash,venice,MiniMax M3.1 Flash,0.0975,0.39,0.0098,0.1706,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+or-gemma-3-27b,openrouter,Gemma 3 27B,0.08,0.45,0.04,0.1725,131,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemma-3-27b/
+parasail-gemma-3-27b,parasail,Gemma 3 27B,0.08,0.45,0.04,0.1725,131,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-3-27b/
+siliconflow-glm-5-3-flash,siliconflow,GLM 5.3 Flash,0.1,0.4,0.03,0.175,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-inference-net-glm-5-3-flash,inference-net,GLM 5.3 Flash,0.1,0.4,0.026,0.175,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-entrim-qwen3-8-27b,entrim,Qwen3.8 27B,0.1,0.4,0.04,0.175,262,,si,2026-12-07,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-relace-deepseek-v4-1-flash-1214,relace,DeepSeek V4.1 Flash 1214,0.1,0.4,0.002,0.175,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-makora-deepseek-v4-1-flash-1214,makora,DeepSeek V4.1 Flash 1214,0.1,0.4,0.003,0.175,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-reka-ai-deepseek-v4-1-flash-1214,reka-ai,DeepSeek V4.1 Flash 1214,0.1,0.4,0.003,0.175,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-makora-glm-5-3-flash,makora,GLM 5.3 Flash,0.14,0.29,0.024,0.1775,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+relace-deepseek-v4-1-flash-1214,relace,DeepSeek V4.1 Flash 1214,0.1,0.4,0.002,0.175,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+makora-deepseek-v4-1-flash-1214,makora,DeepSeek V4.1 Flash 1214,0.1,0.4,0.003,0.175,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+reka-ai-deepseek-v4-1-flash-1214,reka-ai,DeepSeek V4.1 Flash 1214,0.1,0.4,0.003,0.175,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+makora-glm-5-3-flash,makora,GLM 5.3 Flash,0.14,0.29,0.024,0.1775,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-eden-ai-qwen3-8-27b,eden-ai,Qwen3.8 27B,0.09,0.44,0.0171,0.1775,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-baseten-glm-5-3-flash,baseten,GLM 5.3 Flash,0.1155,0.385,0.0231,0.1829,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+baseten-glm-5-3-flash,baseten,GLM 5.3 Flash,0.1155,0.385,0.0231,0.1829,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+streamlake-deepseek-v4-1-flash-1017,streamlake,DeepSeek V4.1 Flash,0.105,0.42,0.0021,0.1837,1024,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-inference-net-gemma-4-31b-it,inference-net,Gemma 4 31B IT,0.125,0.36,0.045,0.1837,262,,unspecified,2026-12-23,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-coreweave-glm-5-3-flash,coreweave,GLM 5.3 Flash,0.12,0.38,0.02,0.185,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-near-ai-glm-5-3-flash,near-ai,GLM 5.3 Flash,0.08,0.5,0.012,0.185,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-mistral-glm-5-3-flash,mistral,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-crusoe-glm-5-3-flash,crusoe,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-hyperbolic-glm-5-3-flash,hyperbolic,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-inference-net-deepseek-v4-1-flash-1017,inference-net,DeepSeek V4.1 Flash 1017,0.07,0.567,0.007,0.1942,1040,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-bedrock-gemma-4-26b-a4b-it,bedrock,Gemma 4 26B A4B IT,0.13,0.4,,0.1975,262,,us,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-parasail-gemma-4-26b-a4b-it,parasail,Gemma 4 26B A4B IT,0.13,0.4,0.05,0.1975,262,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-reka-ai-deepseek-v4-1-flash-1017,reka-ai,DeepSeek V4.1 Flash,0.1,0.5,0.003,0.2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-direct-inference-net-minimax-m3-1-flash,inference-net,MiniMax M3.1 Flash,0.1,0.5,0.005,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-or-claude-haiku-5-5,openrouter,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
-or-gpt-6-luna,openrouter,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,global,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-google-claude-haiku-5-5,google,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
-azure-claude-haiku-5-5,azure,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
-anthropic-claude-haiku-5-5,anthropic,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
-bedrock-claude-haiku-5-5,bedrock,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
-google-gpt-6-luna,google,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-bedrock-gpt-6-luna,bedrock,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-azure-gpt-6-luna,azure,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-deepinfra-gemma-4-31b-it,deepinfra,Gemma 4 31B IT,0.16,0.32,,0.2,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-direct-inference-net-gpt-6-luna,inference-net,GPT-6 Luna,0.1,0.5,0.01,0.2,922,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-direct-near-ai-gpt-6-luna,near-ai,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-luna/
-direct-venice-claude-haiku-5-5,venice,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+coreweave-glm-5-3-flash,coreweave,GLM 5.3 Flash,0.12,0.38,0.02,0.185,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-near-ai-glm-5-3-flash,near-ai,GLM 5.3 Flash,0.08,0.5,0.012,0.185,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+mistral-glm-5-3-flash,mistral,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+crusoe-glm-5-3-flash,crusoe,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+hyperbolic-glm-5-3-flash,hyperbolic,GLM 5.3 Flash,0.12,0.4,0.024,0.19,1049,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-inference-net-deepseek-v4-1-flash-1017,inference-net,DeepSeek V4.1 Flash 1017,0.07,0.567,0.007,0.1942,1040,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+bedrock-gemma-4-26b-a4b-it,bedrock,Gemma 4 26B A4B IT,0.13,0.4,,0.1975,262,,us,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+parasail-gemma-4-26b-a4b-it,parasail,Gemma 4 26B A4B IT,0.13,0.4,0.05,0.1975,262,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+reka-ai-deepseek-v4-1-flash-1017,reka-ai,DeepSeek V4.1 Flash,0.1,0.5,0.003,0.2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+direct-inference-net-minimax-m3-1-flash,inference-net,MiniMax M3.1 Flash,0.1,0.5,0.005,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+or-claude-haiku-5-5,openrouter,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+or-gpt-6-luna,openrouter,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,global,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+google-claude-haiku-5-5,google,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+azure-claude-haiku-5-5,azure,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+anthropic-claude-haiku-5-5,anthropic,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+bedrock-claude-haiku-5-5,bedrock,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
+google-gpt-6-luna,google,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+bedrock-gpt-6-luna,bedrock,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+azure-gpt-6-luna,azure,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+direct-inference-net-gpt-6-luna,inference-net,GPT-6 Luna,0.1,0.5,0.01,0.2,922,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+direct-near-ai-gpt-6-luna,near-ai,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-luna/
+direct-venice-claude-haiku-5-5,venice,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
 direct-eden-ai-claude-haiku-5-5,eden-ai,Claude Haiku 5.5,0.1,0.5,0.01,0.2,1000,,global,2026-12-16,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
 direct-eden-ai-gpt-6-luna,eden-ai,GPT-6 Luna,0.1,0.5,0.01,0.2,1050,,global,2026-12-16,https://offers.ninja/inference/cheapest/gpt-6-luna/
-bedrock-gemma-4-31b-it,bedrock,Gemma 4 31B IT,0.14,0.4,,0.205,262,,us,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-crusoe-gemma-4-31b-it,crusoe,Gemma 4 31B IT,0.14,0.4,0.14,0.205,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-siliconflow-gemma-4-26b-a4b-it,siliconflow,Gemma 4 26B A4B IT,0.14,0.4,0.05,0.205,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-direct-friendli-ai-gemma-4-31b-it,friendli-ai,Gemma 4 31B IT,0.14,0.4,,0.205,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+direct-inceptron-deepseek-v4-1-flash-1214,inceptron,DeepSeek V4.1 Flash 1214,0.1,0.5,0.003,0.2,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+bedrock-gemma-4-31b-it,bedrock,Gemma 4 31B IT,0.14,0.4,,0.205,262,,us,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+crusoe-gemma-4-31b-it,crusoe,Gemma 4 31B IT,0.14,0.4,0.14,0.205,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+siliconflow-gemma-4-26b-a4b-it,siliconflow,Gemma 4 26B A4B IT,0.14,0.4,0.05,0.205,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+direct-friendli-ai-gemma-4-31b-it,friendli-ai,Gemma 4 31B IT,0.14,0.4,,0.205,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
 direct-greenpt-glm-5-3-flash,greenpt,GLM 5.3 Flash,0.1174,0.4698,0.0235,0.2055,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-primeintellect-deepseek-v4-1-flash-1017,primeintellect,DeepSeek V4.1 Flash 1017,0.0437,0.7,0.0024,0.2078,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-streamlake-deepseek-v4-1-flash-1214,streamlake,DeepSeek V4.1 Flash 1214,0.12,0.48,0.0024,0.21,1024,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-primeintellect-deepseek-v4-1-flash-1214,primeintellect,DeepSeek V4.1 Flash 1214,0.12,0.48,0.0024,0.21,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-primeintellect-deepseek-v4-1-flash-1017,primeintellect,DeepSeek V4.1 Flash 1017,0.0437,0.7,0.0024,0.2078,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+streamlake-deepseek-v4-1-flash-1214,streamlake,DeepSeek V4.1 Flash 1214,0.12,0.48,0.0024,0.21,1024,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-primeintellect-deepseek-v4-1-flash-1214,primeintellect,DeepSeek V4.1 Flash 1214,0.12,0.48,0.0024,0.21,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-trusted-router-claude-haiku-5-5,trusted-router,Claude Haiku 5.5,0.1055,0.5275,0.0106,0.211,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/claude-haiku-5-5/
 direct-trusted-router-gpt-6-luna,trusted-router,GPT-6 Luna,0.1055,0.5275,0.0106,0.211,1050,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gpt-6-luna/
-parasail-gemma-4-31b-it,parasail,Gemma 4 31B IT,0.15,0.4,0.06,0.2125,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-direct-inceptron-deepseek-v4-1-flash-1214,inceptron,DeepSeek V4.1 Flash 1214,0.12,0.5,0.003,0.215,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-modal-deepseek-v4-1-flash-1214,modal,DeepSeek V4.1 Flash 1214,0.125,0.5,0.0025,0.2188,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-akashml-gemma-4-31b-it,akashml,Gemma 4 31B IT,0.2,0.335,0.1,0.2338,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-direct-primeintellect-gemma-4-31b-it,primeintellect,Gemma 4 31B IT,0.2,0.335,0.1,0.2338,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-deepinfra-glm-5-3-flash,deepinfra,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-baidu-glm-5-3-flash,baidu,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-modal-glm-5-3-flash,modal,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-together-glm-5-3-flash,together,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-parasail-glm-5-3-flash,parasail,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-z-ai-glm-5-3-flash,z-ai,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-venice-glm-5-3-flash,venice,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-friendli-ai-glm-5-3-flash,friendli-ai,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-inceptron-glm-5-3-flash,inceptron,GLM 5.3 Flash,0.16,0.5,0.05,0.245,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-direct-venice-mistral-5-flash,venice,Mistral 5 Flash,0.168,0.48,0.02,0.246,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/mistral-5-flash/
-baseten-gpt-oss-120b,baseten,gpt-oss-120b,0.13,0.65,0.13,0.26,128,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-or-minimax-m3-1-flash,openrouter,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-siliconflow-deepseek-v4-1-flash-1017,siliconflow,DeepSeek V4.1 Flash,0.15,0.6,0.003,0.2625,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-makora-deepseek-v4-1-flash-1017,makora,DeepSeek V4.1 Flash,0.15,0.6,0.006,0.2625,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-digitalocean-minimax-m3-1-flash,digitalocean,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-parasail-minimax-m3-1-flash,parasail,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-together-minimax-m3-1-flash,together,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+parasail-gemma-4-31b-it,parasail,Gemma 4 31B IT,0.15,0.4,0.06,0.2125,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+modal-deepseek-v4-1-flash-1214,modal,DeepSeek V4.1 Flash 1214,0.125,0.5,0.0025,0.2188,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+deepinfra-gemma-4-31b-it,deepinfra,Gemma 4 31B IT,0.135,0.51,0.075,0.2288,262,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+akashml-gemma-4-31b-it,akashml,Gemma 4 31B IT,0.2,0.335,0.1,0.2338,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+direct-primeintellect-gemma-4-31b-it,primeintellect,Gemma 4 31B IT,0.2,0.335,0.1,0.2338,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+deepinfra-glm-5-3-flash,deepinfra,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+baidu-glm-5-3-flash,baidu,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+modal-glm-5-3-flash,modal,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+together-glm-5-3-flash,together,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+parasail-glm-5-3-flash,parasail,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+z-ai-glm-5-3-flash,z-ai,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-venice-glm-5-3-flash,venice,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-friendli-ai-glm-5-3-flash,friendli-ai,GLM 5.3 Flash,0.15,0.5,0.03,0.2375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+tenstorrent-deepseek-v4-1-flash-1214,tenstorrent,DeepSeek V4.1 Flash 1214,0.05,0.8,0.005,0.2375,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-inceptron-glm-5-3-flash,inceptron,GLM 5.3 Flash,0.16,0.5,0.05,0.245,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+direct-venice-mistral-5-flash,venice,Mistral 5 Flash,0.168,0.48,0.02,0.246,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/mistral-5-flash/
+or-minimax-m3-1-flash,openrouter,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+siliconflow-deepseek-v4-1-flash-1017,siliconflow,DeepSeek V4.1 Flash,0.15,0.6,0.003,0.2625,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+makora-deepseek-v4-1-flash-1017,makora,DeepSeek V4.1 Flash,0.15,0.6,0.006,0.2625,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+digitalocean-minimax-m3-1-flash,digitalocean,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+parasail-minimax-m3-1-flash,parasail,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+together-minimax-m3-1-flash,together,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
 fireworks-gpt-oss-120b,fireworks,gpt-oss-120b,0.15,0.6,0.015,0.2625,131,,unspecified,2026-11-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-bedrock-gpt-oss-120b,bedrock,gpt-oss-120b,0.15,0.6,,0.2625,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-siliconflow-gpt-oss-120b,siliconflow,gpt-oss-120b,0.15,0.6,0.075,0.2625,131,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+bedrock-gpt-oss-120b,bedrock,gpt-oss-120b,0.15,0.6,,0.2625,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+siliconflow-gpt-oss-120b,siliconflow,gpt-oss-120b,0.15,0.6,0.075,0.2625,131,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 together-gpt-oss-120b,together,gpt-oss-120b,0.15,0.6,,0.2625,131,,unspecified,2026-12-14,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-wafer-minimax-m3-1-flash,wafer,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-01,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-fireworks-minimax-m3-1-flash,fireworks,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-minimax-minimax-m3-1-flash,minimax,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-google-gemma-4-26b-a4b-it,google,Gemma 4 26B A4B IT,0.15,0.6,,0.2625,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
-coreweave-deepseek-v4-1-flash-1214,coreweave,DeepSeek V4.1 Flash 1214,0.15,0.6,0.003,0.2625,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-venice-deepseek-v4-1-flash-1214,venice,DeepSeek V4.1 Flash 1214,0.15,0.6,0.0075,0.2625,1000,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-digitalocean-deepseek-v4-1-flash-1214,digitalocean,DeepSeek V4.1 Flash 1214,0.15,0.6,0.003,0.2625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-parasail-gpt-oss-120b,parasail,gpt-oss-120b,0.1,0.75,0.055,0.2625,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+fireworks-minimax-m3-1-flash,fireworks,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+minimax-minimax-m3-1-flash,minimax,MiniMax M3.1 Flash,0.15,0.6,0.015,0.2625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+google-gemma-4-26b-a4b-it,google,Gemma 4 26B A4B IT,0.15,0.6,,0.2625,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/
+coreweave-deepseek-v4-1-flash-1214,coreweave,DeepSeek V4.1 Flash 1214,0.15,0.6,0.003,0.2625,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-venice-deepseek-v4-1-flash-1214,venice,DeepSeek V4.1 Flash 1214,0.15,0.6,0.0075,0.2625,1000,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+digitalocean-deepseek-v4-1-flash-1214,digitalocean,DeepSeek V4.1 Flash 1214,0.15,0.6,0.003,0.2625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+parasail-gpt-oss-120b,parasail,gpt-oss-120b,0.1,0.75,0.055,0.2625,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+direct-inceptron-deepseek-v4-1-flash-1017,inceptron,DeepSeek V4.1 Flash 1017,0.2,0.45,0.003,0.2625,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-greenpt-mistral-small-3-2-24b-instruct-2506,greenpt,Mistral Small 3.2 24B Instruct 2506,0.2135,0.4271,,0.2669,128,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-small-3-2-24b-instruct-2506/
 direct-trusted-router-minimax-m3-1-flash,trusted-router,MiniMax M3.1 Flash,0.1583,0.633,0.0158,0.277,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
-modal-gemma-4-31b-it,modal,Gemma 4 31B IT,0.34,0.1,0.1,0.28,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-sail-research-glm-5-3-flash,sail-research,GLM 5.3 Flash,0.175,0.625,0.0225,0.2875,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+modal-gemma-4-31b-it,modal,Gemma 4 31B IT,0.34,0.1,0.1,0.28,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+sail-research-glm-5-3-flash,sail-research,GLM 5.3 Flash,0.175,0.625,0.0225,0.2875,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 novita-deepseek-v4-1-flash-1017,novita,DeepSeek V4.1 Flash,0.165,0.66,0.0033,0.2888,1049,fp8,unspecified,2026-12-01,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-morph-deepseek-v4-1-flash-1017,morph,DeepSeek V4.1 Flash 1017,0.12,0.8,0.008,0.29,1049,fp8,us,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-or-qwen3-coder-next,openrouter,Qwen3 Coder Next,0.12,0.8,0.07,0.29,262,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-coder-next/
-parasail-qwen3-coder-next,parasail,Qwen3 Coder Next,0.12,0.8,0.07,0.29,262,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-coder-next/
-direct-io-net-gemma-4-31b-it,io-net,Gemma 4 31B IT,0.23,0.504,0.115,0.2985,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+or-qwen3-coder-next,openrouter,Qwen3 Coder Next,0.12,0.8,0.07,0.29,262,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-coder-next/
+parasail-qwen3-coder-next,parasail,Qwen3 Coder Next,0.12,0.8,0.07,0.29,262,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-coder-next/
+direct-io-net-gemma-4-31b-it,io-net,Gemma 4 31B IT,0.2261,0.4926,0.1131,0.2927,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
 direct-entrim-deepseek-v4-1-flash-1017,entrim,DeepSeek V4.1 Flash 1017,0.2,0.6,0.005,0.3,1049,,si,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-direct-entrim-deepseek-v4-1-flash-1214,entrim,DeepSeek V4.1 Flash 1214,0.2,0.6,0.005,0.3,1049,fp8,si,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-entrim-deepseek-v4-1-flash-1214,entrim,DeepSeek V4.1 Flash 1214,0.2,0.6,0.005,0.3,1049,fp8,si,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-trusted-router-qwen3-coder-next,trusted-router,Qwen3 Coder Next,0.1266,0.844,0.0739,0.3059,262,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen3-coder-next/
 direct-eden-ai-glm-5-3,eden-ai,GLM 5.3,0.2,0.64,0.018,0.31,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-sambanova-gpt-oss-120b,sambanova,gpt-oss-120b,0.22,0.59,,0.3125,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+direct-sambanova-gpt-oss-120b,sambanova,gpt-oss-120b,0.22,0.59,,0.3125,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+alibaba-cloud-deepseek-v4-1-flash-1017,alibaba-cloud,DeepSeek V4.1 Flash,0.18,0.72,0.0036,0.315,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-eden-ai-qwen3-coder-next,eden-ai,Qwen3 Coder Next,0.1613,0.8603,,0.336,262,,global,2026-12-16,https://offers.ninja/inference/cheapest/qwen3-coder-next/
-direct-inceptron-deepseek-v4-1-flash-1017,inceptron,DeepSeek V4.1 Flash 1017,0.3,0.45,0.003,0.3375,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-digitalocean-deepseek-v4-1-flash-1017,digitalocean,DeepSeek V4.1 Flash,0.195,0.78,0.0039,0.3412,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+digitalocean-deepseek-v4-1-flash-1017,digitalocean,DeepSeek V4.1 Flash,0.195,0.78,0.0039,0.3412,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-greenpt-gpt-oss-120b,greenpt,GPT OSS 120B,0.2135,0.7474,,0.347,128,,eu,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-direct-io-net-gpt-oss-120b,io-net,gpt-oss-120b,0.22,0.732,0.11,0.348,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-together-deepseek-v4-1-flash-1017,together,DeepSeek V4.1 Flash,0.2,0.8,0.004,0.35,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-reka-ai-glm-5-3-flash,reka-ai,GLM 5.3 Flash,0.225,0.75,0.045,0.3563,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-near-ai-qwen3-8-27b,near-ai,Qwen3.8 27B,0.04,1.35,0.018,0.3675,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-coreweave-deepseek-v4-1-flash-1017,coreweave,DeepSeek V4.1 Flash,0.3,0.6,0.006,0.375,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-crusoe-deepseek-v4-1-flash-1017,crusoe,DeepSeek V4.1 Flash,0.2117,0.876,0.0051,0.3778,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-crusoe-deepseek-v4-1-flash-1214,crusoe,DeepSeek V4.1 Flash 1214,0.2117,0.876,0.0051,0.3778,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-io-net-gpt-oss-120b,io-net,gpt-oss-120b,0.22,0.732,0.11,0.348,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+together-deepseek-v4-1-flash-1017,together,DeepSeek V4.1 Flash,0.2,0.8,0.004,0.35,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+reka-ai-glm-5-3-flash,reka-ai,GLM 5.3 Flash,0.225,0.75,0.045,0.3563,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+near-ai-qwen3-8-27b,near-ai,Qwen3.8 27B,0.04,1.35,0.018,0.3675,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+coreweave-deepseek-v4-1-flash-1017,coreweave,DeepSeek V4.1 Flash,0.3,0.6,0.006,0.375,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+crusoe-deepseek-v4-1-flash-1017,crusoe,DeepSeek V4.1 Flash,0.2117,0.876,0.0051,0.3778,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+crusoe-deepseek-v4-1-flash-1214,crusoe,DeepSeek V4.1 Flash 1214,0.2117,0.876,0.0051,0.3778,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
 direct-venice-deepseek-v4-1-flash-1017,venice,DeepSeek V4.1 Flash 1017,0.22,0.89,0.006,0.3875,1000,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-deepinfra-minimax-m3,deepinfra,MiniMax M3,0.224,0.88,0.0448,0.388,524,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
-streamlake-qwen3-8-27b,streamlake,Qwen3.8 27B,0.175,1.05,0.035,0.3937,1024,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-darkbloom-qwen3-8-27b,darkbloom,Qwen3.8 27B,0.035,1.5,0.0175,0.4012,262,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-baseten-deepseek-v4-1-flash-1017,baseten,DeepSeek V4.1 Flash,0.231,0.924,0.0054,0.4042,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-coreweave-minimax-m3,coreweave,MiniMax M3,0.23,0.96,0.05,0.4125,262,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
-mistral-deepseek-v4-1-flash-1017,mistral,DeepSeek V4.1 Flash,0.24,0.96,0.0056,0.42,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-groq-gpt-oss-120b,groq,gpt-oss-120b,0.33,0.71,0.17,0.425,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+deepinfra-minimax-m3,deepinfra,MiniMax M3,0.224,0.88,0.0448,0.388,524,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3/
+streamlake-qwen3-8-27b,streamlake,Qwen3.8 27B,0.175,1.05,0.035,0.3937,1024,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+darkbloom-qwen3-8-27b,darkbloom,Qwen3.8 27B,0.035,1.5,0.0175,0.4012,262,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+coreweave-minimax-m3,coreweave,MiniMax M3,0.23,0.96,0.05,0.4125,262,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3/
+direct-io-net-glm-5-3-flash,io-net,GLM 5.3 Flash,0.2625,0.871,0.1312,0.4146,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
+mistral-deepseek-v4-1-flash-1017,mistral,DeepSeek V4.1 Flash,0.24,0.96,0.0056,0.42,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+groq-gpt-oss-120b,groq,gpt-oss-120b,0.33,0.71,0.17,0.425,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
 direct-trusted-router-minimax-m3,trusted-router,MiniMax M3,0.2427,1.0128,0.0528,0.4352,524,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/minimax-m3/
-modal-deepseek-v4-1-flash-1017,modal,DeepSeek V4.1 Flash,0.25,1,0.005,0.4375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+modal-deepseek-v4-1-flash-1017,modal,DeepSeek V4.1 Flash,0.25,1,0.005,0.4375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-friendli-ai-deepseek-v4-1-flash-1214,friendli-ai,DeepSeek V4.1 Flash 1214,0.25,1,0.005,0.4375,1049,,unspecified,2026-12-24,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-io-net-glm-5-3-flash,io-net,GLM 5.3 Flash,0.279,0.919,0.1395,0.439,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3-flash/
-wafer-glm-5-3,wafer,GLM 5.3,0.0774,1.554,0.0765,0.4466,1049,fp4,us,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-tenstorrent-qwen3-8-27b,tenstorrent,Qwen3.8 27B,0.13,1.4,0.044,0.4475,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-cerebras-gpt-oss-120b,cerebras,gpt-oss-120b,0.35,0.75,,0.45,131,fp16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-direct-primeintellect-gpt-oss-120b,primeintellect,gpt-oss-120b,0.35,0.75,0.315,0.45,131,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-oss-120b/
-coreweave-qwen3-8-27b,coreweave,Qwen3.8 27B,0.2,1.25,0.15,0.4625,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-or-qwen3-coder,openrouter,Qwen3 Coder,0.3,1,0.1,0.475,262,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-coder/
-direct-deepinfra-qwen3-coder,deepinfra,Qwen3 Coder,0.3,1,0.1,0.475,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-coder/
+wafer-glm-5-3,wafer,GLM 5.3,0.0774,1.554,0.0765,0.4466,1049,fp4,us,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+tenstorrent-qwen3-8-27b,tenstorrent,Qwen3.8 27B,0.13,1.4,0.044,0.4475,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+cerebras-gpt-oss-120b,cerebras,gpt-oss-120b,0.35,0.75,,0.45,131,fp16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+direct-primeintellect-gpt-oss-120b,primeintellect,gpt-oss-120b,0.35,0.75,0.315,0.45,131,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-oss-120b/
+coreweave-qwen3-8-27b,coreweave,Qwen3.8 27B,0.2,1.25,0.15,0.4625,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+or-qwen3-coder,openrouter,Qwen3 Coder,0.3,1,0.1,0.475,262,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-coder/
+direct-deepinfra-qwen3-coder,deepinfra,Qwen3 Coder,0.3,1,0.1,0.475,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-coder/
 direct-eden-ai-qwen3-coder,eden-ai,Qwen3 Coder,0.3,1,0.1,0.475,262,,us,2026-12-16,https://offers.ninja/inference/cheapest/qwen3-coder/
 direct-eden-ai-minimax-m3,eden-ai,MiniMax M3,0.28,1.1,0.056,0.485,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/minimax-m3/
-baidu-deepseek-v4-1-flash-1017,baidu,DeepSeek V4.1 Flash,0.28,1.13,0.006,0.4925,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+baidu-deepseek-v4-1-flash-1017,baidu,DeepSeek V4.1 Flash,0.28,1.13,0.006,0.4925,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 direct-trusted-router-qwen3-coder,trusted-router,Qwen3 Coder,0.3165,1.055,0.1055,0.5011,262,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen3-coder/
 direct-trusted-router-glm-5-3,trusted-router,GLM 5.3,0.1899,1.477,0.1878,0.5117,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/glm-5-3/
-or-minimax-m3,openrouter,MiniMax M3,0.3,1.2,0.06,0.525,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
-google-deepseek-v4-1-flash-1017,google,DeepSeek V4.1 Flash,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-parasail-deepseek-v4-1-flash-1017,parasail,DeepSeek V4.1 Flash,0.3,1.2,0.006,0.525,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+or-minimax-m3,openrouter,MiniMax M3,0.3,1.2,0.06,0.525,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3/
+google-deepseek-v4-1-flash-1017,google,DeepSeek V4.1 Flash,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+parasail-deepseek-v4-1-flash-1017,parasail,DeepSeek V4.1 Flash,0.3,1.2,0.006,0.525,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
 venice-minimax-m3,venice,MiniMax M3,0.3,1.2,0.06,0.525,524,fp8,unspecified,2026-12-07,https://offers.ninja/inference/cheapest/minimax-m3/
-parasail-minimax-m3,parasail,MiniMax M3,0.3,1.2,0.06,0.525,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
+parasail-minimax-m3,parasail,MiniMax M3,0.3,1.2,0.06,0.525,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3/
 direct-primeintellect-minimax-m3,primeintellect,MiniMax M3,0.3,1.2,,0.525,1049,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/minimax-m3/
-direct-near-ai-deepseek-v4-1-flash-1017,near-ai,DeepSeek V4.1 Flash 1017,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-direct-sambanova-minimax-m3-1-flash,sambanova,MiniMax M3.1 Flash,0.3,1.2,0.03,0.525,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
+direct-near-ai-deepseek-v4-1-flash-1017,near-ai,DeepSeek V4.1 Flash 1017,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+direct-sambanova-minimax-m3-1-flash,sambanova,MiniMax M3.1 Flash,0.3,1.2,0.03,0.525,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3-1-flash/
 direct-deepseek-deepseek-v4-1-flash-1017,deepseek,DeepSeek V4.1 Flash 1017,0.3,1.2,0.006,0.525,1000,,unspecified,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-minimax-minimax-m3,minimax,MiniMax M3,0.3,1.2,0.06,0.525,524,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
-direct-novita-deepseek-v4-1-flash-1214,novita,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-near-ai-deepseek-v4-1-flash-1214,near-ai,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1049,,fi,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-deepseek-deepseek-v4-1-flash-1214,deepseek,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-reka-ai-qwen3-8-27b,reka-ai,Qwen3.8 27B,0.2,1.5,0.04,0.525,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-primeintellect-qwen3-8-27b,primeintellect,Qwen3.8 27B,0.06,1.95,0.05,0.5325,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-or-qwen3-8-27b,openrouter,Qwen3.8 27B,0.06,1.96,0.059,0.535,1024,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-wafer-qwen3-8-27b,wafer,Qwen3.8 27B,0.06,1.96,0.059,0.535,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-fireworks-glm-5-3,fireworks,GLM 5.3,0.35,1.1,0.065,0.5375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-venice-qwen3-8-27b,venice,Qwen3.8 27B,0.225,1.6,,0.5688,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-direct-sambanova-gemma-4-31b-it,sambanova,Gemma 4 31B IT,0.38,1.15,,0.5725,131,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-deepinfra-qwen3-8-27b,deepinfra,Qwen3.8 27B,0.15,1.875,0.0375,0.5813,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-modal-qwen3-8-27b,modal,Qwen3.8 27B,0.04,2.3,0.02,0.605,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+minimax-minimax-m3,minimax,MiniMax M3,0.3,1.2,0.06,0.525,524,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m3/
+deepseek-deepseek-v4-1-flash-1214,deepseek,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-novita-deepseek-v4-1-flash-1214,novita,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-near-ai-deepseek-v4-1-flash-1214,near-ai,DeepSeek V4.1 Flash 1214,0.3,1.2,0.006,0.525,1049,,fi,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+reka-ai-qwen3-8-27b,reka-ai,Qwen3.8 27B,0.2,1.5,0.04,0.525,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+primeintellect-qwen3-8-27b,primeintellect,Qwen3.8 27B,0.06,1.95,0.05,0.5325,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+or-qwen3-8-27b,openrouter,Qwen3.8 27B,0.06,1.96,0.059,0.535,1024,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+wafer-qwen3-8-27b,wafer,Qwen3.8 27B,0.06,1.96,0.059,0.535,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+fireworks-glm-5-3,fireworks,GLM 5.3,0.35,1.1,0.065,0.5375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-venice-qwen3-8-27b,venice,Qwen3.8 27B,0.225,1.6,,0.5688,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+direct-sambanova-gemma-4-31b-it,sambanova,Gemma 4 31B IT,0.38,1.15,,0.5725,131,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
+alibaba-cloud-deepseek-v4-1-flash-1214,alibaba-cloud,DeepSeek V4.1 Flash 1214,0.33,1.32,0.0066,0.5775,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+deepinfra-qwen3-8-27b,deepinfra,Qwen3.8 27B,0.15,1.875,0.0375,0.5813,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+modal-qwen3-8-27b,modal,Qwen3.8 27B,0.04,2.3,0.02,0.605,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+morph-glm-5-3-flash,morph,GLM 5.3 Flash,0.4,1.3,0.08,0.625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3-flash/
 direct-greenpt-deepseek-v4-1-flash-1214,greenpt,DeepSeek V4.1 Flash 1214,0.363,1.4307,0.0747,0.6299,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-venice-qwen3-coder,venice,Qwen3 Coder,0.35,1.5,0.04,0.6375,256,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-coder/
-akashml-qwen3-8-27b,akashml,Qwen3.8 27B,0.225,1.98,0.05,0.6638,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+direct-venice-qwen3-coder,venice,Qwen3 Coder,0.35,1.5,0.04,0.6375,256,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-coder/
+akashml-qwen3-8-27b,akashml,Qwen3.8 27B,0.225,1.98,0.05,0.6638,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
 direct-greenpt-deepseek-v4-flash-0731,greenpt,DeepSeek V4 Flash 0731,0.3844,1.5482,0.0427,0.6754,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-flash-0731/
 direct-greenpt-deepseek-v4-1-flash,greenpt,DeepSeek V4.1 Flash,0.3844,1.5482,0.0427,0.6754,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash/
 direct-greenpt-deepseek-v4-1-flash-1017,greenpt,DeepSeek V4.1 Flash 1017,0.3844,1.5482,0.0427,0.6754,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
-crusoe-qwen3-8-27b,crusoe,Qwen3.8 27B,0.25,2,0.15,0.6875,262,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+crusoe-qwen3-8-27b,crusoe,Qwen3.8 27B,0.25,2,0.15,0.6875,262,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
 direct-greenpt-qwen3-6-35b-a3b,greenpt,Qwen3.6 35B A3B,0.3203,1.9219,,0.7207,256,,eu,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-6-35b-a3b/
-parasail-qwen3-8-27b,parasail,Qwen3.8 27B,0.24,2.2,0.05,0.73,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-direct-inference-net-glm-5-3,inference-net,GLM 5.3,0.336,1.96,0.089,0.742,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+parasail-qwen3-8-27b,parasail,Qwen3.8 27B,0.24,2.2,0.05,0.73,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+direct-inference-net-glm-5-3,inference-net,GLM 5.3,0.336,1.96,0.089,0.742,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-io-net-qwen3-8-27b,io-net,Qwen3.8 27B,0.39,1.98,0.195,0.7875,66,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
 direct-greenpt-gemma4,greenpt,Gemma 4,0.5339,1.6016,,0.8008,256,,eu,2026-12-28,https://offers.ninja/inference/cheapest/gemma4/
 siliconflow-gemma-4-31b-it,siliconflow,Gemma 4 31B IT,0.75,1,0.25,0.8125,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemma-4-31b-it/
-or-glm-5-3,openrouter,GLM 5.3,0.45,2,0,0.8375,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-deepinfra-glm-5-3,deepinfra,GLM 5.3,0.45,2,0.1,0.8375,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-cloudflare-glm-5-3,cloudflare,GLM 5.3,0.45,2,0,0.8375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-io-net-qwen3-8-27b,io-net,Qwen3.8 27B,0.398,2.17,0.199,0.841,66,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-decart-glm-5-3,decart,GLM 5.3,0.56,1.78,0.1,0.865,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-entrim-glm-5-3,entrim,GLM 5.3,0.5,2,0.15,0.875,1049,fp4,si,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+or-glm-5-3,openrouter,GLM 5.3,0.45,2,0,0.8375,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+deepinfra-glm-5-3,deepinfra,GLM 5.3,0.45,2,0.1,0.8375,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+cloudflare-glm-5-3,cloudflare,GLM 5.3,0.45,2,0,0.8375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+decart-glm-5-3,decart,GLM 5.3,0.56,1.78,0.1,0.865,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-entrim-glm-5-3,entrim,GLM 5.3,0.5,2,0.15,0.875,1049,fp4,si,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-greenpt-minimax-m2-5,greenpt,MiniMax M2.5,0.4698,2.3489,0.1174,0.9396,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m2-5/
 direct-greenpt-minimax-m3,greenpt,MiniMax M3,0.4698,2.3489,0.1174,0.9396,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m3/
 direct-eden-ai-deepseek-v4-pro-0813,eden-ai,DeepSeek V4 Pro 0813,0.636,1.908,0.064,0.954,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-siliconflow-qwen3-8-27b,siliconflow,Qwen3.8 27B,0.425,2.55,0.085,0.9562,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-alibaba-cloud-qwen3-8-27b,alibaba-cloud,Qwen3.8 27B,0.425,2.55,0.085,0.9562,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+siliconflow-qwen3-8-27b,siliconflow,Qwen3.8 27B,0.425,2.55,0.085,0.9562,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+alibaba-cloud-qwen3-8-27b,alibaba-cloud,Qwen3.8 27B,0.425,2.55,0.085,0.9562,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
 novita-glm-5-3,novita,GLM 5.3,0.63,1.98,0.117,0.9675,1049,fp8,unspecified,2026-12-01,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-eden-ai-deepseek-v4-pro,eden-ai,DeepSeek V4 Pro 0423,0.66,1.98,0.022,0.99,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-siliconflow-glm-5-3,siliconflow,GLM 5.3,0.7,1.9,0.13,1,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+siliconflow-glm-5-3,siliconflow,GLM 5.3,0.7,1.9,0.13,1,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-eden-ai-mistral-large-4-0,eden-ai,Mistral Large 4,0.68,2.09,0.07,1.0325,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/mistral-large-4-0/
-or-deepseek-v4-pro,openrouter,DeepSeek V4 Pro 0423,0.89,1.5069,0.2,1.0442,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-relace-deepseek-v4-pro,relace,DeepSeek V4 Pro 0423,0.89,1.5069,0.2,1.0442,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-or-mistral-large-4-0,openrouter,Mistral Large 4,0.7,2.1,0.07,1.05,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/mistral-large-4-0/
-mistral-mistral-large-4-0,mistral,Mistral Large 4,0.7,2.1,0.07,1.05,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/mistral-large-4-0/
-direct-novita-qwen3-8-27b,novita,Qwen3.8 27B,0.42,3,0.085,1.065,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-siliconflow-deepseek-v4-pro,siliconflow,DeepSeek V4 Pro 0423,0.9,1.7,0.08,1.1,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+or-deepseek-v4-pro,openrouter,DeepSeek V4 Pro 0423,0.89,1.5069,0.2,1.0442,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+relace-deepseek-v4-pro,relace,DeepSeek V4 Pro 0423,0.89,1.5069,0.2,1.0442,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+or-mistral-large-4-0,openrouter,Mistral Large 4,0.7,2.1,0.07,1.05,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/mistral-large-4-0/
+mistral-mistral-large-4-0,mistral,Mistral Large 4,0.7,2.1,0.07,1.05,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/mistral-large-4-0/
+direct-novita-qwen3-8-27b,novita,Qwen3.8 27B,0.42,3,0.085,1.065,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+tenstorrent-glm-5-3,tenstorrent,GLM 5.3,0.6,2.5,0.14,1.075,1044,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+siliconflow-deepseek-v4-pro,siliconflow,DeepSeek V4 Pro 0423,0.9,1.7,0.08,1.1,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
 direct-trusted-router-mistral-large-4-0,trusted-router,Mistral Large 4,0.7385,2.2155,0.0739,1.1078,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/mistral-large-4-0/
-cerebras-qwen3-8-27b,cerebras,Qwen3.8 27B,0.99,1.49,,1.115,66,fp16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-direct-inceptron-glm-5-3,inceptron,GLM 5.3,0.6,2.75,0.14,1.1375,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-cloudflare-qwen3-8-27b,cloudflare,Qwen3.8 27B,0.45,3.2,0.05,1.1375,262,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-27b/
-baseten-deepseek-v4-1-flash-1214-native-1048576-priority,baseten,DeepSeek V4.1 Flash 1214,0.65,2.6,0.013,1.1375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-direct-io-net-deepseek-v4-1-flash-1214,io-net,DeepSeek V4.1 Flash 1214,0.6546,2.626,0.3273,1.1475,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
-relace-glm-5-3,relace,GLM 5.3,0.75,2.4,0.075,1.1625,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+cerebras-qwen3-8-27b,cerebras,Qwen3.8 27B,0.99,1.49,,1.115,66,fp16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+direct-inceptron-glm-5-3,inceptron,GLM 5.3,0.6,2.75,0.14,1.1375,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+cloudflare-qwen3-8-27b,cloudflare,Qwen3.8 27B,0.45,3.2,0.05,1.1375,262,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-27b/
+baseten-deepseek-v4-1-flash-1214-native-1048576-priority,baseten,DeepSeek V4.1 Flash 1214,0.65,2.6,0.013,1.1375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+relace-glm-5-3,relace,GLM 5.3,0.75,2.4,0.075,1.1625,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-greenpt-llama-3-3-70b-instruct,greenpt,Llama 3.3 70B Instruct,1.1745,1.1745,,1.1745,128,,eu,2026-12-28,https://offers.ninja/inference/cheapest/llama-3-3-70b-instruct/
-direct-wafer-deepseek-v4-pro,wafer,DeepSeek V4 Pro 0423,0.28,3.96,0.044,1.2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-direct-inference-net-ergo-1-0,inference-net,Amazon Ergo 1.0,0.9,2.1,0.027,1.2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
+direct-io-net-deepseek-v4-1-flash-1214,io-net,DeepSeek V4.1 Flash 1214,0.6722,2.689,0.3361,1.1764,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/
+direct-wafer-deepseek-v4-pro,wafer,DeepSeek V4 Pro 0423,0.28,3.96,0.044,1.2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+direct-inference-net-ergo-1-0,inference-net,Amazon Ergo 1.0,0.9,2.1,0.027,1.2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
 relace-kimi-k3,relace,Kimi K3,0.45,3.5,0.3,1.2125,1049,fp4,unspecified,2026-12-16,https://offers.ninja/inference/cheapest/kimi-k3/
 relace-ergo-1-0,relace,Amazon Ergo 1.0,0.8,2.5,0.03,1.225,1049,,unspecified,2026-12-14,https://offers.ninja/inference/cheapest/ergo-1-0/
-akashml-glm-5-3,akashml,GLM 5.3,0.19,4.4,0.19,1.2425,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-cohere-glm-5-3,cohere,GLM 5.3,0.5,3.5,0.1,1.25,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-inference-net-glm-5-4,inference-net,GLM-5.4,0.9,2.4,0.19,1.275,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-deepinfra-deepseek-v4-pro,deepinfra,DeepSeek V4 Pro 0423,1.04,2.08,0.08,1.3,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-deepinfra-deepseek-v4-pro-0813,deepinfra,DeepSeek V4 Pro 0813,1.04,2.08,0.08,1.3,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-coreweave-glm-5-3,coreweave,GLM 5.3,0.75,3,0.19,1.3125,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-sail-research-glm-5-3,sail-research,GLM 5.3,0.75,3,0.12,1.3125,1049,fp8,us,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-reka-ai-glm-5-3,reka-ai,GLM 5.3,0.75,3,0.15,1.3125,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-or-minimax-m4,openrouter,MiniMax M4,0.8,3.1,0.05,1.375,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m4/
-minimax-minimax-m4,minimax,MiniMax M4,0.8,3.1,0.05,1.375,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m4/
+akashml-glm-5-3,akashml,GLM 5.3,0.19,4.4,0.19,1.2425,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+cohere-glm-5-3,cohere,GLM 5.3,0.5,3.5,0.1,1.25,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-inference-net-glm-5-4,inference-net,GLM-5.4,0.9,2.4,0.19,1.275,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+deepinfra-deepseek-v4-pro,deepinfra,DeepSeek V4 Pro 0423,1.04,2.08,0.08,1.3,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+deepinfra-deepseek-v4-pro-0813,deepinfra,DeepSeek V4 Pro 0813,1.04,2.08,0.08,1.3,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+coreweave-glm-5-3,coreweave,GLM 5.3,0.75,3,0.19,1.3125,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+sail-research-glm-5-3,sail-research,GLM 5.3,0.75,3,0.12,1.3125,1049,fp8,us,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+reka-ai-glm-5-3,reka-ai,GLM 5.3,0.75,3,0.15,1.3125,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+baseten-deepseek-v4-1-flash-1017-native-1048576-priority,baseten,DeepSeek V4.1 Flash,0.78,3.12,0.0182,1.365,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/
+or-minimax-m4,openrouter,MiniMax M4,0.8,3.1,0.05,1.375,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m4/
+minimax-minimax-m4,minimax,MiniMax M4,0.8,3.1,0.05,1.375,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m4/
 direct-eden-ai-minimax-m4,eden-ai,MiniMax M4,0.8,3.1,0.05,1.375,1000,,apac,2026-12-16,https://offers.ninja/inference/cheapest/minimax-m4/
-fireworks-minimax-m4,fireworks,MiniMax M4,0.8,3.1,0.05,1.375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m4/
-modal-minimax-m4,modal,MiniMax M4,0.8,3.1,0.05,1.375,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m4/
-digitalocean-glm-5-3,digitalocean,GLM 5.3,0.91,2.86,0.169,1.3975,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-morph-ergo-1-0,morph,Amazon Ergo 1.0,1,2.673,0.03,1.4183,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-or-step-5,openrouter,Step 5,1,2.7,0.1,1.425,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/step-5/
-together-step-5,together,Step 5,1,2.7,0.1,1.425,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/step-5/
-direct-novita-step-5,novita,Step 5,1,2.7,0.1,1.425,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/step-5/
+fireworks-minimax-m4,fireworks,MiniMax M4,0.8,3.1,0.05,1.375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m4/
+modal-minimax-m4,modal,MiniMax M4,0.8,3.1,0.05,1.375,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m4/
+digitalocean-glm-5-3,digitalocean,GLM 5.3,0.91,2.86,0.169,1.3975,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+morph-ergo-1-0,morph,Amazon Ergo 1.0,1,2.673,0.03,1.4183,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+or-step-5,openrouter,Step 5,1,2.7,0.1,1.425,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/step-5/
+together-step-5,together,Step 5,1,2.7,0.1,1.425,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/step-5/
+direct-novita-step-5,novita,Step 5,1,2.7,0.1,1.425,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/step-5/
 direct-greenpt-qwen3-235b-a22b-instruct-2507,greenpt,Qwen3 235B A22B Instruct 2507,0.9609,2.8828,,1.4414,250,,eu,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-235b-a22b-instruct-2507/
-wafer-deepseek-v4-pro-0813,wafer,DeepSeek V4 Pro 0813,0.9,3.1,0.0873,1.45,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+wafer-deepseek-v4-pro-0813,wafer,DeepSeek V4 Pro 0813,0.9,3.1,0.0873,1.45,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
 direct-trusted-router-minimax-m4,trusted-router,MiniMax M4,0.844,3.2705,0.0528,1.4506,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/minimax-m4/
-or-ergo-1-0,openrouter,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-google-ai-studio-gemini-4-hydrogen,google-ai-studio,Gemini 4 Hydrogen,0.75,3.75,0.0375,1.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
-wafer-ergo-1-0,wafer,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-akashml-ergo-1-0,akashml,Amazon Ergo 1.0,1,3,0.03,1.5,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-reka-ai-ergo-1-0,reka-ai,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-bedrock-ergo-1-0,bedrock,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/ergo-1-0/
-google-ai-studio-gemini-helium,google-ai-studio,Gemini Helium,0.75,3.75,0.0375,1.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-helium/
+or-ergo-1-0,openrouter,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+google-ai-studio-gemini-4-hydrogen,google-ai-studio,Gemini 4 Hydrogen,0.75,3.75,0.0375,1.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
+wafer-ergo-1-0,wafer,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+akashml-ergo-1-0,akashml,Amazon Ergo 1.0,1,3,0.03,1.5,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+reka-ai-ergo-1-0,reka-ai,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+bedrock-ergo-1-0,bedrock,Amazon Ergo 1.0,1,3,0.03,1.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/ergo-1-0/
+google-ai-studio-gemini-helium,google-ai-studio,Gemini Helium,0.75,3.75,0.0375,1.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-helium/
 novita-deepseek-v4-pro,novita,DeepSeek V4 Pro 0423,1.28,2.56,0.108,1.6,1049,fp8,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-direct-venice-minimax-m4,venice,MiniMax M4,1,3.875,0.0625,1.7188,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/minimax-m4/
-mistral-glm-5-3,mistral,GLM 5.3,1.12,3.52,0.112,1.72,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-venice-minimax-m4,venice,MiniMax M4,1,3.875,0.0625,1.7188,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/minimax-m4/
+mistral-glm-5-3,mistral,GLM 5.3,1.12,3.52,0.112,1.72,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-greenpt-qwen3-5-397b-a17b,greenpt,Qwen3.5 397B A17B,0.7474,4.6445,,1.7217,250,,eu,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-5-397b-a17b/
-direct-io-net-deepseek-v4-pro,io-net,DeepSeek V4 Pro 0423,1.392,2.7314,0.696,1.7268,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-alibaba-cloud-deepseek-v4-pro,alibaba-cloud,DeepSeek V4 Pro 0423,1.416,2.832,0.118,1.77,1000,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-alibaba-cloud-glm-5-3,alibaba-cloud,GLM 5.3,1.19,3.74,0.238,1.8275,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-friendli-ai-glm-5-4,friendli-ai,GLM-5.4,1.19,3.74,0.221,1.8275,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-deepinfra-glm-5-4,deepinfra,GLM-5.4,1.19,3.74,0.221,1.8275,1000,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
+alibaba-cloud-deepseek-v4-pro-0813,alibaba-cloud,DeepSeek V4 Pro 0813,1.1616,3.4848,0.1162,1.7424,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+alibaba-cloud-deepseek-v4-pro,alibaba-cloud,DeepSeek V4 Pro 0423,1.416,2.832,0.118,1.77,1000,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+alibaba-cloud-glm-5-3,alibaba-cloud,GLM 5.3,1.19,3.74,0.238,1.8275,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-friendli-ai-glm-5-4,friendli-ai,GLM-5.4,1.19,3.74,0.221,1.8275,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+deepinfra-glm-5-4,deepinfra,GLM-5.4,1.19,3.74,0.221,1.8275,1000,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+direct-io-net-deepseek-v4-pro,io-net,DeepSeek V4 Pro 0423,1.4717,2.9043,0.7359,1.8298,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
 novita-deepseek-v4-pro-0813,novita,DeepSeek V4 Pro 0813,1.254,3.762,0.0418,1.881,1049,fp8,unspecified,2026-11-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-direct-primeintellect-glm-5-4,primeintellect,GLM-5.4,1.2,4,0.22,1.9,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-wafer-glm-5-4,wafer,GLM-5.4,1.2,4,0.22,1.9,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-together-glm-5-3,together,GLM 5.3,1.26,3.96,0.234,1.935,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-morph-glm-5-4,morph,GLM-5.4,1.12,4.4,0.18,1.94,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-coreweave-deepseek-v4-pro-0813,coreweave,DeepSeek V4 Pro 0813,1.27,3.96,0.044,1.9425,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+direct-primeintellect-glm-5-4,primeintellect,GLM-5.4,1.2,4,0.22,1.9,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+wafer-glm-5-4,wafer,GLM-5.4,1.2,4,0.22,1.9,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+morph-kimi-k3-1-pro,morph,Kimi K3.1 Pro,0.822,5.229,0.1,1.9238,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+together-glm-5-3,together,GLM 5.3,1.26,3.96,0.234,1.935,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+morph-glm-5-4,morph,GLM-5.4,1.12,4.4,0.18,1.94,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+coreweave-deepseek-v4-pro-0813,coreweave,DeepSeek V4 Pro 0813,1.27,3.96,0.044,1.9425,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
 direct-primeintellect-qwen3-coder,primeintellect,Qwen3 Coder,0.975,4.875,,1.95,262,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/qwen3-coder/
 direct-eden-ai-glm-5-4,eden-ai,GLM-5.4,1.3,4,0.14,1.975,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/glm-5-4/
-or-deepseek-v4-pro-0813,openrouter,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-baseten-deepseek-v4-pro-0813,baseten,DeepSeek V4 Pro 0813,1.32,3.96,0.132,1.98,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-baidu-deepseek-v4-pro-0813,baidu,DeepSeek V4 Pro 0813,1.32,3.96,0.042,1.98,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-parasail-deepseek-v4-pro-0813,parasail,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+or-deepseek-v4-pro-0813,openrouter,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+baseten-deepseek-v4-pro-0813,baseten,DeepSeek V4 Pro 0813,1.32,3.96,0.132,1.98,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+baidu-deepseek-v4-pro-0813,baidu,DeepSeek V4 Pro 0813,1.32,3.96,0.042,1.98,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+parasail-deepseek-v4-pro-0813,parasail,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
 together-deepseek-v4-pro-0813,together,DeepSeek V4 Pro 0813,1.32,3.96,0.13,1.98,1049,,unspecified,2026-12-08,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-digitalocean-deepseek-v4-pro-0813,digitalocean,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-siliconflow-deepseek-v4-pro-0813,siliconflow,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-direct-inference-net-deepseek-v4-pro-0813,inference-net,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-direct-deepseek-deepseek-v4-pro-0813,deepseek,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-fireworks-kimi-k3-1-pro,fireworks,Kimi K3.1 Pro,1,5,0.1,2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-or-muse-spark-open,openrouter,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
-modal-muse-spark-open,modal,Meta Muse Spark Open,1.25,4.25,0.15,2,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
-together-muse-spark-open,together,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
-fireworks-muse-spark-open,fireworks,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
-baseten-muse-spark-open,baseten,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
+digitalocean-deepseek-v4-pro-0813,digitalocean,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+siliconflow-deepseek-v4-pro-0813,siliconflow,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+deepseek-deepseek-v4-pro-0813,deepseek,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+direct-inference-net-deepseek-v4-pro-0813,inference-net,DeepSeek V4 Pro 0813,1.32,3.96,0.044,1.98,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+direct-io-net-deepseek-v4-pro-0813,io-net,DeepSeek V4 Pro 0813,1.248,4.252,0.624,1.999,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+fireworks-kimi-k3-1-pro,fireworks,Kimi K3.1 Pro,1,5,0.1,2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+or-muse-spark-open,openrouter,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
+modal-muse-spark-open,modal,Meta Muse Spark Open,1.25,4.25,0.15,2,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
+together-muse-spark-open,together,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
+fireworks-muse-spark-open,fireworks,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
+baseten-muse-spark-open,baseten,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
 direct-eden-ai-muse-spark-open,eden-ai,Meta Muse Spark Open,1.25,4.25,0.15,2,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/muse-spark-open/
 direct-greenpt-glm-5-4,greenpt,GLM 5.4,1.2812,4.2174,0.2135,2.0152,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
 direct-greenpt-glm-5-2,greenpt,GLM 5.2,1.1745,4.6979,0.2936,2.0553,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-2/
 direct-greenpt-glm-5-3,greenpt,GLM 5.3,1.1745,4.6979,0.2936,2.0553,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-venice-deepseek-v4-pro,venice,DeepSeek V4 Pro 0423,1.65,3.301,0.33,2.0627,1000,,unspecified,2026-12-27,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-direct-io-net-deepseek-v4-pro-0813,io-net,DeepSeek V4 Pro 0813,1.358,4.184,0.679,2.0645,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
 direct-trusted-router-deepseek-v4-pro-0813,trusted-router,DeepSeek V4 Pro 0813,1.3926,4.1778,0.1393,2.0889,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
 direct-trusted-router-kimi-k3-1-pro,trusted-router,Kimi K3.1 Pro,1.055,5.275,0.1055,2.11,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-baidu-deepseek-v4-pro,baidu,DeepSeek V4 Pro 0423,1.69,3.38,0.14,2.1125,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-direct-deepinfra-qwen4-max,deepinfra,Qwen4 Max,1.413,4.24,0.071,2.1197,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-max/
-direct-novita-qwen4-max,novita,Qwen4 Max,1.413,4.24,0.071,2.1197,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-max/
+baidu-deepseek-v4-pro,baidu,DeepSeek V4 Pro 0423,1.69,3.38,0.14,2.1125,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+direct-deepinfra-qwen4-max,deepinfra,Qwen4 Max,1.413,4.24,0.071,2.1197,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-max/
+direct-novita-qwen4-max,novita,Qwen4 Max,1.413,4.24,0.071,2.1197,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-max/
 direct-eden-ai-qwen4-max,eden-ai,Qwen4 Max,1.413,4.24,0.071,2.1197,1000,,global,2026-12-16,https://offers.ninja/inference/cheapest/qwen4-max/
-or-qwen4-max,openrouter,Qwen4 Max,1.425,4.275,0.0713,2.1375,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-max/
-alibaba-cloud-qwen4-max,alibaba-cloud,Qwen4 Max,1.425,4.275,0.0713,2.1375,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen4-max/
-parasail-glm-5-3,parasail,GLM 5.3,1.4,4.4,0.26,2.15,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-modal-glm-5-3,modal,GLM 5.3,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-z-ai-glm-5-3,z-ai,GLM 5.3,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-friendli-ai-glm-5-3,friendli-ai,GLM 5.3,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-or-glm-5-4,openrouter,GLM-5.4,1.4,4.4,0.26,2.15,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-bedrock-glm-5-4,bedrock,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-mistral-glm-5-4,mistral,GLM-5.4,1.4,4.4,0.18,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-modal-glm-5-4,modal,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-crusoe-glm-5-4,crusoe,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-baseten-glm-5-4,baseten,GLM-5.4,1.4,4.4,0.18,2.15,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-z-ai-glm-5-4,z-ai,GLM-5.4,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-direct-novita-glm-5-4,novita,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-parasail-glm-5-4,parasail,GLM-5.4,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-or-kimi-k3-1-pro,openrouter,Kimi K3.1 Pro,0.3,8,0.15,2.225,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+or-qwen4-max,openrouter,Qwen4 Max,1.425,4.275,0.0713,2.1375,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-max/
+alibaba-cloud-qwen4-max,alibaba-cloud,Qwen4 Max,1.425,4.275,0.0713,2.1375,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen4-max/
+parasail-glm-5-3,parasail,GLM 5.3,1.4,4.4,0.26,2.15,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+modal-glm-5-3,modal,GLM 5.3,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+z-ai-glm-5-3,z-ai,GLM 5.3,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-friendli-ai-glm-5-3,friendli-ai,GLM 5.3,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+or-glm-5-4,openrouter,GLM-5.4,1.4,4.4,0.26,2.15,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+bedrock-glm-5-4,bedrock,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+mistral-glm-5-4,mistral,GLM-5.4,1.4,4.4,0.18,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+modal-glm-5-4,modal,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+crusoe-glm-5-4,crusoe,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+baseten-glm-5-4,baseten,GLM-5.4,1.4,4.4,0.18,2.15,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+z-ai-glm-5-4,z-ai,GLM-5.4,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+direct-novita-glm-5-4,novita,GLM-5.4,1.4,4.4,0.26,2.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+parasail-glm-5-4,parasail,GLM-5.4,1.4,4.4,0.26,2.15,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+or-kimi-k3-1-pro,openrouter,Kimi K3.1 Pro,0.3,8,0.15,2.225,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-trusted-router-qwen4-max,trusted-router,Qwen4 Max,1.4907,4.4732,0.0749,2.2363,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen4-max/
 direct-trusted-router-glm-5-4,trusted-router,GLM-5.4,1.477,4.642,0.2743,2.2683,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/glm-5-4/
-azure-deepseek-v4-pro,azure,DeepSeek V4 Pro 0423,1.91,3.83,0.16,2.39,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+azure-deepseek-v4-pro,azure,DeepSeek V4 Pro 0423,1.91,3.83,0.16,2.39,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
 direct-primeintellect-deepseek-v4-pro,primeintellect,DeepSeek V4 Pro 0423,1.91,3.83,,2.39,1049,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
-morph-kimi-k3-1-pro,morph,Kimi K3.1 Pro,1.025,6.635,0.126,2.4275,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-wafer-kimi-k3-1-pro,wafer,Kimi K3.1 Pro,0.54,8.1,0.117,2.43,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-alibaba-cloud-glm-5-4,alibaba-cloud,GLM-5.4,1.61,5.06,0.322,2.4725,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-4/
-direct-venice-deepseek-v4-pro-0813,venice,DeepSeek V4 Pro 0813,1.65,4.95,0.165,2.475,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
-direct-venice-muse-spark-open,venice,Meta Muse Spark Open,1.5625,5.3125,0.1875,2.5,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/muse-spark-open/
-relace-kimi-k3-1-pro,relace,Kimi K3.1 Pro,0.7,8,0.13,2.525,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-bedrock-glm-5-3,bedrock,GLM 5.3,1.68,5.28,0.312,2.58,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-morph-glm-5-3,morph,GLM 5.3,1.68,5.28,0.312,2.58,1049,fp8,us,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+wafer-kimi-k3-1-pro,wafer,Kimi K3.1 Pro,0.54,8.1,0.15,2.43,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+alibaba-cloud-glm-5-4,alibaba-cloud,GLM-5.4,1.61,5.06,0.322,2.4725,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-4/
+direct-venice-deepseek-v4-pro-0813,venice,DeepSeek V4 Pro 0813,1.65,4.95,0.165,2.475,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/
+direct-venice-muse-spark-open,venice,Meta Muse Spark Open,1.5625,5.3125,0.1875,2.5,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/muse-spark-open/
+relace-kimi-k3-1-pro,relace,Kimi K3.1 Pro,0.7,8,0.13,2.525,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-io-net-glm-5-3,io-net,GLM 5.3,1.6618,5.2228,0.8309,2.5521,262,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+bedrock-glm-5-3,bedrock,GLM 5.3,1.68,5.28,0.312,2.58,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-morph-glm-5-3,morph,GLM 5.3,1.68,5.28,0.312,2.58,1049,fp8,us,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
 direct-trusted-router-qwen3-8-max-0902,trusted-router,Qwen3.8 Max 0902,1.7408,5.2233,0.2173,2.6114,262,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
-direct-inference-net-deepseek-v4-pro,inference-net,DeepSeek V4 Pro 0423,2.1,4.2,0.0036,2.625,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
+direct-inference-net-deepseek-v4-pro,inference-net,DeepSeek V4 Pro 0423,2.1,4.2,0.0036,2.625,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/deepseek-v4-pro/
 direct-trusted-router-kimi-k3,trusted-router,Kimi K3,0.2005,10.0225,0.192,2.656,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-venice-glm-5-3,venice,GLM 5.3,1.75,5.5,0.325,2.6875,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-near-ai-glm-5-3,near-ai,GLM 5.3,1.8,5.75,0.45,2.7875,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-baseten-glm-5-3,baseten,GLM 5.3,1.82,5.72,0.182,2.795,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-direct-inference-net-kimi-k3-1-pro,inference-net,Kimi K3.1 Pro,1.41,7.087,0.141,2.8293,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-wafer-kimi-k3,wafer,Kimi K3,0.398,10.656,0.187,2.9625,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-or-qwen3-8-max-0902,openrouter,Qwen3.8 Max,2,6,0.25,3,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
-fireworks-kimi-k3,fireworks,Kimi K3,1.5,7.5,0.15,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-alibaba-cloud-qwen3-8-max-0902,alibaba-cloud,Qwen3.8 Max,2,6,0.25,3,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
+direct-venice-glm-5-3,venice,GLM 5.3,1.75,5.5,0.325,2.6875,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-near-ai-glm-5-3,near-ai,GLM 5.3,1.8,5.75,0.45,2.7875,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+direct-inference-net-kimi-k3-1-pro,inference-net,Kimi K3.1 Pro,1.41,7.087,0.141,2.8293,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+wafer-kimi-k3,wafer,Kimi K3,0.398,10.656,0.187,2.9625,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+or-qwen3-8-max-0902,openrouter,Qwen3.8 Max,2,6,0.25,3,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
+fireworks-kimi-k3,fireworks,Kimi K3,1.5,7.5,0.15,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+alibaba-cloud-qwen3-8-max-0902,alibaba-cloud,Qwen3.8 Max,2,6,0.25,3,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
 direct-eden-ai-qwen3-8-max-0902,eden-ai,Qwen3.8 Max 0902,2,6,0.25,3,1000,,global,2026-12-16,https://offers.ninja/inference/cheapest/qwen3-8-max-0902/
-or-gemini-4-hydrogen,openrouter,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
-or-grok-4-7,openrouter,Grok 4.7,2,6,0.5,3,500,,global,2026-12-28,https://offers.ninja/inference/cheapest/grok-4-7/
-google-ai-studio-gemini-4-neon,google-ai-studio,Gemini 4 Neon,1.5,7.5,0.075,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-neon/
-google-gemini-4-hydrogen,google,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
-google-grok-4-7,google,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/grok-4-7/
-bedrock-grok-4-7,bedrock,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/grok-4-7/
-xai-grok-4-7,xai,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/grok-4-7/
-direct-near-ai-gemini-4-hydrogen,near-ai,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
-direct-near-ai-grok-4-7,near-ai,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/grok-4-7/
+or-gemini-4-hydrogen,openrouter,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
+or-grok-4-7,openrouter,Grok 4.7,2,6,0.5,3,500,,global,2026-12-29,https://offers.ninja/inference/cheapest/grok-4-7/
+google-ai-studio-gemini-4-neon,google-ai-studio,Gemini 4 Neon,1.5,7.5,0.075,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-neon/
+google-gemini-4-hydrogen,google,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
+google-grok-4-7,google,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/grok-4-7/
+bedrock-grok-4-7,bedrock,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/grok-4-7/
+xai-grok-4-7,xai,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/grok-4-7/
+direct-near-ai-gemini-4-hydrogen,near-ai,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
+direct-near-ai-grok-4-7,near-ai,Grok 4.7,2,6,0.5,3,500,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/grok-4-7/
 direct-eden-ai-gemini-4-hydrogen,eden-ai,Gemini 4 Hydrogen,1.5,7.5,0.075,3,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
 direct-eden-ai-grok-4-7,eden-ai,Grok 4.7,2,6,0.2,3,524,,global,2026-12-16,https://offers.ninja/inference/cheapest/grok-4-7/
-or-gemini-helium,openrouter,Gemini Helium,1.5,7.5,0.075,3,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemini-helium/
-google-gemini-helium,google,Gemini Helium,1.5,7.5,0.075,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-helium/
-direct-near-ai-gemini-helium,near-ai,Gemini Helium,1.5,7.5,0.075,3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-helium/
-sail-research-kimi-k3-1-pro,sail-research,Kimi K3.1 Pro,1.2,8.5,0.05,3.025,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-io-net-glm-5-3,io-net,GLM 5.3,2.002,6.292,1.001,3.0745,262,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
+or-gemini-helium,openrouter,Gemini Helium,1.5,7.5,0.075,3,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemini-helium/
+google-gemini-helium,google,Gemini Helium,1.5,7.5,0.075,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-helium/
+direct-near-ai-gemini-helium,near-ai,Gemini Helium,1.5,7.5,0.075,3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-helium/
+sail-research-kimi-k3-1-pro,sail-research,Kimi K3.1 Pro,1.2,8.5,0.05,3.025,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-trusted-router-gemini-4-hydrogen,trusted-router,Gemini 4 Hydrogen,1.5825,7.9125,0.0791,3.165,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
 direct-trusted-router-grok-4-7,trusted-router,Grok 4.7,2.11,6.33,0.5275,3.165,500,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/grok-4-7/
-direct-venice-gemini-4-hydrogen,venice,Gemini 4 Hydrogen,1.875,9.375,0.0938,3.75,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
-direct-venice-gemini-helium,venice,Gemini Helium,1.875,9.375,0.0938,3.75,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-helium/
+direct-venice-gemini-4-hydrogen,venice,Gemini 4 Hydrogen,1.875,9.375,0.0938,3.75,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-hydrogen/
+direct-venice-gemini-helium,venice,Gemini Helium,1.875,9.375,0.0938,3.75,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-helium/
 direct-eden-ai-kimi-k3-1-pro,eden-ai,Kimi K3.1 Pro,1.837,9.611,0.184,3.7805,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-deepinfra-kimi-k3-1-pro,deepinfra,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,bf16,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-digitalocean-kimi-k3-1-pro,digitalocean,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-akashml-kimi-k3-1-pro,akashml,Kimi K3.1 Pro,1.75,10,0.18,3.8125,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+deepinfra-kimi-k3-1-pro,deepinfra,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,bf16,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+digitalocean-kimi-k3-1-pro,digitalocean,Kimi K3.1 Pro,1.9,9.5,0.19,3.8,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+akashml-kimi-k3-1-pro,akashml,Kimi K3.1 Pro,1.75,10,0.18,3.8125,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-greenpt-mistral-medium-3-5-128b,greenpt,Mistral Medium 3.5 128B,1.9219,9.6093,,3.8438,180,,eu,2026-12-28,https://offers.ninja/inference/cheapest/mistral-medium-3-5-128b/
-modal-kimi-k3-1-pro,modal,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-together-kimi-k3-1-pro,together,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-novita-kimi-k3-1-pro,novita,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+modal-kimi-k3-1-pro,modal,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+together-kimi-k3-1-pro,together,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-novita-kimi-k3-1-pro,novita,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-primeintellect-kimi-k3-1-pro,primeintellect,Kimi K3.1 Pro,2,10,,4,1049,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-near-ai-kimi-k3-1-pro,near-ai,Kimi K3.1 Pro,2,10,0.2,4,1049,,fi,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-venice-kimi-k3-1-pro,venice,Kimi K3.1 Pro,2,10,0.2,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-kimi-kimi-k3-1-pro,kimi,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-reka-ai-kimi-k3-1-pro,reka-ai,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-baseten-kimi-k3-1-pro,baseten,Kimi K3.1 Pro,2,10,0.2,4,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-or-gpt-6-2-sol,openrouter,GPT-6.2 Sol,2,10,0.1,4,1050,,global,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-or-claude-sonnet-5-5,openrouter,Claude Sonnet 5.5,2,10,0.1,4,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
-google-claude-sonnet-5-5,google,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
-bedrock-claude-sonnet-5-5,bedrock,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
-azure-claude-sonnet-5-5,azure,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
-anthropic-claude-sonnet-5-5,anthropic,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
-google-gpt-6-2-sol,google,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-openai-gpt-6-2-sol,openai,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-azure-gpt-6-2-sol,azure,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-27,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-bedrock-gpt-6-2-sol,bedrock,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-google-ai-studio-gemini-4-carbon,google-ai-studio,Gemini 4 Carbon,2,10,0.1,4,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-direct-near-ai-gpt-6-2-sol,near-ai,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-direct-venice-claude-sonnet-5-5,venice,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+direct-near-ai-kimi-k3-1-pro,near-ai,Kimi K3.1 Pro,2,10,0.2,4,1049,,fi,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-venice-kimi-k3-1-pro,venice,Kimi K3.1 Pro,2,10,0.2,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-kimi-kimi-k3-1-pro,kimi,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+reka-ai-kimi-k3-1-pro,reka-ai,Kimi K3.1 Pro,2,10,0.2,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+baseten-kimi-k3-1-pro,baseten,Kimi K3.1 Pro,2,10,0.2,4,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+or-gpt-6-2-sol,openrouter,GPT-6.2 Sol,2,10,0.1,4,1050,,global,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+or-claude-sonnet-5-5,openrouter,Claude Sonnet 5.5,2,10,0.1,4,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+google-claude-sonnet-5-5,google,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+bedrock-claude-sonnet-5-5,bedrock,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+azure-claude-sonnet-5-5,azure,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+anthropic-claude-sonnet-5-5,anthropic,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
+google-gpt-6-2-sol,google,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+openai-gpt-6-2-sol,openai,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+azure-gpt-6-2-sol,azure,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+bedrock-gpt-6-2-sol,bedrock,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+google-ai-studio-gemini-4-carbon,google-ai-studio,Gemini 4 Carbon,2,10,0.1,4,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-carbon/
+direct-near-ai-gpt-6-2-sol,near-ai,GPT-6.2 Sol,2,10,0.1,4,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
+direct-venice-claude-sonnet-5-5,venice,Claude Sonnet 5.5,2,10,0.1,4,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
 direct-eden-ai-claude-sonnet-5-5,eden-ai,Claude Sonnet 5.5,2,10,0.1,4,1000,,global,2026-12-16,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
 direct-eden-ai-gpt-6-2-sol,eden-ai,GPT-6.2 Sol,2,10,0.1,4,1050,,global,2026-12-16,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-parasail-kimi-k3-1-pro,parasail,Kimi K3.1 Pro,2,10,0.2,4,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-tenstorrent-kimi-k3-1-pro,tenstorrent,Kimi K3.1 Pro,2,10,0.2,4,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-or-kimi-k3,openrouter,Kimi K3,0.192,15.9,0.182,4.119,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
+parasail-kimi-k3-1-pro,parasail,Kimi K3.1 Pro,2,10,0.2,4,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+tenstorrent-kimi-k3-1-pro,tenstorrent,Kimi K3.1 Pro,2,10,0.2,4,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+or-kimi-k3,openrouter,Kimi K3,0.192,15.9,0.182,4.119,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
 direct-trusted-router-claude-sonnet-5-5,trusted-router,Claude Sonnet 5.5,2.11,10.55,0.1055,4.22,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/claude-sonnet-5-5/
 direct-trusted-router-gpt-6-2-sol,trusted-router,GPT-6.2 Sol,2.11,10.55,0.1055,4.22,1050,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gpt-6-2-sol/
-direct-sambanova-glm-5-3,sambanova,GLM 5.3,2.8,8.8,0.14,4.3,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/glm-5-3/
-sail-research-kimi-k3,sail-research,Kimi K3,0.345,16.58,0.1725,4.4037,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-alibaba-cloud-kimi-k3-1-pro,alibaba-cloud,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-azure-kimi-k3-1-pro,azure,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+direct-sambanova-glm-5-3,sambanova,GLM 5.3,2.8,8.8,0.14,4.3,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/glm-5-3/
+sail-research-kimi-k3,sail-research,Kimi K3,0.345,16.58,0.1725,4.4037,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+alibaba-cloud-kimi-k3-1-pro,alibaba-cloud,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+azure-kimi-k3-1-pro,azure,Kimi K3.1 Pro,2.3,11.5,0.23,4.6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-greenpt-kimi-k2-6,greenpt,Kimi K2.6,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-6/
 direct-greenpt-kimi-k2-7-code,greenpt,Kimi K2.7 Code,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k2-7-code/
 direct-greenpt-kimi-k3,greenpt,Kimi K3,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
 direct-greenpt-kimi-k3-1-pro,greenpt,Kimi K3.1 Pro,2.3062,11.5312,0.2562,4.6124,1000,,eu,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-direct-inference-net-kimi-k3,inference-net,Kimi K3,1.18,15,0.118,4.635,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-digitalocean-kimi-k3,digitalocean,Kimi K3,2.55,12.95,0.255,5.15,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-morph-kimi-k3,morph,Kimi K3,2.5,14,0.29,5.375,1049,fp8,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-deepinfra-kimi-k3,deepinfra,Kimi K3,2.85,14.25,0.285,5.7,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-inference-net-kimi-k3,inference-net,Kimi K3,1.18,15,0.118,4.635,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+digitalocean-kimi-k3,digitalocean,Kimi K3,2.55,12.95,0.255,5.15,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-morph-kimi-k3,morph,Kimi K3,2.5,14,0.29,5.375,1049,fp8,us,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-deepinfra-kimi-k3,deepinfra,Kimi K3,2.85,14.25,0.285,5.7,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
 direct-eden-ai-kimi-k3,eden-ai,Kimi K3,2.85,14.25,0.285,5.7,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/kimi-k3/
-bedrock-kimi-k3,bedrock,Kimi K3,3,15,0.3,6,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-parasail-kimi-k3,parasail,Kimi K3,3,15,0.3,6,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-modal-kimi-k3,modal,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-together-kimi-k3,together,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-baseten-kimi-k3,baseten,Kimi K3,3,15,0.3,6,1049,fp8,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-novita-kimi-k3,novita,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-kimi-kimi-k3,kimi,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-or-gemini-4-neon,openrouter,Gemini 4 Neon,3,15,0.15,6,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-neon/
-google-gemini-4-neon,google,Gemini 4 Neon,3,15,0.15,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-neon/
-direct-near-ai-gemini-4-neon,near-ai,Gemini 4 Neon,3,15,0.15,6,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-neon/
+direct-io-net-kimi-k3-1-pro,io-net,Kimi K3.1 Pro,2.9802,14.7,1.4901,5.9101,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+bedrock-kimi-k3,bedrock,Kimi K3,3,15,0.3,6,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+parasail-kimi-k3,parasail,Kimi K3,3,15,0.3,6,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+modal-kimi-k3,modal,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+together-kimi-k3,together,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+baseten-kimi-k3,baseten,Kimi K3,3,15,0.3,6,1049,fp8,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-novita-kimi-k3,novita,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-kimi-kimi-k3,kimi,Kimi K3,3,15,0.3,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+or-gemini-4-neon,openrouter,Gemini 4 Neon,3,15,0.15,6,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-neon/
+google-gemini-4-neon,google,Gemini 4 Neon,3,15,0.15,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-neon/
+direct-near-ai-gemini-4-neon,near-ai,Gemini 4 Neon,3,15,0.15,6,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-neon/
 direct-eden-ai-gemini-4-neon,eden-ai,Gemini 4 Neon,3,15,0.15,6,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/gemini-4-neon/
-direct-io-net-kimi-k3-1-pro,io-net,Kimi K3.1 Pro,3.03,15.0912,1.515,6.0453,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
 direct-trusted-router-gemini-4-neon,trusted-router,Gemini 4 Neon,3.165,15.825,0.1583,6.33,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemini-4-neon/
-direct-io-net-kimi-k3,io-net,Kimi K3,2.996,16.95,1.498,6.4845,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-near-ai-kimi-k3,near-ai,Kimi K3,3.3,16.5,0.33,6.6,1049,fp4,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-alibaba-cloud-kimi-k3,alibaba-cloud,Kimi K3,3.45,17.25,0.345,6.9,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-near-ai-kimi-k3,near-ai,Kimi K3,3.3,16.5,0.33,6.6,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-io-net-kimi-k3,io-net,Kimi K3,3.134,17.4,1.567,6.7005,1049,fp4,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+alibaba-cloud-kimi-k3,alibaba-cloud,Kimi K3,3.45,17.25,0.345,6.9,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
 direct-primeintellect-kimi-k3,primeintellect,Kimi K3,3.45,17.25,,6.9,1049,,unspecified,2026-11-30,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-venice-kimi-k3,venice,Kimi K3,3.75,18.75,0.375,7.5,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3/
-direct-venice-gemini-4-neon,venice,Gemini 4 Neon,3.75,18.75,0.1875,7.5,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-neon/
-bedrock-kimi-k3-1-pro,bedrock,Kimi K3.1 Pro,4,20,0.2,8,1049,,us,2026-12-28,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
-or-gemini-4-carbon,openrouter,Gemini 4 Carbon,4,20,0.2,8,1049,,global,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-or-claude-opus-5-5,openrouter,Claude Opus 5.5,4,20,0.2,8,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-bedrock-claude-opus-5-5,bedrock,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-azure-claude-opus-5-5,azure,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-google-claude-opus-5-5,google,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-anthropic-claude-opus-5-5,anthropic,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-google-gemini-4-carbon,google,Gemini 4 Carbon,4,20,0.2,8,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-direct-inference-net-claude-opus-5-5,inference-net,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
-direct-near-ai-gemini-4-carbon,near-ai,Gemini 4 Carbon,4,20,0.2,8,1049,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-direct-venice-claude-opus-5-5,venice,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+direct-venice-kimi-k3,venice,Kimi K3,3.75,18.75,0.375,7.5,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3/
+direct-venice-gemini-4-neon,venice,Gemini 4 Neon,3.75,18.75,0.1875,7.5,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-neon/
+bedrock-kimi-k3-1-pro,bedrock,Kimi K3.1 Pro,4,20,0.2,8,1049,,us,2026-12-29,https://offers.ninja/inference/cheapest/kimi-k3-1-pro/
+or-gemini-4-carbon,openrouter,Gemini 4 Carbon,4,20,0.2,8,1049,,global,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-carbon/
+or-claude-opus-5-5,openrouter,Claude Opus 5.5,4,20,0.2,8,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+bedrock-claude-opus-5-5,bedrock,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+azure-claude-opus-5-5,azure,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+google-claude-opus-5-5,google,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+anthropic-claude-opus-5-5,anthropic,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+google-gemini-4-carbon,google,Gemini 4 Carbon,4,20,0.2,8,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-carbon/
+direct-inference-net-claude-opus-5-5,inference-net,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
+direct-near-ai-gemini-4-carbon,near-ai,Gemini 4 Carbon,4,20,0.2,8,1049,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-carbon/
+direct-venice-claude-opus-5-5,venice,Claude Opus 5.5,4,20,0.2,8,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-opus-5-5/
 direct-eden-ai-claude-opus-5-5,eden-ai,Claude Opus 5.5,4,20,0.2,8,1000,,global,2026-12-16,https://offers.ninja/inference/cheapest/claude-opus-5-5/
 direct-eden-ai-gemini-4-carbon,eden-ai,Gemini 4 Carbon,4,20,0.2,8,1049,,global,2026-12-16,https://offers.ninja/inference/cheapest/gemini-4-carbon/
 direct-trusted-router-claude-opus-5-5,trusted-router,Claude Opus 5.5,4.22,21.1,0.211,8.44,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/claude-opus-5-5/
 direct-trusted-router-gemini-4-carbon,trusted-router,Gemini 4 Carbon,4.22,21.1,0.211,8.44,1049,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-direct-venice-gemini-4-carbon,venice,Gemini 4 Carbon,5,25,0.25,10,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gemini-4-carbon/
-or-gpt-6-2-astra,openrouter,GPT-6.2 Astra,8,40,0.4,16,1050,,global,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-or-claude-fable-5-2,openrouter,Claude Fable 5.2,8,40,0.2,16,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
-google-claude-fable-5-2,google,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
+direct-venice-gemini-4-carbon,venice,Gemini 4 Carbon,5,25,0.25,10,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gemini-4-carbon/
+or-gpt-6-2-astra,openrouter,GPT-6.2 Astra,8,40,0.4,16,1050,,global,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+or-claude-fable-5-2,openrouter,Claude Fable 5.2,8,40,0.2,16,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/claude-fable-5-2/
+google-claude-fable-5-2,google,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-fable-5-2/
 azure-claude-fable-5-2,azure,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
-anthropic-claude-fable-5-2,anthropic,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
-google-gpt-6-2-astra,google,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-openai-gpt-6-2-astra,openai,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-azure-gpt-6-2-astra,azure,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-bedrock-gpt-6-2-astra,bedrock,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-direct-near-ai-gpt-6-2-astra,near-ai,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-direct-venice-claude-fable-5-2,venice,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
+google-gpt-6-2-astra,google,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+openai-gpt-6-2-astra,openai,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+azure-gpt-6-2-astra,azure,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+bedrock-gpt-6-2-astra,bedrock,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+direct-near-ai-gpt-6-2-astra,near-ai,GPT-6.2 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+direct-venice-claude-fable-5-2,venice,Claude Fable 5.2,8,40,0.2,16,1000,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/claude-fable-5-2/
 direct-eden-ai-claude-fable-5-2,eden-ai,Claude Fable 5.2,8,40,0.2,16,1000,,us,2026-12-16,https://offers.ninja/inference/cheapest/claude-fable-5-2/
 direct-eden-ai-gpt-6-2-astra,eden-ai,GPT-6.2 Astra,8,40,0.4,16,1050,,global,2026-12-16,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-direct-inference-net-gpt-6-2-astra,inference-net,GPT-6.2 Astra,8,40,0.4,16,922,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
-or-gpt-6-3-astra,openrouter,GPT-6.3 Astra,8,40,0.4,16,1050,,global,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-or-claude-mythos-5-2,openrouter,Claude Mythos 5.2,8,40,0.2,16,1000,,global,2026-12-28,https://offers.ninja/inference/cheapest/claude-mythos-5-2/
-bedrock-gpt-6-3-astra,bedrock,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-azure-gpt-6-3-astra,azure,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-openai-gpt-6-3-astra,openai,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-direct-inference-net-gpt-6-3-astra,inference-net,GPT-6.3 Astra,8,40,0.4,16,922,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-direct-near-ai-gpt-6-3-astra,near-ai,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
-google-gpt-6-3-astra,google,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+direct-inference-net-gpt-6-2-astra,inference-net,GPT-6.2 Astra,8,40,0.4,16,922,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+or-gpt-6-3-astra,openrouter,GPT-6.3 Astra,8,40,0.4,16,1050,,global,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+or-claude-mythos-5-2,openrouter,Claude Mythos 5.2,8,40,0.2,16,1000,,global,2026-12-29,https://offers.ninja/inference/cheapest/claude-mythos-5-2/
+bedrock-gpt-6-3-astra,bedrock,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+azure-gpt-6-3-astra,azure,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+openai-gpt-6-3-astra,openai,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+direct-inference-net-gpt-6-3-astra,inference-net,GPT-6.3 Astra,8,40,0.4,16,922,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+direct-near-ai-gpt-6-3-astra,near-ai,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
+google-gpt-6-3-astra,google,GPT-6.3 Astra,8,40,0.4,16,1050,,unspecified,2026-12-29,https://offers.ninja/inference/cheapest/gpt-6-3-astra/
 direct-trusted-router-claude-fable-5-2,trusted-router,Claude Fable 5.2,8.44,42.2,0.211,16.88,1000,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/claude-fable-5-2/
 direct-trusted-router-gpt-6-2-astra,trusted-router,GPT-6.2 Astra,8.44,42.2,0.422,16.88,1050,,unspecified,2026-12-12,https://offers.ninja/inference/cheapest/gpt-6-2-astra/
+anthropic-claude-fable-5-2-native-1000000-priority,anthropic,Claude Fable 5.2,16,80,0.4,32,1000,,unspecified,2026-12-28,https://offers.ninja/inference/cheapest/claude-fable-5-2/
