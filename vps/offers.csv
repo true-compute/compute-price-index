@@ -1681,6 +1681,7 @@ hostnoc-deepseek-recommended-for-medium-workloads-semiannually,hostnoc,DeepSeek 
 hostnoc-deepseek-recommended-for-medium-workloads-annual,hostnoc,DeepSeek Recommended for medium workloads,125,2.6,year,1500,USD,12,48,360,nvme,,,global,,2026-12-27,https://offers.ninja/provider/hostnoc/
 myhbd-rdp-server-6-annual,myhbd,RDP-server-6,125.14,3.91,year,1406.49,EUR,10,32,220,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-managed-vps-6-annual,myhbd,Managed-VPS-6,125.14,3.91,year,1406.49,EUR,8,32,220,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
+computeguy-fra-gp1-8-32-320,computeguy,GP1.8-32-320,125.77,3.93,month,125.77,USD,8,32,320,SSD,,10.2,de,,2026-12-29,https://offers.ninja/provider/computeguy/
 cherry-g1-8-40gb-200nv-arm64-ded-annual,cherry-servers,Cloud ARM VDS 8,126.15,3.15,year,1417.8,EUR,8,40,200,nvme,8 x AmpereONE A192-32X,10,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g2-16-64gb-400nv-ded-annual,cherry-servers,Cloud VDS 8 (Gen 2),126.15,1.97,year,1417.8,EUR,8,64,400,nvme,8 x AMD EPYC 9354P,5,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g2-12-48gb-300nv-ded,cherry-servers,Cloud VDS 6 (Gen 2),127.06,2.65,month,119,EUR,6,48,300,nvme,6 x AMD EPYC 9354P,5,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
@@ -1771,6 +1772,7 @@ scaleway-instance-server-pop2-hm-6c-48g,scaleway,POP2-HM-6C-48G,240.84,5.02,mont
 scaleway-instance-server-basic3-x12c-48g,scaleway,BASIC3-X12C-48G,241.93,5.04,month,226.59,EUR,12,48,0,block,AMD EPYC™ 9555P (3.2 GHz),,fr-par-1,,2026-12-29,https://offers.ninja/provider/scaleway/
 orangevps-vds-5-semiannually,orangevps,VDS-5,244.8,3.82,month,244.79999999999998,USD,32,64,640,nvme,,16,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 deluxhost-vds-6-b2165ffd1dd9,deluxhost,VDS-6,245.56,1.28,month,229.99,EUR,22,192,550,NVMe SSD,Intel Xeon Platinum 8173M,,global,,2026-12-21,https://offers.ninja/provider/deluxhost/
+computeguy-fra-gp1-16-64-640,computeguy,GP1.16-64-640,250.92,3.92,month,250.92,USD,16,64,640,SSD,,25.6,de,,2026-12-29,https://offers.ninja/provider/computeguy/
 vultr-vhf-12c-48gb,vultr,High Frequency · 12 vCPU / 48 GB / 768 GB NVME · Bangalore,256,5.33,month,256,USD,12,48,768,nvme,,8.192,in,,2026-12-29,https://offers.ninja/provider/vultr/
 orangevps-vds-6-triennially,orangevps,VDS-6,259.2,2.7,year,3110.4,USD,48,96,960,nvme,,18,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 scaleway-instance-server-memory3-x6c-48g,scaleway,MEMORY3-X6C-48G,264.93,5.52,month,248.13,EUR,6,48,0,block,AMD EPYC™ 9555P (3.2 GHz),,fr-par-1,,2026-12-29,https://offers.ninja/provider/scaleway/

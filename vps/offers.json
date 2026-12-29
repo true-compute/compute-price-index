@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-29",
   "source": "https://offers.ninja/vps/",
-  "count": 1841,
+  "count": 1843,
   "records": [
     {
       "id": "khanwebhost-256-mb-nat-fr",
@@ -38691,6 +38691,29 @@
       "offersNinjaUrl": "https://offers.ninja/provider/myhbd/"
     },
     {
+      "id": "computeguy-fra-gp1-8-32-320",
+      "provider": "computeguy",
+      "providerName": "ComputeGuy",
+      "name": "GP1.8-32-320",
+      "monthlyUsd": 125.77,
+      "perGbRamUsd": 3.93,
+      "billingUnit": "month",
+      "nativeAmount": 125.77,
+      "currency": "USD",
+      "vcpu": 8,
+      "ramGb": 32,
+      "storageGb": 320,
+      "storageType": "SSD",
+      "cpuModel": null,
+      "ramType": null,
+      "transferTb": 10.2,
+      "region": "de",
+      "availability": null,
+      "verifiedAt": "2026-12-29",
+      "sourceUrl": "https://www.computeguy.com/vps-frankfurt-germany/",
+      "offersNinjaUrl": "https://offers.ninja/provider/computeguy/"
+    },
+    {
       "id": "cherry-g1-8-40gb-200nv-arm64-ded-annual",
       "provider": "cherry-servers",
       "providerName": "Cherry Servers",
@@ -40759,6 +40782,29 @@
       "verifiedAt": "2026-12-21",
       "sourceUrl": "https://deluxhost.net/en/vds/standard",
       "offersNinjaUrl": "https://offers.ninja/provider/deluxhost/"
+    },
+    {
+      "id": "computeguy-fra-gp1-16-64-640",
+      "provider": "computeguy",
+      "providerName": "ComputeGuy",
+      "name": "GP1.16-64-640",
+      "monthlyUsd": 250.92,
+      "perGbRamUsd": 3.92,
+      "billingUnit": "month",
+      "nativeAmount": 250.92,
+      "currency": "USD",
+      "vcpu": 16,
+      "ramGb": 64,
+      "storageGb": 640,
+      "storageType": "SSD",
+      "cpuModel": null,
+      "ramType": null,
+      "transferTb": 25.6,
+      "region": "de",
+      "availability": null,
+      "verifiedAt": "2026-12-29",
+      "sourceUrl": "https://www.computeguy.com/vps-frankfurt-germany/",
+      "offersNinjaUrl": "https://offers.ninja/provider/computeguy/"
     },
     {
       "id": "vultr-vhf-12c-48gb",

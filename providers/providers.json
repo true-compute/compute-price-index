@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-29",
-  "count": 226,
+  "count": 227,
   "records": [
     {
       "slug": "hetzner",
@@ -2059,6 +2059,15 @@
       ],
       "url": "https://greenpt.ai/",
       "offersNinjaUrl": "https://offers.ninja/provider/greenpt/"
+    },
+    {
+      "slug": "computeguy",
+      "name": "ComputeGuy",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://www.computeguy.com/",
+      "offersNinjaUrl": "https://offers.ninja/provider/computeguy/"
     }
   ]
 }

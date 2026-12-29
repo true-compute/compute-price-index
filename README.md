@@ -1,11 +1,16 @@
 # Open Compute Pricing Dataset (VPS, GPU Cloud, LLM APIs)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25759225.svg)](https://doi.org/10.5281/zenodo.25759225)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastructure pricing, exported daily from **[offers.ninja](https://offers.ninja/)**.
 
 - **Last updated:** `2026-12-29`
-- **Coverage:** **226** providers · **1841** VPS plans · **554** GPU routes · **543** deduplicated LLM API routes (752 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
+- **Coverage:** **227** providers · **1843** VPS plans · **554** GPU routes · **542** deduplicated LLM API routes (751 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
 - **Interactive web index, TCO calculators & comparisons:** [https://offers.ninja](https://offers.ninja/)
 - **Live JSON/CSV API:** [https://offers.ninja/data/manifest.json](https://offers.ninja/data/manifest.json)
+- **Permanent academic DOI (CERN Zenodo):** [10.5281/zenodo.25759225](https://doi.org/10.5281/zenodo.25759225)
+- **Kaggle mirror:** [Open Compute Price Index on Kaggle](https://www.kaggle.com/datasets/jan64346/open-compute-price-index-vps-gpu-and-llm-apis)
 - **Methodology & verification rules:** [https://offers.ninja/methodology/](https://offers.ninja/methodology/)
 
 ## Key Market Numbers (2026-12-29)

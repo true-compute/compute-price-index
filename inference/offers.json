@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-29",
   "source": "https://offers.ninja/inference/",
-  "count": 543,
-  "rawRouteCount": 752,
+  "count": 542,
+  "rawRouteCount": 751,
   "records": [
     {
       "id": "direct-eden-ai-glm-5-3-flash",
@@ -1823,23 +1823,6 @@
       "verifiedAt": "2026-12-29",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
-    },
-    {
-      "id": "direct-entrim-qwen3-8-27b",
-      "provider": "entrim",
-      "providerName": "Entrim",
-      "model": "Qwen3.8 27B",
-      "modelSlug": "qwen3-8-27b",
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.4,
-      "cachedInputPer1M": 0.04,
-      "blendedPer1M": 0.175,
-      "contextK": 262,
-      "quantization": null,
-      "region": "si",
-      "verifiedAt": "2026-12-07",
-      "sourceUrl": "https://api.entrim.ai/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
     {
       "id": "relace-deepseek-v4-1-flash-1214",
