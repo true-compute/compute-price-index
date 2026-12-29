@@ -4,7 +4,7 @@
   "site": "https://offers.ninja",
   "counts": {
     "providers": 227,
-    "vps": 1843,
+    "vps": 1814,
     "gpu": 554,
     "inferenceDeduplicated": 542,
     "inferenceRawRoutes": 751,

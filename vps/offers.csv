@@ -17,7 +17,7 @@ khanwebhost-hongkong-512mb-nat,khanwebhost,HongKong 512MB NAT,0.75,1.5,year,8.99
 khanwebhost-nl-512mb-nat,khanwebhost,NL 512MB NAT,0.75,1.5,year,8.99,USD,1,0.5,5,SSD,,1,global,,2026-12-20,https://offers.ninja/provider/khanwebhost/
 khanwebhost-se-512mb-nat,khanwebhost,SE 512MB NAT,0.75,1.5,year,8.99,USD,1,0.5,5,SSD,,1,global,,2026-12-20,https://offers.ninja/provider/khanwebhost/
 centrixnodes-let-ipv6-512mb-252,centrixnodes,LET-IPv6 512MB,0.75,1.5,month,0.75,USD,1,0.5,15,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
-softshellweb-lxc-ipv6-only,softshellweb,LXC IPv6 Only,0.83,0.83,year,9.95,USD,1,1,15,ssd,,0.75,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-ipv6-only,softshellweb,LXC IPv6 Only,0.83,0.83,year,9.95,USD,1,1,15,ssd,Intel Xeon Gold 6138,0.75,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 smokyhosts-vps-1-triennially,smokyhosts,vps.1,0.83,0.83,year,9.983333333333333,USD,1,1,10,ssd,,0.8,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 khanwebhost-ca-nat-kvm-1024mb,khanwebhost,CA-NAT-KVM-1024MB,0.83,0.83,year,9.99,USD,1,1,7,NVME,,,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 khanwebhost-france-1024mb,khanwebhost,France 1024MB,0.83,0.83,year,9.99,USD,1,1,10,SSD,,,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
@@ -28,8 +28,7 @@ ava-vps-nano-9cadf5d48fff,ava,VPS Nano,0.98,1.96,year,11,EUR,1,0.5,20,nvme,,,glo
 ava-vps-nano-biennially,ava,VPS Nano,0.98,1.96,year,11,EUR,1,0.5,20,nvme,,,global,limited,2026-12-27,https://offers.ninja/provider/ava/
 ava-vps-nano-triennially,ava,VPS Nano,0.98,1.96,year,11,EUR,1,0.5,20,nvme,,,global,limited,2026-12-27,https://offers.ninja/provider/ava/
 centrixnodes-let-ipv6-244,centrixnodes,LET-IPv6,0.99,0.99,month,0.99,USD,1,1,30,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
-virmach-value-lite,virmach,Value+ LITE,1,2,year,12,USD,1,0.5,10,unspecified,,0.5,global,,2026-11-24,https://offers.ninja/provider/virmach/
-virmach-value-lite-39fa0c132ef3,virmach,Value+ LITE,1,2,year,12,USD,1,0.5,10,Disk (Fair Use),Shared CPU @ 3GHz+,0.5,global,,2026-12-16,https://offers.ninja/provider/virmach/
+virmach-value-lite,virmach,Value+ LITE,1,2,year,12,USD,1,0.5,10,unspecified,Shared CPU @ 3GHz+,0.5,global,,2026-12-16,https://offers.ninja/provider/virmach/
 servitro-1-server,servitro,$1 Server,1,1,year,12,USD,1,1,10,ssd,,1,de,,2026-12-29,https://offers.ninja/provider/servitro/
 serverscamp-vps-std-768m,serverscamp,vps-std-768m,1.07,1.42,month,1,EUR,0.5,0.75,10,disk,,,global,,2026-12-29,https://offers.ninja/provider/serverscamp/
 smokyhosts-vps-1,smokyhosts,vps.1,1.08,1.08,year,12.95,USD,1,1,10,ssd,,0.8,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
@@ -39,7 +38,7 @@ centrixnodes-let-1g-246,centrixnodes,LET-1G,1.25,1.25,year,15,USD,1,1,30,ssd,,30
 khanwebhost-redditch-uk-2gb-kvm,khanwebhost,Redditch UK 2GB KVM,1.33,0.67,year,16,USD,1,2,16,SSD,,1,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 smokyhosts-vps-3-triennially,smokyhosts,vps.3,1.39,0.46,year,16.650000000000002,USD,2,3,20,ssd,,1,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 smokyhosts-iday-vps-2-triennially,smokyhosts,IDay vps.2,1.39,0.69,year,16.650000000000002,USD,1,2,20,ssd,,1,global,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
-softshellweb-lxc-one,softshellweb,LXC One,1.5,1.5,year,17.95,USD,1,1,20,ssd,,1.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-one,softshellweb,LXC One,1.5,1.5,year,17.95,USD,1,1,20,ssd,Intel Xeon Gold 6138,1.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 serverhost-2-gb-linux-kvm,serverhost,2 GB Linux KVM,1.5,0.75,year,17.99,USD,1,2,30,NVMe,Intel Xeon,,global,limited,2026-12-29,https://offers.ninja/provider/serverhost/
 hosteons-kvm512-vps,hosteons,KVM512 VPS,1.5,3,year,18,USD,1,0.5,10,SSD,,,global,,2026-12-29,https://offers.ninja/provider/hosteons/
 centrixnodes-let-1g-239,centrixnodes,LET-1G,1.5,1.5,month,1.5,USD,1,1,30,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
@@ -58,8 +57,8 @@ calibernode-vps-1,calibernode,VPS 1,1.9,1.9,month,1.9,USD,1,1,10,NVMe,,0.01,glob
 smokyhosts-stor-vps-ssd-500-ipv6-triennially,smokyhosts,stor.vps.ssd.500.ipv6,1.97,0.99,year,23.650000000000002,USD,2,2,40,ssd,,5,global,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
 datapasa-vps-1,datapasa,VPS-1,1.99,1.99,month,1.99,USD,1,1,16,ssd,,1,de,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 datapasa-vps-1-gb-2b6e171f,datapasa,VPS-1,1.99,1.99,month,1.99,USD,1,1,16,ssd,,1,gb,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
-privatebyte-nano,privatebyte,Nano,1.99,3.98,month,1.99,USD,1,0.5,10,SSD,,,global,,2026-12-27,https://offers.ninja/provider/privatebyte/
-softshellweb-lxc-two,softshellweb,LXC Two,2.08,1.04,year,24.95,USD,2,2,30,ssd,,2.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+privatebyte-nano,privatebyte,Nano,1.99,3.98,month,1.99,USD,1,0.5,10,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
+softshellweb-lxc-two,softshellweb,LXC Two,2.08,1.04,year,24.95,USD,2,2,30,ssd,Intel Xeon Gold 6138,2.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 dedirock-dedirock-high-ram-vps-ny-core,dedirock,DediRock High-RAM VPS NY Core,2.08,0.26,year,24.99,USD,1,8,20,hdd,,2,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 centrixnodes-let-2g-248,centrixnodes,LET-2G,2.08,1.04,year,25,USD,2,2,60,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
 vpsnerds-pixel-annual,vpsnerds,Pixel,2.08,2.08,year,25,USD,1,1,25,ssd,,,global,,2026-12-29,https://offers.ninja/provider/vpsnerds/
@@ -109,14 +108,13 @@ netzdachs-potato-badger,netzdachs,Potato Badger,2.98,0.74,month,2.79,EUR,2,4,30,
 bagevm-hong-kong-lite-tiny,bagevm,Hong Kong Lite - TINY,2.99,2.99,month,2.99,USD,1,1,20,SSD,AMD 7663,4,global,,2026-12-29,https://offers.ninja/provider/bagevm/
 mejiro-hkg-std-sp-1g,mejiro,HKG-STD-SP-1G,3,3,month,3,USD,1,1,15,Virtio Disk,Intel Xeon,,global,,2026-11-24,https://offers.ninja/provider/mejiro/
 ethernetservers-1-gb,ethernetservers,1 GB,3,3,month,3,USD,1,1,55,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-tnahosting-ryzen-1gb,tnahosting,Ryzen 1GB,3,3,month,3,USD,1,1,20,NVMe SSD,AMD Ryzen,,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
 interserver-linux-cloud-compute-1-slice,interserver,Linux Cloud Compute (1 slice),3,1.5,month,3,USD,1,2,40,ssd,,,us,,2026-11-24,https://offers.ninja/provider/interserver/
 interserver-linux-cloud-compute-slice,interserver,Linux cloud compute slice,3,1.5,month,3,USD,1,2,40,SSD,,,global,,2026-12-29,https://offers.ninja/provider/interserver/
 khanwebhost-vps-ca2-ipv6-only,khanwebhost,VPS-CA2 IPV6 Only,3,1.5,month,3,USD,1,2,20,NVME,EPYC,,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 khanwebhost-ca-v4-xmas,khanwebhost,CA-V4 xmas,3,0.75,month,3,USD,2,4,50,NVME,EPYC,,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 mejiro-sin-std-sp-1g,mejiro,SIN-STD-SP-1G,3,3,month,3,USD,1,1,15,Virtio Disk,Intel Xeon,,global,,2026-12-29,https://offers.ninja/provider/mejiro/
 weasel-glint,weasel,Glint,3,3,month,3,USD,1,1,20,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-1gb-cdd9e1d91eed,tnahosting,Ryzen 1GB,3,3,month,3,USD,1,1,20,NVMe SSD,,15,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-1gb-cdd9e1d91eed,tnahosting,Ryzen 1GB,3,3,month,3,USD,1,1,20,NVMe SSD,AMD Ryzen,15,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 tnahosting-hybrid-4gb-aaca20c6d307,tnahosting,Hybrid 4GB,3,0.75,month,3,USD,2,4,150,SSD-cached,,20,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 vpsnerds-zippy,vpsnerds,Zippy,3,3,month,3,USD,1,1,32,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpsnerds/
 liteserver-bf2026-ssd-2g,liteserver,BF2026-SSD-2G,3.03,1.51,year,34,EUR,1,2,25,SSD RAID-10,,,global,,2026-12-29,https://offers.ninja/provider/liteserver/
@@ -129,12 +127,13 @@ cherry-b2-1-1gb-20s-shared-quarterly,cherry-servers,Cloud VPS 1 (Gen 2),3.2,3.2,
 cherry-b2-1-1gb-20s-shared-semiannually,cherry-servers,Cloud VPS 1 (Gen 2),3.2,3.2,month,3,EUR,1,1,20,ssd,,1,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 nolimitcloud-storage-vps-1,nolimitcloud,Storage VPS 1,3.2,3.2,month,3,EUR,1,1,500,HDD + 10GB NVMe,,2,global,,2026-12-29,https://offers.ninja/provider/nolimitcloud/
 hostkey-vm-nano,hostkey,vm.nano,3.29,1.64,month,3.08,EUR,2,2,60,SSD,,3,global,,2026-12-29,https://offers.ninja/provider/hostkey/
-netzdachs-badger-exe-199d0a3e65cb,netzdachs,Badger.exe,3.3,3.3,month,3.09,EUR,1,1,10,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
+netzdachs-badger-exe-199d0a3e65cb,netzdachs,Badger.exe,3.3,3.3,month,3.09,EUR,1,1,10,nvme,AMD Ryzen 7950X,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 smokyhosts-iday-vps-4-semiannually,smokyhosts,IDay vps.4,3.32,0.83,month,3.3249999999999997,USD,2,4,40,ssd,,1,global,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
 smokyhosts-vps-6,smokyhosts,vps.6,3.33,0.55,year,39.95,USD,2,6,40,ssd,,2,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 serverhost-4-gb-vps-ryzen-i9,serverhost,4 GB VPS (Ryzen/i9),3.33,0.83,year,39.99,USD,2,4,100,NVMe,Ryzen / Core i9,,global,,2026-12-12,https://offers.ninja/provider/serverhost/
 centrixnodes-let-4g-249,centrixnodes,LET-4G,3.33,0.83,year,40,USD,3,4,100,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
 smokyhosts-black-friday-2025-india-vps-8-triennially,smokyhosts,Black friday 2025 India vps.8,3.36,0.42,year,40.31666666666667,USD,2,8,80,ssd,,2,in,,2026-12-29,https://offers.ninja/provider/smokyhosts/
+privatebyte-spark,privatebyte,Spark,3.49,3.49,month,3.49,USD,1,1,15,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 serverhost-4-gb-ryzen-i9,serverhost,4 GB Ryzen/i9,3.5,0.87,year,41.99,USD,2,4,100,NVMe,AMD Ryzen or Intel Core i9,,global,limited,2026-12-29,https://offers.ninja/provider/serverhost/
 hostodo-epyc-2g1c32gn-month,hostodo,EPYC-2G1C32GN,3.5,1.75,month,3.5,USD,2,2,32,NVMe,,4.096,global,,2026-11-27,https://offers.ninja/provider/hostodo/
 vpsnerds-cloud-party-4f0c89d3f30e,vpsnerds,Cloud Party,3.5,3.5,month,3.5,USD,1,1,32,SSD,,7,global,,2026-12-20,https://offers.ninja/provider/vpsnerds/
@@ -154,21 +153,19 @@ bytehosting-xeon-6gb-4ef121a3c078,bytehosting,Xeon – 6GB,3.73,0.62,month,3.49,
 netzdachs-sudo-badger,netzdachs,sudo badger,3.73,0.93,month,3.49,EUR,2,4,30,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 phylex-axv-1,phylex,AXV 1,3.73,0.93,month,3.49,EUR,2,4,50,NVMe,Intel Xeon E5-2640 v4,,EU,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
 hostup-vps-nano,hostup,VPS Nano,3.74,1.87,month,3.5,EUR,1,2,25,nvme,,1,se,,2026-11-24,https://offers.ninja/provider/hostup/
-hostup-vps-nano-9d03e5f7d279,hostup,VPS Nano,3.74,1.87,month,3.5,EUR,1,2,25,NVMe,AMD EPYC,1,global,,2026-12-27,https://offers.ninja/provider/hostup/
 novacloudhosting-xeon-nova-205dbc63ca88,novacloudhosting,XEON Nova,3.74,0.47,month,3.5,EUR,2,8,40,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-entry-xeon-nova-d04f77c8110f,novacloudhosting,Entry XEON Nova,3.74,0.47,month,3.5,EUR,2,8,40,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
-hostup-vps-nano-9d03e5f7d279-2,hostup,VPS Nano,3.74,1.87,month,3.5,EUR,1,2,25,NVMe,AMD EPYC,,global,,2026-12-29,https://offers.ninja/provider/hostup/
-softshellweb-lxc-three,softshellweb,LXC Three,3.75,0.94,year,44.95,USD,3,4,60,ssd,,4,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+hostup-vps-nano-9d03e5f7d279-2,hostup,VPS Nano,3.74,1.87,month,3.5,EUR,1,2,25,NVMe,AMD EPYC,1,global,,2026-12-29,https://offers.ninja/provider/hostup/
+softshellweb-lxc-three,softshellweb,LXC Three,3.75,0.94,year,44.95,USD,3,4,60,ssd,Intel Xeon Gold 6138,4,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 dedirock-i9-vps-ny-plus,dedirock,i9 VPS NY Plus,3.75,1.25,year,44.99,USD,1,3,40,nvme,,4,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 noez-vps-1-lxc-hdd,noez,VPS 1 LXC HDD,3.81,1.91,month,3.57,EUR,1,2,40,HDD,3.5 - 3.8 GHz,,global,,2026-11-24,https://offers.ninja/provider/noez/
 nexonhost-nexonhost-srl-romania-founded-2015-nex1,nexonhost-nexonhost-srl-romania-founded-2015,NEX1,3.83,1.92,month,3.59,EUR,1,2,40,SSD,,4,Romania,,2026-12-29,https://offers.ninja/provider/nexonhost-nexonhost-srl-romania-founded-2015/
 cloudcone-ssd-vps-2,cloudcone,SSD VPS 2,3.83,1.92,year,46,USD,4,2,60,ssd,,7,us,,2026-12-29,https://offers.ninja/provider/cloudcone/
-cloudblast-vma11,cloudblast,VMA11,3.84,1.28,month,3.6,EUR,1,3,20,NVMe,AMD EPYC,,global,,2026-11-24,https://offers.ninja/provider/cloudblast/
 cloudblast-vma11-8acf7b30cb52,cloudblast,VMA11,3.84,1.28,month,3.6,EUR,1,3,20,NVMe,AMD EPYC 7C13,5,global,,2026-12-29,https://offers.ninja/provider/cloudblast/
 smokyhosts-stor-vps-nvme-1-uk-triennially,smokyhosts,stor.vps.nvme.1.uk,3.89,1.94,year,46.65,USD,1,2,10,nvme,,10,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 arct-cvm-pico,arct,cvm.pico,3.89,3.89,month,3.89,USD,1,1,15,nvme,,1,eu,,2026-11-24,https://offers.ninja/provider/arct/
 arct-cvm-pico-e247a7cb93c8,arct,cvm.pico,3.89,3.89,month,3.89,USD,1,1,15,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/arct/
-netzdachs-ctrl-alt-badger-e4486d42afc1,netzdachs,Ctrl Alt Badger,3.94,1.97,month,3.69,EUR,2,2,20,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
+netzdachs-ctrl-alt-badger-e4486d42afc1,netzdachs,Ctrl Alt Badger,3.94,1.97,month,3.69,EUR,2,2,20,nvme,AMD Ryzen 7950X,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 dartnode-vps-1,dartnode,VPS-1,3.95,3.95,month,3.95,USD,1,1,10,nvme,,,us,,2026-12-29,https://offers.ninja/provider/dartnode/
 dartnode-vps-1-9eff3f8d7595,dartnode,VPS-1,3.95,3.95,month,3.95,USD,1,1,10,SSD,,,global,,2026-12-21,https://offers.ninja/provider/dartnode/
 hostnamaste-virtualizor-openvz-1024-triennially,hostnamaste,Virtualizor-OpenVZ-1024,3.99,3.99,year,47.879999999999995,USD,1,1,30,ssd,,2.048,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
@@ -181,7 +178,7 @@ centrixnodes-let-4g-241,centrixnodes,LET-4G,3.99,1,month,3.99,USD,3,4,100,ssd,,3
 vds-net-nl-vps-1,vds-net,NL VPS-1,3.99,2,month,3.99,USD,2,2,40,NVMe SSD,AMD EPYC,5,global,,2026-12-29,https://offers.ninja/provider/vds-net/
 calibernode-vps-2,calibernode,VPS 2,4,2,month,4,USD,1,2,20,nvme,,0.02,na,,2026-11-24,https://offers.ninja/provider/calibernode/
 khanwebhost-vps-in1,khanwebhost,VPS-IN1,4,4,month,4,USD,1,1,10,SSD,,0.8,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
-calibernode-vps-2-8e238b8abb9a,calibernode,VPS 2,4,2,month,4,USD,1,2,20,NVMe,,0.02,global,,2026-12-28,https://offers.ninja/provider/calibernode/
+calibernode-vps-2-8e238b8abb9a,calibernode,VPS 2,4,2,month,4,USD,1,2,20,NVMe,,0.02,global,,2026-12-29,https://offers.ninja/provider/calibernode/
 khanwebhost-vps-ca2,khanwebhost,VPS-CA2,4,2,month,4,USD,1,2,20,NVME,EPYC,1,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 hosthatch-nvme-2-gb,hosthatch,NVMe 2 GB,4,2,month,4,USD,1,2,10,nvme,AMD EPYC,,global,,2026-12-29,https://offers.ninja/provider/hosthatch/
 kamatera-basic-a-us,kamatera,Basic · Type A,4,4,month,4,USD,1,1,20,nvme,,5,us,,2026-12-29,https://offers.ninja/provider/kamatera/
@@ -232,17 +229,15 @@ noez-vps-1-lxc-ssd,noez,VPS 1 LXC SSD,4.66,2.33,month,4.36,EUR,1,2,20,SSD,,,glob
 virmach-pro-lite,virmach,Pro+ LITE,4.75,2.38,month,4.75,USD,1,2,40,Disk (Fair Use),Shared CPU @ 3GHz+,2,global,,2026-12-29,https://offers.ninja/provider/virmach/
 deluxhost-vps-2,deluxhost,VPS-2,4.79,1.2,month,4.49,EUR,2,4,40,nvme,,,nl,,2026-12-29,https://offers.ninja/provider/deluxhost/
 deluxhost-pvps-1,deluxhost,PVPS-1,4.79,2.4,month,4.49,EUR,1,2,25,nvme,,,nl,,2026-12-29,https://offers.ninja/provider/deluxhost/
-netzdachs-badger-mcbadgerface-c3ee0426c47c,netzdachs,Badger McBadgerface,4.79,1.2,month,4.49,EUR,2,4,50,nvme,,,global,limited,2026-12-29,https://offers.ninja/provider/netzdachs/
+netzdachs-badger-mcbadgerface-c3ee0426c47c,netzdachs,Badger McBadgerface,4.79,1.2,month,4.49,EUR,2,4,50,nvme,AMD Ryzen 7950X,,global,limited,2026-12-29,https://offers.ninja/provider/netzdachs/
 airnode-vps-1-semiannually,airnode,VPS-1,4.8,2.4,month,4.491666666666666,EUR,2,2,30,ssd,,,global,limited,2026-12-29,https://offers.ninja/provider/airnode/
 orangevps-basic-ap-1-annual,orangevps,BASIC-AP-1,4.8,2.4,year,57.6,USD,1,2,25,nvme,,2,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 ethernetservers-2-gb-biennially,ethernetservers,2 GB,4.8,2.4,year,57.6,USD,1,2,80,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
 ava-vps-one-semiannually,ava,VPS One,4.8,2.4,month,4.5,EUR,1,2,25,nvme,,,global,,2026-12-27,https://offers.ninja/provider/ava/
 vpslayer-let-5-vps-12-months,vpslayer,LET-5 VPS 12 Months,4.89,0.61,year,54.99,EUR,4,8,60,NVMe,,,global,limited,2026-12-24,https://offers.ninja/provider/vpslayer/
-servury-blackbox-nano,servury,Blackbox Nano,4.99,2.5,month,4.99,USD,1,2,25,ssd,,,global,,2026-11-23,https://offers.ninja/provider/servury/
 bagevm-hong-kong-lite-starter,bagevm,Hong Kong Lite - STARTER,4.99,2.5,month,4.99,USD,2,2,30,SSD,AMD 7663,8,global,,2026-12-29,https://offers.ninja/provider/bagevm/
 quickservers-starter,quickservers,Starter,4.99,2.5,month,4.99,USD,1,2,20,NVMe,,,global,,2026-11-24,https://offers.ninja/provider/quickservers/
 rafftechnologies-1-vcpu-2-gb,rafftechnologies,1 vCPU · 2 GB,4.99,2.5,month,4.99,USD,1,2,25,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
-servury-blackbox-nano-20967796c56a,servury,Blackbox Nano,4.99,2.5,month,4.99,USD,1,2,25,NVMe,,,global,,2026-11-29,https://offers.ninja/provider/servury/
 paradisehosting-paradise-vps-2gb,paradisehosting,Paradise VPS 2GB,4.99,2.5,month,4.99,USD,1,2,50,storage,,20,global,limited,2026-12-29,https://offers.ninja/provider/paradisehosting/
 liveterminal-from-4-99-month,liveterminal,From $4.99 /month,4.99,1.25,month,4.99,USD,1,4,20,Disk,,,global,,2026-12-10,https://offers.ninja/provider/liveterminal/
 servury-blackbox-nano-d124b88c9b11,servury,Blackbox Nano,4.99,2.5,month,4.99,USD,1,2,25,NVMe,,,global,,2026-12-27,https://offers.ninja/provider/servury/
@@ -275,7 +270,6 @@ smokyhosts-stor-vps-ssd-1-annual,smokyhosts,stor.vps.ssd.1,5.08,2.54,year,60.95,
 orangevps-basic-ap-1-semiannually,orangevps,BASIC-AP-1,5.1,2.55,month,5.1000000000000005,USD,1,2,25,nvme,,2,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 enderhost-4gb-budget-vps-annual,enderhost,4GB Budget VPS,5.1,1.28,year,61.2,USD,2,4,40,nvme,,2,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 ethernetservers-2-gb-annual,ethernetservers,2 GB,5.1,2.55,year,61.2,USD,1,2,80,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-cloudblast-vma21,cloudblast,VMA21,5.12,1.28,month,4.8,EUR,2,4,30,NVMe,AMD EPYC,,global,,2026-11-24,https://offers.ninja/provider/cloudblast/
 cloudblast-vma21-d36f11532756,cloudblast,VMA21,5.12,1.28,month,4.8,EUR,2,4,30,NVMe,AMD EPYC 7C13,5,global,,2026-12-29,https://offers.ninja/provider/cloudblast/
 hostup-vps-xs,hostup,VPS XS,5.23,1.31,month,4.9,EUR,2,4,50,NVMe,AMD EPYC,2,global,,2026-12-29,https://offers.ninja/provider/hostup/
 packetsdecreaser-storage-vserver,packetsdecreaser,Storage vServer,5.29,1.32,month,4.95,EUR,2,4,1000,hdd,,,eu,,2026-11-24,https://offers.ninja/provider/packetsdecreaser/
@@ -320,11 +314,11 @@ hostnamaste-virtualizor-openvz-1536-semiannually,hostnamaste,Virtualizor-OpenVZ-
 hostnamaste-virtualizor-openvz-1536-annual,hostnamaste,Virtualizor-OpenVZ-1536,5.99,3.99,year,71.88,USD,1,1.5,35,ssd,,2.048,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-1536-biennially,hostnamaste,Virtualizor-OpenVZ-1536,5.99,3.99,year,71.88,USD,1,1.5,35,ssd,,2.048,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-1536-triennially,hostnamaste,Virtualizor-OpenVZ-1536,5.99,3.99,year,71.88,USD,1,1.5,35,ssd,,2.048,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
+privatebyte-flare,privatebyte,Flare,5.99,3,month,5.99,USD,1,2,25,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 hostnamaste-virtualizor-openvz-1536,hostnamaste,Virtualizor-OpenVZ-1536,5.99,3.99,month,5.99,USD,1,1.5,35,ssd,,2.048,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 mejiro-hkg-std-sp-2g,mejiro,HKG-STD-SP-2G,6,3,month,6,USD,1,2,20,Virtio Disk,Intel Xeon,,global,,2026-11-24,https://offers.ninja/provider/mejiro/
 rackoona-vps-starter,rackoona,VPS Starter,6,1.5,month,6,USD,2,4,30,Gen4 NVMe SSD,EPYC Milan,2,global,,2026-12-29,https://offers.ninja/provider/rackoona/
 ethernetservers-2-gb,ethernetservers,2 GB,6,3,month,6,USD,1,2,80,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-tnahosting-ryzen-2gb,tnahosting,Ryzen 2GB,6,3,month,6,USD,2,2,40,NVMe SSD,AMD Ryzen,,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
 orangevps-basic-ap-1,orangevps,BASIC-AP-1,6,3,month,6,USD,1,2,25,nvme,,2,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 digitalocean-basic-droplet-1-gib,digitalocean,Basic Droplet 1 GiB,6,6,month,6,USD,1,1,25,ssd,,,global,,2026-11-24,https://offers.ninja/provider/digitalocean/
 ionos-vps-s,ionos,VPS S+,6,3,month,6,USD,1,2,60,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/ionos/
@@ -338,7 +332,7 @@ enderhost-4gb-budget-vps,enderhost,4GB Budget VPS,6,1.5,month,6,USD,2,4,40,nvme,
 smokyhosts-iday-vps-4,smokyhosts,IDay vps.4,6,1.5,month,6,USD,2,4,40,ssd,,1,global,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
 x-zoneservers-vps-ii-kvm,x-zoneservers,VPS II KVM,6,1.5,month,6,USD,2,4,40,SSD,,,Global,,2026-12-29,https://offers.ninja/provider/x-zoneservers/
 weasel-halo,weasel,Halo,6,1.5,month,6,USD,2,4,60,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-2gb-8756a8d3b43a,tnahosting,Ryzen 2GB,6,3,month,6,USD,2,2,40,NVMe SSD,,30,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-2gb-8756a8d3b43a,tnahosting,Ryzen 2GB,6,3,month,6,USD,2,2,40,NVMe SSD,AMD Ryzen,30,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 liteserver-bf2026-ssd-4g,liteserver,BF2026-SSD-4G,6.05,1.51,year,68,EUR,2,4,50,SSD RAID-10,,,global,,2026-12-29,https://offers.ninja/provider/liteserver/
 datapasa-s1-micro,datapasa,s1.micro,6.06,3.03,month,6.06,USD,1,2,32,ssd,,2,de,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 datapasa-s1-micro-gb-2b6e171f,datapasa,s1.micro,6.06,3.03,month,6.06,USD,1,2,32,ssd,,2,gb,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
@@ -424,7 +418,7 @@ nolimitcloud-premium-vps-1,nolimitcloud,Premium VPS 1,7.46,3.73,month,6.99,EUR,1
 netzdachs-grandpa-badger,netzdachs,Grandpa Badger,7.46,0.62,month,6.99,EUR,4,12,80,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 phylex-rzx1,phylex,RZX 1,7.47,1.87,month,7,EUR,1,4,30,NVMe,AMD Ryzen 9 9950X,,Global,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
 centrixnodes-let-8g-242,centrixnodes,LET-8G,7.49,0.94,month,7.49,USD,4,8,160,ssd,,30,global,,2026-12-29,https://offers.ninja/provider/centrixnodes/
-softshellweb-lxc-four,softshellweb,LXC Four,7.5,0.94,year,89.95,USD,4,8,100,ssd,,6,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-four,softshellweb,LXC Four,7.5,0.94,year,89.95,USD,4,8,100,ssd,Intel Xeon Gold 6138,6,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 dedirock-dedirock-high-ram-vps-ny-power,dedirock,DediRock High-RAM VPS NY Power,7.5,0.23,year,89.99,USD,2,32,50,hdd,,4,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 hostodo-epyc-8g3c128gn-year,hostodo,EPYC-8G3C128GN,7.5,0.94,year,90,USD,3,8,128,NVMe,,6.144,global,,2026-11-27,https://offers.ninja/provider/hostodo/
 enderhost-6gb-budget-vps-annual,enderhost,6GB Budget VPS,7.65,1.27,year,91.8,USD,2,6,60,nvme,,3,global,,2026-12-29,https://offers.ninja/provider/enderhost/
@@ -439,11 +433,12 @@ myhbd-tr-1-annual,myhbd,TR 1,7.71,3.85,year,86.65,EUR,2,2,30,ssd,,,tr,,2026-12-2
 myhbd-pl-1-annual,myhbd,PL 1,7.71,3.85,year,86.65,EUR,2,2,30,storage,,,pl,,2026-12-29,https://offers.ninja/provider/myhbd/
 netzdachs-badger-running-on-spite,netzdachs,Badger Running on Spite,7.78,0.49,month,7.29,EUR,6,16,100,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 vpsnerds-flash-annual,vpsnerds,Flash,7.92,1.98,year,95,USD,2,4,128,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpsnerds/
-littlecreekhosting-virtual-private-servers,littlecreekhosting,Virtual Private Servers,7.95,1.99,month,7.95,USD,2,4,80,NVMe,AMD EPYC,4,global,,2026-11-24,https://offers.ninja/provider/littlecreekhosting/
+littlecreekhosting-virtual-private-servers,littlecreekhosting,Virtual Private Servers,7.95,1.99,month,7.95,USD,2,4,80,NVMe,AMD EPYC,4,global,,2026-11-26,https://offers.ninja/provider/littlecreekhosting/
 hostnamaste-virtualizor-openvz-2048-semiannually,hostnamaste,Virtualizor-OpenVZ-2048,7.99,3.99,month,7.989999999999999,USD,2,2,50,ssd,,3.072,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-2048-annual,hostnamaste,Virtualizor-OpenVZ-2048,7.99,3.99,year,95.88,USD,2,2,50,ssd,,3.072,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-2048-biennially,hostnamaste,Virtualizor-OpenVZ-2048,7.99,3.99,year,95.88,USD,2,2,50,ssd,,3.072,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-2048-triennially,hostnamaste,Virtualizor-OpenVZ-2048,7.99,3.99,year,95.88,USD,2,2,50,ssd,,3.072,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
+privatebyte-orbit,privatebyte,Orbit,7.99,2,month,7.99,USD,2,4,50,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 vpspioneer-tr-vps-4g,vpspioneer,TR VPS 4G,7.99,2,month,7.99,USD,2,4,40,ssd,,,global,limited,2026-12-29,https://offers.ninja/provider/vpspioneer/
 hostnamaste-virtualizor-openvz-2048,hostnamaste,Virtualizor-OpenVZ-2048,7.99,4,month,7.99,USD,2,2,50,ssd,,3.072,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 vds-net-nl-vps-2,vds-net,NL VPS-2,7.99,2,month,7.99,USD,3,4,80,NVMe SSD,AMD EPYC,5,global,,2026-12-29,https://offers.ninja/provider/vds-net/
@@ -457,9 +452,8 @@ fourplex-vps-m,fourplex,VPS M,8,4,month,8,USD,2,2,20,NVMe SSD,AMD Ryzen 9000,,gl
 vpslayer-let-6-vps-12-months,vpslayer,LET-6 VPS 12 Months,8.01,0.5,year,89.99,EUR,4,16,80,NVMe,,,global,limited,2026-12-24,https://offers.ninja/provider/vpslayer/
 serverscamp-basic-4g-f7285867f996,serverscamp,basic-4g,8.01,2,month,7.5,EUR,2,4,25,standard,,,global,,2026-11-30,https://offers.ninja/provider/serverscamp/
 enderhost-6gb-budget-vps-semiannually,enderhost,6GB Budget VPS,8.1,1.35,month,8.1,USD,2,6,60,nvme,,3,global,,2026-12-29,https://offers.ninja/provider/enderhost/
-dewlance-silver-vps,dewlance,Silver VPS,8.25,1.38,month,8.25,USD,1,6,60,ssd,,0.75,global,,2026-11-24,https://offers.ninja/provider/dewlance/
-dewlance-silver-vps-3a732a31bbed,dewlance,Silver VPS,8.25,1.38,month,8.25,USD,1,6,60,SSD NVMe,EPYC,0.75,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 vpsnerds-inferno,vpsnerds,Inferno,8.25,2.06,month,8.25,USD,2,4,100,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpsnerds/
+dewlance-silver-vps-3a732a31bbed,dewlance,Silver VPS,8.25,1.38,month,8.25,USD,1,6,60,SSD NVMe,EPYC,0.75,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 noez-vps-2-lxc-hdd,noez,VPS 2 LXC HDD,8.29,2.07,month,7.76,EUR,2,4,80,HDD,3.5 - 3.8 GHz,,global,,2026-11-24,https://offers.ninja/provider/noez/
 smokyhosts-easter-vps-16,smokyhosts,Easter vps.16,8.33,0.52,month,8.325000000000001,USD,4,16,160,ssd,,3,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 hostodo-2026bf-16g200g6c,hostodo,16 GB VPS,8.33,0.52,month,8.333333333333334,USD,6,16,200,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/hostodo/
@@ -473,8 +467,8 @@ smokyhosts-poland-2c-4g-40g-nvme-annual,smokyhosts,Poland.2c.4g.40g.nvme,8.41,2.
 smokyhosts-canada-2c-4g-40g-nvme-annual,smokyhosts,Canada.2c.4g.40g.nvme,8.41,2.1,year,100.95,USD,2,4,40,nvme,,2,ca,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 smokyhosts-india-2c-4g-40g-nvme-annual,smokyhosts,India.2c.4g.40g.nvme,8.41,2.1,year,100.95,USD,2,4,40,nvme,,2,in,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
 myvirtualserver-starter,myvirtualserver,Starter,8.43,2.11,month,7.9,EUR,2,4,60,nvme,,20,de,,2026-11-24,https://offers.ninja/provider/myvirtualserver/
-myvirtualserver-starter-2fdfb01f0386-2,myvirtualserver,Starter,8.43,2.11,month,7.9,EUR,2,4,60,NVMe-SSD,,20,global,,2026-12-28,https://offers.ninja/provider/myvirtualserver/
-vpspioneer-cloud-vps-s,vpspioneer,Cloud VPS S,8.49,2.12,month,8.49,USD,2,4,40,ssd,,,global,,2026-11-24,https://offers.ninja/provider/vpspioneer/
+myvirtualserver-starter-2fdfb01f0386-2,myvirtualserver,Starter,8.43,2.11,month,7.9,EUR,2,4,60,NVMe-SSD,,20,global,,2026-12-29,https://offers.ninja/provider/myvirtualserver/
+vpspioneer-cloud-vps-s,vpspioneer,Cloud VPS S,8.49,2.12,month,8.49,USD,2,4,40,ssd,,,global,,2026-11-26,https://offers.ninja/provider/vpspioneer/
 vpspioneer-ai-agent-vps-s,vpspioneer,AI Agent VPS S,8.49,2.12,month,8.49,USD,2,4,40,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 tnahosting-hybrid-12gb,tnahosting,Hybrid 12GB,8.5,0.71,month,8.5,USD,4,12,500,ssd,,50,global,,2026-12-16,https://offers.ninja/provider/tnahosting/
 tnahosting-hybrid-16gb,tnahosting,Hybrid 16GB,8.5,0.53,month,8.5,USD,4,16,650,SSD-cached,,60,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
@@ -487,7 +481,6 @@ myhbd-nl-1-09ecdb54eaf8,myhbd,NL 1,8.54,1.07,month,8,EUR,2,8,50,nvme,,4,nl,,2026
 myhbd-nl-1-quarterly,myhbd,NL 1,8.54,1.07,month,8,EUR,2,8,50,nvme,,4,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
 enderhost-6gb-budget-vps-quarterly,enderhost,6GB Budget VPS,8.55,1.42,month,8.549999999999999,USD,2,6,60,nvme,,3,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 virmach-enterprise-lite,virmach,Enterprise+ LITE,8.75,2.19,month,8.75,USD,2,4,80,Disk (Fair Use),Shared CPU @ 3GHz+,3,global,,2026-12-29,https://offers.ninja/provider/virmach/
-virmach-enterprise-lite-afe6f6347b18,virmach,Enterprise+ LITE,8.75,2.19,month,8.75,USD,2,4,80,Fair Use Disk,Shared CPU @ 3GHz+,3,global,,2026-12-10,https://offers.ninja/provider/virmach/
 cloudfanatic-zone-raleigh-us-east-4gb-ram-100gb-ssd-4vcpus-annual,cloudfanatic,Zone: Raleigh-US-East: 4GB Ram 100GB SSD 4vCPUs,8.75,2.19,year,105,USD,4,4,100,ssd,,,us,,2026-12-29,https://offers.ninja/provider/cloudfanatic/
 unesty-epyc-vps-4-gb,unesty,EPYC VPS 4 GB,8.81,2.2,month,8.25,EUR,6,4,100,NVMe SSD,AMD EPYC™ 9454,,global,,2026-12-20,https://offers.ninja/provider/unesty/
 myhbd-myvibe-start-annual,myhbd,MyVibe Start,8.81,1.1,year,99,EUR,2,8,80,nvme,,4,global,,2026-12-29,https://offers.ninja/provider/myhbd/
@@ -514,7 +507,6 @@ ouiheberg-windows-vps-04g-594,ouiheberg,Windows VPS 04G,9.19,2.3,month,9.19,USD,
 hostkey-vm-v3-nano,hostkey,vm.v3-nano,9.3,2.32,month,8.71,EUR,2,4,60,NVMe,,3,global,,2026-12-29,https://offers.ninja/provider/hostkey/
 hostkey-vm-storage-1000,hostkey,vm.storage-1000,9.5,2.38,month,8.9,EUR,2,4,1000,HDD,,3,global,,2026-12-29,https://offers.ninja/provider/hostkey/
 novacloudhosting-xeon-stellar,novacloudhosting,XEON Stellar,9.56,0.6,month,8.95,EUR,3,16,80,NVMe SSD,Intel Xeon Gold 6138,,global,,2026-11-30,https://offers.ninja/provider/novacloudhosting/
-novacloudhosting-xeon-stellar-aa508a3c015c,novacloudhosting,XEON Stellar,9.56,0.6,month,8.95,EUR,3,16,100,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-stellar-b752c2188081,novacloudhosting,XEON Stellar,9.56,0.6,month,8.95,EUR,3,16,100,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 chunkserve-nl-xeon-standard-4,chunkserve,Xeon Standard 4,9.6,1.6,month,8.99,EUR,3,6,60,nvme,,10,nl,,2026-12-14,https://offers.ninja/provider/chunkserve/
 phylex-avc-2,phylex,AVC 2,9.6,1.2,month,8.99,EUR,3,8,100,SSD,Intel Xeon E5-2680 v4,,Global,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
@@ -570,7 +562,6 @@ ouiheberg-linux-vps-08g-581,ouiheberg,Linux VPS 08G,10.51,1.31,month,10.51,USD,3
 hostup-vps-sm,hostup,VPS SM,10.57,1.32,month,9.9,EUR,4,8,100,NVMe,AMD EPYC,5,global,,2026-12-29,https://offers.ninja/provider/hostup/
 myhbd-myvibe-start,myhbd,MyVibe Start,10.57,1.32,month,9.9,EUR,2,8,80,nvme,,4,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 hetzner-cpx12,hetzner,CPX12,10.67,5.33,month,9.99,EUR,1,2,40,nvme,,20,eu,limited,2026-12-29,https://offers.ninja/provider/hetzner/
-ava-vps-basic-266,ava,VPS Basic,10.68,2.67,month,10,EUR,2,4,50,nvme,,,global,,2026-11-26,https://offers.ninja/provider/ava/
 ava-vps-basic,ava,VPS Basic,10.68,2.67,month,10,EUR,2,4,50,nvme,,,global,,2026-12-27,https://offers.ninja/provider/ava/
 royal-server-vps-nvme-2-xeon-gold-6254,royal-server,VPS NVMe #2  Xeon Gold 6254,10.68,1.33,month,10,EUR,4,8,80,nvme,,20,global,,2026-12-29,https://offers.ninja/provider/royal-server/
 x-zoneservers-starter,x-zoneservers,Starter,10.68,1.33,month,10,EUR,2,8,60,SSD,,,EU/US,,2026-12-29,https://offers.ninja/provider/x-zoneservers/
@@ -613,7 +604,6 @@ datapasa-s1-small-gb-2b6e171f,datapasa,s1.small,11.68,2.92,month,11.68,USD,2,4,4
 smokyhosts-uk-2c-8g-80g-nvme-triennially,smokyhosts,UK.2c.8g.80g.nvme,11.69,1.46,year,140.31666666666666,USD,2,8,80,nvme,,4,gb,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
 hostkey-vps-es-2,hostkey,VPS-ES-2,11.73,2.93,month,10.99,EUR,2,4,80,NVMe SSD,,4,global,,2026-12-29,https://offers.ninja/provider/hostkey/
 phylex-rzx2,phylex,RZX 2,11.74,1.47,month,11,EUR,2,8,80,NVMe,AMD Ryzen 9 9950X,,Global,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
-novacloudhosting-xeon-cosmic-5bab0929ba10,novacloudhosting,XEON Cosmic,11.74,0.49,month,11,EUR,4,24,140,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-cosmic-b2fb7f96ed9c,novacloudhosting,XEON Cosmic,11.74,0.49,month,11,EUR,4,24,140,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 myhbd-nl-2,myhbd,NL 2,11.96,0.75,month,11.2,EUR,4,16,100,NVMe,AMD EPYC,6,global,,2026-11-24,https://offers.ninja/provider/myhbd/
 myhbd-nl-2-annual,myhbd,NL 2,11.96,0.75,year,134.4,EUR,4,16,100,nvme,,6,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
@@ -627,7 +617,6 @@ hostaddon-hapcl-cvps-1,hostaddon,HAPCL - CVPS 1,11.99,1.5,month,11.99,USD,4,8,10
 hostaddon-hastr-ssd-strg-1,hostaddon,HASTR - SSD STRG 1,11.99,3,month,11.99,USD,2,4,300,ssd,,,global,limited,2026-12-10,https://offers.ninja/provider/hostaddon/
 mejiro-hkg-std-sp-4g,mejiro,HKG-STD-SP-4G,12,3,month,12,USD,2,4,30,Virtio Disk,Intel Xeon,,global,,2026-11-24,https://offers.ninja/provider/mejiro/
 ethernetservers-4-gb,ethernetservers,4 GB,12,3,month,12,USD,2,4,160,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-tnahosting-ryzen-4gb,tnahosting,Ryzen 4GB,12,3,month,12,USD,2,4,80,NVMe SSD,AMD Ryzen,,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
 orangevps-basic-ap-2,orangevps,BASIC-AP-2,12,3,month,12,USD,2,4,40,nvme,,4,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 hostpro-nvme-vps-1,hostpro,NVMe VPS-1,12,3,month,12,USD,2,4,100,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/hostpro/
 khanwebhost-vps-in4,khanwebhost,VPS-IN4,12,3,month,12,USD,3,4,30,SSD,,2,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
@@ -646,7 +635,7 @@ servitro-virtual-3-3,servitro,Virtual-3,12,1,month,12,USD,3,12,75,ssd,,3,de,,202
 enderhost-4gb-premium-vps,enderhost,4GB Premium VPS,12,3,month,12,USD,1,4,80,nvme,,2,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-8gb-budget-vps,enderhost,8GB Budget VPS,12,1.5,month,12,USD,3,8,80,nvme,,4,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 weasel-mira,weasel,Mira,12,1.5,month,12,USD,4,8,100,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-4gb-b3f93cfef219,tnahosting,Ryzen 4GB,12,3,month,12,USD,2,4,80,NVMe SSD,,60,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-4gb-b3f93cfef219,tnahosting,Ryzen 4GB,12,3,month,12,USD,2,4,80,NVMe SSD,AMD Ryzen,60,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 datapasa-vps-4,datapasa,VPS-4,12.16,1.52,month,12.16,USD,4,8,128,ssd,,1,de,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 datapasa-vps-4-gb-2b6e171f,datapasa,VPS-4,12.16,1.52,month,12.16,USD,4,8,128,ssd,,1,gb,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 liteserver-bf2026-9950x-4g,liteserver,BF2026-9950X-4G,12.28,3.07,year,138,EUR,4,4,120,NVMe RAID-10,AMD Ryzen 9950X,,global,,2026-12-29,https://offers.ninja/provider/liteserver/
@@ -682,11 +671,10 @@ netcup-vps1000,netcup,VPS 1000 G12.5,13,1.63,month,12.18,EUR,4,8,128,ssd,,,eu,,2
 netzdachs-badger-of-theseus,netzdachs,Badger of Theseus,13.12,0.55,month,12.29,EUR,6,24,150,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
 vpspioneer-cloud-vps-m-annual,vpspioneer,Cloud VPS M,13.25,1.66,year,159,USD,4,8,75,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 vpspioneer-ai-agent-vps-m-annual,vpspioneer,AI Agent VPS M,13.33,1.67,year,159.9,USD,4,8,75,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
-softshellweb-lxc-five,softshellweb,LXC Five,13.33,0.83,year,159.95,USD,6,16,200,ssd,,10,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-five,softshellweb,LXC Five,13.33,0.83,year,159.95,USD,6,16,200,ssd,Intel Xeon Gold 6138,10,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
 centrixnodes-budget-vps-developer-78-quarterly,centrixnodes,BUDGET-VPS-DEVELOPER,13.33,1.67,month,13.333333333333334,USD,2,8,65,ssd,,,gb,,2026-12-29,https://offers.ninja/provider/centrixnodes/
 airnode-vps-4-semiannually,airnode,VPS-4,13.44,1.68,month,12.591666666666667,EUR,3,8,75,ssd,,,global,limited,2026-12-29,https://offers.ninja/provider/airnode/
 myhbd-nl-2-semiannually,myhbd,NL 2,13.45,0.84,month,12.6,EUR,4,16,100,nvme,,6,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
-dewlance-platinum-vps,dewlance,Platinum VPS,13.5,1.35,month,13.5,USD,2,10,100,ssd,,1.25,global,,2026-11-24,https://offers.ninja/provider/dewlance/
 dewlance-platinum-vps-00423d39ba9b,dewlance,Platinum VPS,13.5,1.35,month,13.5,USD,2,10,100,SSD NVMe,EPYC,1.25,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 ava-vps-lucky-10026-annual,ava,VPS Lucky &#10026;,13.61,2.27,year,153,EUR,2,6,70,nvme,,,global,,2026-12-27,https://offers.ninja/provider/ava/
 prohosting24-vps-l,prohosting24,VPS L,13.67,0.85,month,12.8,EUR,8,16,300,NVMe,AMD EPYC Milan,10,global,,2026-12-29,https://offers.ninja/provider/prohosting24/
@@ -763,7 +751,6 @@ hostkey-vm-v2-medium,hostkey,vm.v2-medium,14.95,0.93,month,14,EUR,8,16,160,NVMe,
 serverscamp-basic-8g-feadd4639b07,serverscamp,basic-8g,14.95,1.87,month,14,EUR,4,8,25,standard,,,global,,2026-11-30,https://offers.ninja/provider/serverscamp/
 myhbd-nl-2-0768da4c2a25,myhbd,NL 2,14.95,0.93,month,14,EUR,4,16,100,nvme,,6,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-nl-2-quarterly,myhbd,NL 2,14.95,0.93,month,14,EUR,4,16,100,nvme,,6,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
-novacloudhosting-xeon-nebula-fea6fbf7f00b,novacloudhosting,XEON Nebula,14.95,0.47,month,14,EUR,5,32,200,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-nebula-584314c81588,novacloudhosting,XEON Nebula,14.95,0.47,month,14,EUR,5,32,200,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 oplink-ryzen-essential-4gb,oplink,Ryzen Essential 4GB,14.95,3.74,month,14.95,USD,1,4,100,NVMe RAID-10,AMD Ryzen 3900X,,global,,2026-12-29,https://offers.ninja/provider/oplink/
 oplink-1tb-ssd-stash,oplink,1TB SSD Stash,14.95,3.74,month,14.95,USD,2,4,1024,SSD,Intel Xeon E5,,global,,2026-12-29,https://offers.ninja/provider/oplink/
@@ -794,9 +781,9 @@ netzdachs-badger-enterprise-edition,netzdachs,Badger Enterprise Edition,15.79,0.
 vpspioneer-cloud-vps-m-d99b99b0f294-2,vpspioneer,Cloud VPS M,15.9,1.99,month,15.9,USD,4,8,75,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 myvirtualserver-standard,myvirtualserver,Standard,15.91,1.99,month,14.9,EUR,4,8,120,NVMe-SSD,,20,global,,2026-12-29,https://offers.ninja/provider/myvirtualserver/
 myhbd-myvibe-plus-annual,myhbd,MyVibe Plus,15.93,1.33,year,179,EUR,3,12,120,nvme,,6,global,,2026-12-29,https://offers.ninja/provider/myhbd/
-vpspioneer-cloud-vps-m,vpspioneer,Cloud VPS M,15.99,2,month,15.99,USD,4,8,75,ssd,,,global,,2026-11-24,https://offers.ninja/provider/vpspioneer/
+vpspioneer-cloud-vps-m,vpspioneer,Cloud VPS M,15.99,2,month,15.99,USD,4,8,75,ssd,,,global,,2026-11-26,https://offers.ninja/provider/vpspioneer/
 hostsailor-seaman-nvme-vps,hostsailor,Seaman NVMe VPS,15.99,4,month,15.99,USD,4,4,80,NVMe,AMD EPYC 9534,4,global,,2026-12-26,https://offers.ninja/provider/hostsailor/
-privatebyte-comet,privatebyte,Comet,15.99,2,month,15.99,USD,4,8,100,SSD,,,global,,2026-12-27,https://offers.ninja/provider/privatebyte/
+privatebyte-comet,privatebyte,Comet,15.99,2,month,15.99,USD,4,8,100,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 vpspioneer-ai-agent-vps-m,vpspioneer,AI Agent VPS M,15.99,2,month,15.99,USD,4,8,75,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 hostnamaste-virtualizor-openvz-4096,hostnamaste,Virtualizor-OpenVZ-4096,15.99,4,month,15.99,USD,3,4,100,ssd,,4.096,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 hostnamaste-virtualizor-openvz-4096-quarterly,hostnamaste,Virtualizor-OpenVZ-4096,15.99,4,month,15.99,USD,3,4,100,ssd,,4.096,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
@@ -829,7 +816,6 @@ royal-server-vps-nvme-2-i9-14900k-caeb8a2bc29c,royal-server,VPS NVME #2   i9 149
 royal-server-vps-nvme-3-xeon-gold-6254,royal-server,VPS NVMe #3  Xeon Gold 6254,16.02,1.6,month,15,EUR,6,10,100,nvme,,30,global,,2026-12-29,https://offers.ninja/provider/royal-server/
 enderhost-6gb-premium-vps-semiannually,enderhost,6GB Premium VPS,16.2,2.7,month,16.2,USD,2,6,120,nvme,,3,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-12gb-budget-vps-semiannually,enderhost,12GB Budget VPS,16.2,1.35,month,16.2,USD,4,12,120,nvme,,6,global,,2026-12-29,https://offers.ninja/provider/enderhost/
-dewlance-diamond-vps,dewlance,Diamond VPS,16.5,1.38,month,16.5,USD,3,12,120,ssd,,1.5,global,,2026-11-24,https://offers.ninja/provider/dewlance/
 dewlance-diamond-vps-0367f61047ff,dewlance,Diamond VPS,16.5,1.38,month,16.5,USD,3,12,120,SSD NVMe,EPYC,1.5,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 hostodo-epyc-16g6c192gn-year,hostodo,EPYC-16G6C192GN,16.67,1.04,year,200,USD,6,16,192,NVMe,,8.192,global,,2026-11-27,https://offers.ninja/provider/hostodo/
 smokyhosts-uk-2c-16g-160g-nvme-triennially,smokyhosts,UK.2c.16g.160g.nvme,16.69,1.04,year,200.3166666666667,USD,2,16,160,nvme,,8,gb,limited,2026-12-29,https://offers.ninja/provider/smokyhosts/
@@ -895,7 +881,6 @@ cherry-g1-1-6gb-25nv-arm64-ded-quarterly,cherry-servers,Cloud ARM VDS 1,19.27,3.
 oplink-boost-9950x,oplink,Boost 9950X,19.95,2.49,month,19.95,USD,2,8,250,NVMe RAID-10,AMD Ryzen 9950X,,global,,2026-12-29,https://offers.ninja/provider/oplink/
 oplink-2tb-ssd-stash,oplink,2TB SSD Stash,19.95,2.49,month,19.95,USD,4,8,2048,SSD,Intel Xeon E5,,global,,2026-12-29,https://offers.ninja/provider/oplink/
 servury-blackbox-plus,servury,Blackbox Plus,19.99,2.5,month,19.99,USD,4,8,100,ssd,,,global,,2026-11-23,https://offers.ninja/provider/servury/
-vds-net-de-vds-1,vds-net,DE VDS-1,19.99,2.5,month,19.99,USD,2,8,100,ssd,,5,global,,2026-11-24,https://offers.ninja/provider/vds-net/
 rafftechnologies-4-vcpu-8-gb,rafftechnologies,4 vCPU · 8 GB,19.99,2.5,month,19.99,USD,4,8,50,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
 vds-net-de-vds-1-4975c104f6c4-2,vds-net,DE VDS-1,19.99,2.5,month,19.99,USD,2,8,100,NVMe SSD,AMD EPYC,5,global,,2026-12-01,https://offers.ninja/provider/vds-net/
 paradisehosting-paradise-vps-8gb,paradisehosting,Paradise® VPS 8GB,19.99,2.5,month,19.99,USD,4,8,200,storage,,20,global,limited,2026-12-29,https://offers.ninja/provider/paradisehosting/
@@ -984,13 +969,12 @@ myhbd-nl-3-annual,myhbd,NL 3,22.21,0.69,year,249.6,EUR,8,32,200,storage,,8,nl,,2
 myhbd-nl-3,myhbd,NL 3,22.21,0.69,month,20.8,EUR,8,32,200,NVMe,AMD EPYC,8,global,,2026-11-24,https://offers.ninja/provider/myhbd/
 ouiheberg-windows-vps-12g-596,ouiheberg,Windows VPS 12G,22.36,1.86,month,22.36,USD,5,12,120,nvme,,,global,,2026-12-29,https://offers.ninja/provider/ouiheberg/
 hostkey-vps-es-3,hostkey,VPS-ES-3,22.41,2.8,month,20.99,EUR,4,8,160,NVMe SSD,,6,global,,2026-12-29,https://offers.ninja/provider/hostkey/
-novacloudhosting-xeon-quantum-03cf8654631f,novacloudhosting,XEON Quantum,22.42,0.47,month,21,EUR,6,48,300,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-quantum-378749b4b26c,novacloudhosting,XEON Quantum,22.42,0.47,month,21,EUR,6,48,300,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 enderhost-8gb-premium-vps-quarterly,enderhost,8GB Premium VPS,22.8,2.85,month,22.8,USD,2,8,160,nvme,,4,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-16gb-budget-vps-quarterly,enderhost,16GB Budget VPS,22.8,1.43,month,22.8,USD,4,16,160,nvme,,8,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 ethernetservers-8-gb-quarterly,ethernetservers,8 GB,22.8,2.85,month,22.8,USD,4,8,320,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
 vpspioneer-cloud-vps-l-26146bbd7402-2,vpspioneer,Cloud VPS L,22.9,1.91,month,22.9,USD,6,12,100,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
-vpspioneer-cloud-vps-l,vpspioneer,Cloud VPS L,22.99,1.92,month,22.99,USD,6,12,100,ssd,,,global,,2026-11-24,https://offers.ninja/provider/vpspioneer/
+vpspioneer-cloud-vps-l,vpspioneer,Cloud VPS L,22.99,1.92,month,22.99,USD,6,12,100,ssd,,,global,,2026-11-26,https://offers.ninja/provider/vpspioneer/
 hostsailor-lieutenant,hostsailor,Lieutenant,22.99,3.83,month,22.99,USD,6,6,120,NVMe,AMD EPYC 9534,6,global,,2026-12-26,https://offers.ninja/provider/hostsailor/
 vpspioneer-ai-agent-vps-l,vpspioneer,AI Agent VPS L,22.99,1.92,month,22.99,USD,6,12,100,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 netzdachs-badger-with-a-mortgage,netzdachs,Badger with a Mortgage,23.8,0.5,month,22.29,EUR,10,48,250,nvme,,,global,,2026-12-29,https://offers.ninja/provider/netzdachs/
@@ -1002,7 +986,6 @@ hostnamaste-virtualizor-openvz-6144-biennially,hostnamaste,Virtualizor-OpenVZ-61
 hostnamaste-virtualizor-openvz-6144-triennially,hostnamaste,Virtualizor-OpenVZ-6144,23.99,4,year,287.88,USD,4,6,150,ssd,,6.144,global,,2026-12-29,https://offers.ninja/provider/hostnamaste/
 khanwebhost-vps-us12,khanwebhost,VPS-US12,23.99,2,month,23.99,USD,6,12,100,SSD,,4,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 ethernetservers-8-gb,ethernetservers,8 GB,24,3,month,24,USD,4,8,320,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-tnahosting-ryzen-8gb,tnahosting,Ryzen 8GB,24,3,month,24,USD,4,8,160,NVMe SSD,AMD Ryzen,80,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
 orangevps-basic-ap-3,orangevps,BASIC-AP-3,24,3,month,24,USD,4,8,80,nvme,,5,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 hostpro-nvme-vps-2,hostpro,NVMe VPS-2,24,3,month,24,USD,2,8,160,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/hostpro/
 vultr-vhf-2c-4gb,vultr,High Frequency · 2 vCPU / 4 GB / 128 GB NVME · Amsterdam,24,6,month,24,USD,2,4,128,nvme,,3.072,nl,,2026-12-29,https://offers.ninja/provider/vultr/
@@ -1014,7 +997,7 @@ servitro-virtual-5-5,servitro,Virtual-5,24,1,month,24,USD,5,24,150,ssd,,6,de,,20
 enderhost-8gb-premium-vps,enderhost,8GB Premium VPS,24,3,month,24,USD,2,8,160,nvme,,4,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-16gb-budget-vps,enderhost,16GB Budget VPS,24,1.5,month,24,USD,4,16,160,nvme,,8,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 weasel-deneb,weasel,Deneb,24,1.5,month,24,USD,8,16,140,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-8gb-65ec980c6046,tnahosting,Ryzen 8GB,24,3,month,24,USD,4,8,160,NVMe SSD,,80,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-8gb-65ec980c6046,tnahosting,Ryzen 8GB,24,3,month,24,USD,4,8,160,NVMe SSD,AMD Ryzen,80,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 datapasa-vps-6,datapasa,VPS-6,24.12,1.51,month,24.12,USD,6,16,256,ssd,,1,de,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 datapasa-vps-6-gb-2b6e171f,datapasa,VPS-6,24.12,1.51,month,24.12,USD,6,16,256,ssd,,1,gb,in_stock,2026-12-29,https://offers.ninja/provider/datapasa/
 netcup-vps2000,netcup,VPS 2000 G12.5,24.15,1.51,month,22.62,EUR,8,16,256,ssd,,,eu,,2026-12-29,https://offers.ninja/provider/netcup/
@@ -1076,9 +1059,8 @@ ava-vps-extra-9734-annual,ava,VPS Extra 	&#9734;,27.23,2.27,year,306,EUR,6,12,12
 myhbd-fr-3,myhbd,FR 3,27.39,3.42,month,25.65,EUR,3,8,60,ssd,,,fr,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-de-3,myhbd,DE 3,27.39,3.42,month,25.65,EUR,3,8,60,ssd,,,de,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-pl-3,myhbd,PL 3,27.39,3.42,month,25.65,EUR,3,8,60,ssd,,,pl,,2026-12-29,https://offers.ninja/provider/myhbd/
-dewlance-titanium-vps,dewlance,Titanium VPS,27.5,1.38,month,27.5,USD,4,20,200,ssd,,2.5,global,,2026-11-24,https://offers.ninja/provider/dewlance/
-dewlance-titanium-vps-01853d111f3f,dewlance,Titanium VPS,27.5,1.38,month,27.5,USD,4,20,200,SSD NVMe,EPYC,2.5,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 vpsnerds-arctic-annual,vpsnerds,Arctic,27.5,1.72,year,330,USD,8,16,350,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpsnerds/
+dewlance-titanium-vps-01853d111f3f,dewlance,Titanium VPS,27.5,1.38,month,27.5,USD,4,20,200,SSD NVMe,EPYC,2.5,global,,2026-12-29,https://offers.ninja/provider/dewlance/
 noez-vps-4-lxc-hdd,noez,VPS 4 LXC HDD,27.53,1.72,month,25.78,EUR,8,16,320,HDD,3.5 - 3.8 GHz,,global,,2026-11-24,https://offers.ninja/provider/noez/
 centrixnodes-budget-vps-advanced-35-quarterly,centrixnodes,Budget VPS | Advanced,27.6,1.72,month,27.599999999999998,USD,4,16,120,ssd,,20,us,,2026-12-29,https://offers.ninja/provider/centrixnodes/
 centrixnodes-budget-vps-advanced-35-semiannually,centrixnodes,Budget VPS | Advanced,27.6,1.72,month,27.599999999999998,USD,4,16,120,ssd,,20,us,,2026-12-29,https://offers.ninja/provider/centrixnodes/
@@ -1088,11 +1070,10 @@ centrixnodes-budget-vps-advanced-35,centrixnodes,Budget VPS | Advanced,27.6,1.73
 hostkey-vm-storage-4000,hostkey,vm.storage-4000,27.65,2.3,month,25.9,EUR,8,12,4000,HDD,,3,global,,2026-12-29,https://offers.ninja/provider/hostkey/
 myhbd-nl-3-6e7cea53e4b7,myhbd,NL 3,27.76,0.87,month,26,EUR,8,32,200,storage,,8,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-nl-3-quarterly,myhbd,NL 3,27.76,0.87,month,26,EUR,8,32,200,storage,,8,nl,,2026-12-29,https://offers.ninja/provider/myhbd/
-novacloudhosting-xeon-galaxy-bf7be4d3a73f,novacloudhosting,XEON Galaxy,27.76,0.43,month,26,EUR,8,64,400,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-galaxy-6a6aea7e7bd0,novacloudhosting,XEON Galaxy,27.76,0.43,month,26,EUR,8,64,400,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 smokyhosts-kansas-4c-16g-160g-nvme-10gbps-triennially,smokyhosts,Kansas.4c.16g.160g.nvme.10gbps,27.8,1.74,year,333.65000000000003,USD,4,16,160,nvme,,10,global,,2026-12-29,https://offers.ninja/provider/smokyhosts/
 rafftechnologies-8-vcpu-8-gb,rafftechnologies,8 vCPU · 8 GB,27.99,3.5,month,27.99,USD,8,8,60,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
-privatebyte-pulsar,privatebyte,Pulsar,27.99,1.75,month,27.99,USD,6,16,200,SSD,,,global,,2026-12-27,https://offers.ninja/provider/privatebyte/
+privatebyte-pulsar,privatebyte,Pulsar,27.99,1.75,month,27.99,USD,6,16,200,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 d4networks-pro,d4networks,Pro,28,3.5,month,28,USD,4,8,160,NVMe,,,us,,2026-11-25,https://offers.ninja/provider/d4networks/
 khanwebhost-vps-in8,khanwebhost,VPS-IN8,28,3.5,month,28,USD,4,8,80,SSD,,2,global,,2026-12-29,https://offers.ninja/provider/khanwebhost/
 aspirehosting-cloud-premium-frankfurt-16gb,aspirehosting,Cloud Premium Frankfurt 16GB,28,1.75,month,28,USD,6,16,210,NVMe,AMD EPYC 7702P,4,global,,2026-12-27,https://offers.ninja/provider/aspirehosting/
@@ -1173,8 +1154,7 @@ cubepath-dc-starter,cubepath,dc.starter,31.92,3.99,month,31.92,USD,4,8,100,NVMe,
 myvirtualserver-performance,myvirtualserver,Performance,31.92,2,month,29.9,EUR,8,16,240,NVMe-SSD,,30,global,,2026-12-29,https://offers.ninja/provider/myvirtualserver/
 rafftechnologies-4-vcpu-16-gb,rafftechnologies,4 vCPU · 16 GB,31.99,2,month,31.99,USD,4,16,70,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
 hostsailor-captain,hostsailor,Captain,31.99,4,month,31.99,USD,8,8,150,NVMe,AMD EPYC 9534,8,global,,2026-12-26,https://offers.ninja/provider/hostsailor/
-fourplex-vps-xl,fourplex,VPS XL,32,4,month,32,USD,4,8,80,NVMe SSD,AMD Ryzen,,global,,2026-11-24,https://offers.ninja/provider/fourplex/
-cometvps-blaze,cometvps,Blaze,32,4,month,32,USD,4,8,100,nvme,,6,global,,2026-12-29,https://offers.ninja/provider/cometvps/
+cometvps-blaze,cometvps,Blaze,32,4,month,32,USD,4,8,100,nvme,AMD Ryzen,6,global,,2026-12-29,https://offers.ninja/provider/cometvps/
 servitro-virtual-4-44,servitro,Virtual-4,32,2,month,32,USD,4,16,100,ssd,,4,de,,2026-12-29,https://offers.ninja/provider/servitro/
 servitro-virtual-6,servitro,Virtual-6,32,1,month,32,USD,6,32,200,ssd,,8,de,,2026-12-29,https://offers.ninja/provider/servitro/
 fourplex-vps-xl-71efd1655f1f,fourplex,VPS XL,32,4,month,32,USD,4,8,80,NVMe SSD,AMD Ryzen 9000,,global,,2026-12-23,https://offers.ninja/provider/fourplex/
@@ -1256,7 +1236,6 @@ vpslayer-kvm-vps-24g,vpslayer,KVM VPS 24G,39.51,1.65,month,37,EUR,6,24,100,NVMe,
 phylex-rzx6,phylex,RZX 6,39.51,1.23,month,37,EUR,8,32,320,NVMe,AMD Ryzen 9 9950X,,Global,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
 cherry-g1-2-12gb-50nv-arm64-ded-quarterly,cherry-servers,Cloud ARM VDS 2,39.56,3.3,month,37.05,EUR,2,12,50,nvme,2 x AmpereONE A192-32X,5,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 servury-blackbox-max,servury,Blackbox Max,39.99,2.5,month,39.99,USD,6,16,200,ssd,,,global,,2026-11-23,https://offers.ninja/provider/servury/
-vds-net-de-vds-2,vds-net,DE VDS-2,39.99,2.5,month,39.99,USD,4,16,160,ssd,,10,global,,2026-11-24,https://offers.ninja/provider/vds-net/
 rafftechnologies-8-vcpu-16-gb,rafftechnologies,8 vCPU · 16 GB,39.99,2.5,month,39.99,USD,8,16,80,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
 vds-net-de-vds-2-a4fd9e13ee30-2,vds-net,DE VDS-2,39.99,2.5,month,39.99,USD,4,16,160,NVMe SSD,AMD EPYC,10,global,,2026-12-01,https://offers.ninja/provider/vds-net/
 paradisehosting-paradise-vps-14-gb,paradisehosting,Paradise® VPS 14 GB,39.99,2.86,month,39.99,USD,8,14,350,storage,,20,global,limited,2026-12-29,https://offers.ninja/provider/paradisehosting/
@@ -1314,7 +1293,6 @@ enderhost-16gb-premium-vps-semiannually,enderhost,16GB Premium VPS,43.2,2.7,mont
 enderhost-32gb-budget-vps-semiannually,enderhost,32GB Budget VPS,43.2,1.35,month,43.199999999999996,USD,8,32,320,nvme,,16,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 ethernetservers-16-gb-semiannually,ethernetservers,16 GB,43.2,2.7,month,43.199999999999996,USD,6,16,640,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
 scaleway-instance-server-pro2-xxs,scaleway,PRO2-XXS,43.72,5.47,month,40.95,EUR,2,8,0,block,AMD EPYC™ 7543 (2.8 GHz),,fr-par-1,,2026-12-29,https://offers.ninja/provider/scaleway/
-novacloudhosting-xeon-orion-006e774b81dd,novacloudhosting,XEON Orion,43.78,0.46,month,41,EUR,10,96,500,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-orion-86290bf683f0,novacloudhosting,XEON Orion,43.78,0.46,month,41,EUR,10,96,500,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 vultr-vx1-g-2c-8g,vultr,VX1 · 2 vCPU / 8 GB / Block Storage · Amsterdam,43.8,5.47,month,43.8,USD,2,8,0,block,,5.12,nl,,2026-12-29,https://offers.ninja/provider/vultr/
 vpspioneer-cloud-vps-xl-7a57bfef5de5,vpspioneer,Cloud VPS XL,43.99,1.83,month,43.99,USD,8,24,200,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
@@ -1366,8 +1344,6 @@ cherry-s1-2-8gb-3000hdd-shared-semiannually,cherry-servers,Storage VPS 8,47.09,5
 myhbd-rdp-server-4-semiannually,myhbd,RDP-server-4,47.42,3.95,month,44.415,EUR,6,12,150,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-managed-vps-4-semiannually,myhbd,Managed-VPS-4,47.42,3.95,month,44.415,EUR,4,12,150,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 ethernetservers-16-gb,ethernetservers,16 GB,48,3,month,48,USD,6,16,640,ssd,,,global,,2026-12-29,https://offers.ninja/provider/ethernetservers/
-tnahosting-ryzen-16gb,tnahosting,Ryzen 16GB,48,3,month,48,USD,5,16,320,NVMe SSD,AMD Ryzen,120,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
-orangevps-basic-ap-4,orangevps,BASIC-AP-4,48,3,month,48,USD,6,16,160,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/orangevps/
 calibernode-vps-32,calibernode,VPS 32,48,1.5,month,48,USD,8,32,200,NVMe,,0.2,global,,2026-12-29,https://offers.ninja/provider/calibernode/
 hostpro-nvme-vps-4,hostpro,NVMe VPS-4,48,3,month,48,USD,8,16,320,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/hostpro/
 vultr-vhf-3c-8gb,vultr,High Frequency · 3 vCPU / 8 GB / 256 GB NVME · Amsterdam,48,6,month,48,USD,3,8,256,nvme,,4.096,nl,,2026-12-29,https://offers.ninja/provider/vultr/
@@ -1379,7 +1355,7 @@ servitro-virtual-7,servitro,Virtual-7,48,1,month,48,USD,7,48,250,ssd,,8,de,,2026
 enderhost-16gb-premium-vps,enderhost,16GB Premium VPS,48,3,month,48,USD,4,16,320,nvme,,8,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-32gb-budget-vps,enderhost,32GB Budget VPS,48,1.5,month,48,USD,8,32,320,nvme,,16,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 weasel-draco,weasel,Draco,48,1.5,month,48,USD,8,32,300,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-16gb-4c4e97b4f0c4,tnahosting,Ryzen 16GB,48,3,month,48,USD,5,16,320,NVMe SSD,,120,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-16gb-4c4e97b4f0c4,tnahosting,Ryzen 16GB,48,3,month,48,USD,5,16,320,NVMe SSD,AMD Ryzen,120,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 nolimitcloud-premium-vps-5,nolimitcloud,Premium VPS 5,48.04,3,month,44.99,EUR,5,16,160,NVMe,,8,global,,2026-12-29,https://offers.ninja/provider/nolimitcloud/
 deluxhost-vds-3-abba19622986,deluxhost,VDS-3,48.04,1.5,month,44.99,EUR,12,32,180,NVMe SSD,Intel Xeon Platinum 8173M,,global,,2026-12-21,https://offers.ninja/provider/deluxhost/
 hosthatch-nvme-64-gb,hosthatch,NVMe 64 GB,49,0.77,month,49,USD,12,64,200,nvme,AMD EPYC,15,global,,2026-12-29,https://offers.ninja/provider/hosthatch/
@@ -1451,7 +1427,6 @@ cherry-g2-4-16gb-100nv-ded-annual,cherry-servers,Cloud VDS 2 (Gen 2),53.55,3.35,
 scaleway-instance-server-basic2-a4c-16g,scaleway,BASIC2-A4C-16G,53.71,3.36,month,50.3,EUR,4,16,0,block,Ampere M128-30,,fr-par-1,,2026-12-29,https://offers.ninja/provider/scaleway/
 dartnode-vps-7,dartnode,VPS-7,53.95,3.37,month,53.95,USD,6,16,300,SSD,,,global,,2026-12-21,https://offers.ninja/provider/dartnode/
 phylex-rzx7,phylex,RZX 7,54.45,1.13,month,51,EUR,10,48,480,NVMe,AMD Ryzen 9 9950X,,Global,in_stock,2026-12-29,https://offers.ninja/provider/phylex/
-novacloudhosting-xeon-pulsar-bd333556c231,novacloudhosting,XEON Pulsar,55.52,0.43,month,52,EUR,12,128,600,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-xeon-pulsar-1b2da8f52105,novacloudhosting,XEON Pulsar,55.52,0.43,month,52,EUR,12,128,600,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2026-12-29,https://offers.ninja/provider/novacloudhosting/
 purevoltage-16gb-bolt,purevoltage,16GB Bolt,56,3.5,month,56,USD,4,16,160,NVMe,Intel,20,global,,2026-12-25,https://offers.ninja/provider/purevoltage/
 aspirehosting-cloud-premium-frankfurt-32gb,aspirehosting,Cloud Premium Frankfurt 32GB,56,1.75,month,56,USD,8,32,300,NVMe,AMD EPYC 7702P,4,global,,2026-12-27,https://offers.ninja/provider/aspirehosting/
@@ -1465,7 +1440,7 @@ cherry-g2-4-16gb-100nv-ded-semiannually,cherry-servers,Cloud VDS 2 (Gen 2),56.7,
 orangevps-basic-us-6-triennially,orangevps,BASIC-US-6,57.6,0.9,year,691.1999999999999,USD,16,64,640,nvme,,20,us,,2026-11-27,https://offers.ninja/provider/orangevps/
 orangevps-vds-3-annual,orangevps,VDS-3,57.6,3.6,year,691.2,USD,8,16,160,nvme,,12,global,,2026-11-27,https://offers.ninja/provider/orangevps/
 serverscamp-hf-16g-a4f8e3821e27,serverscamp,hf-16g,57.66,3.6,month,54,EUR,6,16,25,standard,,,global,,2026-11-30,https://offers.ninja/provider/serverscamp/
-cometvps-flare,cometvps,Flare,58,3.63,month,58,USD,6,16,200,nvme,,8,global,,2026-12-29,https://offers.ninja/provider/cometvps/
+cometvps-flare,cometvps,Flare,58,3.63,month,58,USD,6,16,200,nvme,AMD Ryzen,8,global,,2026-12-29,https://offers.ninja/provider/cometvps/
 x-zoneservers-vps-vi-kvm,x-zoneservers,VPS VI KVM,58,1.81,month,58,USD,8,32,120,SSD,,,Global,,2026-12-29,https://offers.ninja/provider/x-zoneservers/
 vultr-vx1-m-2c-16g,vultr,VX1 · 2 vCPU / 16 GB / Block Storage · Amsterdam,58.4,3.65,month,58.4,USD,2,16,0,block,,5.12,nl,,2026-12-29,https://offers.ninja/provider/vultr/
 hostkey-vds-ryzen-16,hostkey,vds.ryzen-16,58.62,3.66,month,54.9,EUR,4,16,200,NVMe,,3,global,,2026-12-29,https://offers.ninja/provider/hostkey/
@@ -1474,8 +1449,7 @@ deluxhost-pvps-6,deluxhost,PVPS-6,58.71,1.83,month,54.99,EUR,10,32,220,nvme,,,nl
 linceris-vps-package-4,linceris,VPS Package 4,58.71,3.67,month,54.99,EUR,5,16,200,NVMe Gen4 SSD,AMD Ryzen 9 5950X 3.4 / 4.9 GHz,,global,,2026-12-29,https://offers.ninja/provider/linceris/
 royal-server-vps-nvme-7-xeon-gold-6254,royal-server,VPS NVMe #7 Xeon Gold 6254,58.72,1.22,month,55,EUR,18,48,250,nvme,,100,global,,2026-12-29,https://offers.ninja/provider/royal-server/
 solidvps-ryzen-ai-inference-plus,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,150,NVMe,AMD Ryzen,9,global,,2026-12-25,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-inference-plus-ca9641a1c7be,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,20,global,,2026-12-27,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-inference-plus-ca9641a1c7be-2,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,,global,,2026-12-29,https://offers.ninja/provider/solidvps/
+solidvps-ryzen-ai-inference-plus-ca9641a1c7be-2,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,20,global,,2026-12-29,https://offers.ninja/provider/solidvps/
 myhbd-rdp-server-5-annual,myhbd,RDP-server-5,59.48,3.72,year,668.49,EUR,8,16,180,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 myhbd-managed-vps-5-annual,myhbd,Managed-VPS-5,59.48,3.72,year,668.49,EUR,6,16,180,nvme,,,global,,2026-12-29,https://offers.ninja/provider/myhbd/
 cherry-g1-4-24gb-100nv-arm64-ded-quarterly,cherry-servers,Cloud ARM VDS 4,59.84,2.49,month,56.05,EUR,4,24,100,nvme,4 x AmpereONE A192-32X,10,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
@@ -1547,7 +1521,6 @@ centrixnodes-budget-vps-enterprise-37-semiannually,centrixnodes,Budget VPS | Ent
 centrixnodes-budget-vps-enterprise-37-annual,centrixnodes,Budget VPS | Enterprise,78.5,1.64,year,942,USD,8,48,350,ssd,,20,us,,2026-12-29,https://offers.ninja/provider/centrixnodes/
 hostup-vps-xl,hostup,VPS XL,79.97,1.25,month,74.9,EUR,16,64,800,NVMe,AMD EPYC,32,global,,2026-12-29,https://offers.ninja/provider/hostup/
 servury-blackbox-ultra,servury,Blackbox Ultra,79.99,2.5,month,79.99,USD,8,32,400,ssd,,,global,,2026-11-23,https://offers.ninja/provider/servury/
-vds-net-de-vds-3,vds-net,DE VDS-3,79.99,2.5,month,79.99,USD,8,32,240,ssd,,20,global,,2026-11-24,https://offers.ninja/provider/vds-net/
 vds-net-de-vds-3-6a0bcbe87913-2,vds-net,DE VDS-3,79.99,2.5,month,79.99,USD,8,32,240,NVMe SSD,AMD EPYC,20,global,,2026-12-01,https://offers.ninja/provider/vds-net/
 vds-net-nl-vds-3,vds-net,NL VDS-3,79.99,2.5,month,79.99,USD,8,32,240,NVMe SSD,AMD EPYC,20,global,,2026-12-29,https://offers.ninja/provider/vds-net/
 cometvps-pro,cometvps,Pro,80,2.5,month,80,USD,8,32,480,nvme,,10,global,,2026-12-29,https://offers.ninja/provider/cometvps/
@@ -1583,6 +1556,7 @@ scaleway-instance-server-memory3-x2c-16g,scaleway,MEMORY3-X2C-16G,88.31,5.52,mon
 cherry-g2-8-32gb-200nv-ded-annual,cherry-servers,Cloud VDS 4 (Gen 2),89.85,2.81,year,1009.8,EUR,4,32,200,nvme,4 x AMD EPYC 9354P,3,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 rafftechnologies-16-vcpu-32-gb,rafftechnologies,16 vCPU · 32 GB,89.99,2.81,month,89.99,USD,16,32,160,NVMe SSD,,,global,,2026-11-24,https://offers.ninja/provider/rafftechnologies/
 x-zoneservers-vps-v-kvm-streaming,x-zoneservers,VPS V KVM Streaming,89.99,3.75,month,89.99,USD,8,24,100,SSD,,,Global,,2026-12-29,https://offers.ninja/provider/x-zoneservers/
+privatebyte-nebula,privatebyte,Nebula,89.99,1.41,month,89.99,USD,12,64,800,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 cherry-c1-4-16gb-200nv-perf-quarterly,cherry-servers,Performance VDS 2,90.27,5.64,month,84.55,EUR,2,16,200,nvme,2 x AMD Ryzen 7950X,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g1-8-32gb-200nv-ded-quarterly,cherry-servers,Cloud VDS 4,90.27,2.82,month,84.55,EUR,4,32,200,nvme,4 x Intel Gold 6230R,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 vm6-uk-fx-32g-annual,vm6,UK FX 32G,90.53,2.83,year,850,GBP,6,32,800,nvme,,,gb,,2026-12-29,https://offers.ninja/provider/vm6/
@@ -1594,11 +1568,10 @@ hetzner-cpx52,hetzner,CPX52,91.28,3.8,month,85.49,EUR,12,24,480,nvme,,20,eu,limi
 vpspioneer-managed-vps-xl-annual,vpspioneer,Managed VPS XL,91.66,3.82,year,1099.9,USD,8,24,200,nvme,,,global,,2026-12-29,https://offers.ninja/provider/vpspioneer/
 scaleway-instance-server-basic3-x4c-16g,scaleway,BASIC3-X4C-16G,92.32,5.77,month,86.47,EUR,4,16,0,block,AMD EPYC™ 9555P (3.2 GHz),,fr-par-1,,2026-12-29,https://offers.ninja/provider/scaleway/
 hostdare-assd6,hostdare,ASSD6,94.99,2.97,month,94.99,USD,6,32,800,NVMe SSD,,20,global,,2026-12-16,https://offers.ninja/provider/hostdare/
-cometvps-nova,cometvps,Nova,95,2.97,month,95,USD,8,32,400,nvme,,10,global,,2026-12-29,https://offers.ninja/provider/cometvps/
+cometvps-nova,cometvps,Nova,95,2.97,month,95,USD,8,32,400,nvme,AMD Ryzen,10,global,,2026-12-29,https://offers.ninja/provider/cometvps/
 cherry-g1-8-32gb-200nv-ded,cherry-servers,Cloud VDS 4,95.03,2.97,month,89,EUR,4,32,200,nvme,4 x Intel Gold 6230R,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-c1-4-16gb-200nv-perf,cherry-servers,Performance VDS 2,95.03,5.94,month,89,EUR,2,16,200,nvme,2 x AMD Ryzen 7950X,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g2-8-32gb-200nv-ded-semiannually,cherry-servers,Cloud VDS 4 (Gen 2),95.13,2.97,month,89.1,EUR,4,32,200,nvme,4 x AMD EPYC 9354P,3,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
-tnahosting-ryzen-32gb,tnahosting,Ryzen 32GB,96,3,month,96,USD,12,32,640,NVMe SSD,AMD Ryzen,200,global,,2026-11-24,https://offers.ninja/provider/tnahosting/
 hostpro-nvme-vps-6,hostpro,NVMe VPS-6,96,3,month,96,USD,16,32,640,NVMe,,,global,,2026-12-29,https://offers.ninja/provider/hostpro/
 vultr-vhf-4c-16gb,vultr,High Frequency · 4 vCPU / 16 GB / 384 GB NVME · Amsterdam,96,6,month,96,USD,4,16,384,nvme,,5.12,nl,,2026-12-29,https://offers.ninja/provider/vultr/
 vultr-vhp-8c-16gb-amd,vultr,High Performance · 8 vCPU / 16 GB / 350 GB NVME · Amsterdam,96,6,month,96,USD,8,16,350,nvme,,8.192,nl,,2026-12-29,https://offers.ninja/provider/vultr/
@@ -1606,7 +1579,7 @@ orangevps-basic-us-6,orangevps,BASIC-US-6,96,1.5,month,96,USD,16,64,640,nvme,,20
 enderhost-32gb-premium-vps,enderhost,32GB Premium VPS,96,3,month,96,USD,6,32,640,nvme,,16,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-64gb-budget-vps,enderhost,64GB Budget VPS,96,1.5,month,96,USD,12,64,400,nvme,,32,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 weasel-blazar,weasel,Blazar,96,1.5,month,96,USD,16,64,500,SSD,,,Sweden,,2026-12-28,https://offers.ninja/provider/weasel/
-tnahosting-ryzen-32gb-22810ddc1606,tnahosting,Ryzen 32GB,96,3,month,96,USD,12,32,640,NVMe SSD,,200,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
+tnahosting-ryzen-32gb-22810ddc1606,tnahosting,Ryzen 32GB,96,3,month,96,USD,12,32,640,NVMe SSD,AMD Ryzen,200,global,,2026-12-23,https://offers.ninja/provider/tnahosting/
 deluxhost-pvps-8,deluxhost,PVPS-8,96.08,1.5,month,89.99,EUR,14,64,320,nvme,,,nl,,2026-12-29,https://offers.ninja/provider/deluxhost/
 nolimitcloud-premium-vps-7,nolimitcloud,Premium VPS 7,96.08,3,month,89.99,EUR,8,32,320,NVMe,,8,global,,2026-12-29,https://offers.ninja/provider/nolimitcloud/
 deluxhost-pvds-5-634d56220b0b,deluxhost,PVDS-5,96.08,2,month,89.99,EUR,14,48,240,NVMe SSD,AMD Ryzen 9 7950X / 7950X3D,,global,,2026-12-21,https://offers.ninja/provider/deluxhost/
@@ -1616,8 +1589,7 @@ cherry-g1-12-48gb-300nv-ded-annual,cherry-servers,Cloud VDS 6,98.92,2.06,year,11
 cherry-p1-8-32gb-200nv-ded-annual,cherry-servers,Premium VDS 4,98.92,3.09,year,1111.8,EUR,4,32,200,nvme,4x AMD EPYC 9554P,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 d4networks-business-32g-8c,d4networks,Business+,99,3.09,month,99,USD,8,32,480,NVMe,,,us,,2026-11-25,https://offers.ninja/provider/d4networks/
 solidvps-ryzen-ai-large-model,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,200,NVMe,AMD Ryzen,12,global,,2026-12-25,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-large-model-0acdf2c1d11c,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,30,global,,2026-12-27,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-large-model-0acdf2c1d11c-2,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,,global,,2026-12-29,https://offers.ninja/provider/solidvps/
+solidvps-ryzen-ai-large-model-0acdf2c1d11c-2,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,30,global,,2026-12-29,https://offers.ninja/provider/solidvps/
 solidvps-flex-business,solidvps,Flex Business,100,3.13,month,100,USD,32,32,400,NVMe,,35,global,,2026-11-24,https://offers.ninja/provider/solidvps/
 hostnoc-deepseek-simple-workloads,hostnoc,DeepSeek Simple Workloads,100,3.13,month,100,USD,8,32,240,nvme,,,global,,2026-12-27,https://offers.ninja/provider/hostnoc/
 hostnoc-deepseek-simple-workloads-quarterly,hostnoc,DeepSeek Simple Workloads,100,3.13,month,100,USD,8,32,240,nvme,,,global,,2026-12-27,https://offers.ninja/provider/hostnoc/
@@ -1685,7 +1657,6 @@ computeguy-fra-gp1-8-32-320,computeguy,GP1.8-32-320,125.77,3.93,month,125.77,USD
 cherry-g1-8-40gb-200nv-arm64-ded-annual,cherry-servers,Cloud ARM VDS 8,126.15,3.15,year,1417.8,EUR,8,40,200,nvme,8 x AmpereONE A192-32X,10,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g2-16-64gb-400nv-ded-annual,cherry-servers,Cloud VDS 8 (Gen 2),126.15,1.97,year,1417.8,EUR,8,64,400,nvme,8 x AMD EPYC 9354P,5,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g2-12-48gb-300nv-ded,cherry-servers,Cloud VDS 6 (Gen 2),127.06,2.65,month,119,EUR,6,48,300,nvme,6 x AMD EPYC 9354P,5,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
-vds-net-de-vds-4,vds-net,DE VDS-4,129.99,2.03,month,129.99,USD,16,64,360,ssd,,40,global,,2026-11-24,https://offers.ninja/provider/vds-net/
 vds-net-de-vds-4-7ecfde6a73eb-2,vds-net,DE VDS-4,129.99,2.03,month,129.99,USD,16,64,360,NVMe SSD,AMD EPYC,40,global,,2026-12-01,https://offers.ninja/provider/vds-net/
 vds-net-nl-vds-4,vds-net,NL VDS-4,129.99,2.03,month,129.99,USD,16,64,360,NVMe SSD,AMD EPYC,40,global,,2026-12-29,https://offers.ninja/provider/vds-net/
 cherry-c1-8-32gb-400nv-perf-quarterly,cherry-servers,Performance VDS 4,130.85,4.09,month,122.55,EUR,4,32,400,nvme,4 x AMD Ryzen 7950X,10,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
@@ -1730,7 +1701,7 @@ cherry-c1-16-64gb-800nv-perf-semiannually,cherry-servers,Performance VDS 8,162.4
 cherry-g1-12-56gb-300nv-arm64-ded-annual,cherry-servers,Cloud ARM VDS 12,162.45,2.9,year,1825.8,EUR,12,56,300,nvme,12 x AmpereONE A192-32X,20,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 enderhost-64gb-premium-vps-annual,enderhost,64GB Premium VPS,163.2,2.55,year,1958.4,USD,10,64,1280,nvme,,32,global,,2026-12-29,https://offers.ninja/provider/enderhost/
 enderhost-128gb-budget-vps-annual,enderhost,128GB Budget VPS,163.2,1.28,year,1958.4,USD,12,128,450,nvme,,32,global,,2026-12-29,https://offers.ninja/provider/enderhost/
-cometvps-supernova,cometvps,Supernova,165,2.58,month,165,USD,12,64,800,nvme,,15,global,,2026-12-29,https://offers.ninja/provider/cometvps/
+cometvps-supernova,cometvps,Supernova,165,2.58,month,165,USD,12,64,800,nvme,AMD Ryzen,15,global,,2026-12-29,https://offers.ninja/provider/cometvps/
 hetzner-ax102,hetzner,AX102 (dedicated),169.76,2.65,month,159,EUR,8,64,0,nvme,,,eu,,2026-11-24,https://offers.ninja/provider/hetzner/
 cherry-c1-16-64gb-800nv-perf-quarterly,cherry-servers,Performance VDS 8,171.42,2.68,month,160.55,EUR,8,64,800,nvme,8 x AMD Ryzen 7950X,20,global,,2026-12-29,https://offers.ninja/provider/cherry-servers/
 cherry-g1-12-56gb-300nv-arm64-ded-semiannually,cherry-servers,Cloud ARM VDS 12,172.01,3.07,month,161.1,EUR,12,56,300,nvme,12 x AmpereONE A192-32X,20,lt,,2026-12-29,https://offers.ninja/provider/cherry-servers/
