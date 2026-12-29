@@ -5,6 +5,8 @@
   "counts": {
     "providers": 227,
     "vps": 1814,
+    "dedicated": 330,
+    "dedicatedInStock": 274,
     "gpu": 554,
     "inferenceDeduplicated": 542,
     "inferenceRawRoutes": 751,
@@ -16,6 +18,7 @@
     "vpsMedianUsdPerGbRam": 2.38,
     "vpsCheapestMonthlyUsd": 0.44,
     "vpsCheapest4GbMonthlyUsd": 2.22,
+    "dedicatedCheapestInStockUsd": 48,
     "h100MinUsdHr": 1.6,
     "h100MedianUsdHr": 3.46,
     "h100MaxUsdHr": 6.98
@@ -28,6 +31,10 @@
       "vps/offers.json",
       "vps/price-index.csv",
       "vps/price-index.json"
+    ],
+    "dedicated": [
+      "dedicated/offers.csv",
+      "dedicated/offers.json"
     ],
     "gpu": [
       "gpu/offers.csv",
