@@ -6,7 +6,7 @@
 Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastructure pricing, exported daily from **[offers.ninja](https://offers.ninja/)**.
 
 - **Last updated:** `2026-12-30`
-- **Coverage:** **227** providers · **1814** VPS plans · **274** in-stock dedicated servers (330 tracked) · **554** GPU routes · **542** deduplicated LLM API routes (751 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
+- **Coverage:** **227** providers · **1863** VPS plans · **282** in-stock dedicated servers (340 tracked) · **554** GPU routes · **540** deduplicated LLM API routes (759 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
 - **Interactive web index, TCO calculators & comparisons:** [https://offers.ninja](https://offers.ninja/)
 - **Live JSON/CSV API:** [https://offers.ninja/data/manifest.json](https://offers.ninja/data/manifest.json)
 - **Permanent academic DOI (CERN Zenodo):** [10.5281/zenodo.25759225](https://doi.org/10.5281/zenodo.25759225)
@@ -15,10 +15,10 @@ Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastru
 
 ## Key Market Numbers (2026-12-30)
 
-- **Median VPS RAM cost:** $2.38/GB RAM/month
+- **Median VPS RAM cost:** $2.37/GB RAM/month
 - **Cheapest verified VPS:** Khanwebhost 256 MB NAT FR ($0.44/mo)
 - **Cheapest verified 4 GB RAM VPS:** Smokyhosts IDay vps.4 ($2.22/mo)
-- **NVIDIA H100 hourly spread:** $1.60/hr to $6.98/hr (median $3.46/hr across 43 routes)
+- **NVIDIA H100 hourly spread:** $1.99/hr to $6.98/hr (median $3.46/hr across 42 routes)
 
 ## Browse by Category
 

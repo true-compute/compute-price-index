@@ -2,9 +2,26 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-30",
   "source": "https://offers.ninja/inference/",
-  "count": 542,
-  "rawRouteCount": 751,
+  "count": 540,
+  "rawRouteCount": 759,
   "records": [
+    {
+      "id": "or-deepseek-v4-1-flash-1214",
+      "provider": "openrouter",
+      "providerName": "OpenRouter",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "modelSlug": "deepseek-v4-1-flash-1214",
+      "inputPer1M": 0.015,
+      "outputPer1M": 0.06,
+      "cachedInputPer1M": 0.0003,
+      "blendedPer1M": 0.0262,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "global",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
+    },
     {
       "id": "direct-eden-ai-glm-5-3-flash",
       "provider": "eden-ai",
@@ -38,40 +55,6 @@
       "verifiedAt": "2026-12-12",
       "sourceUrl": "https://api.trustedrouter.com/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
-    },
-    {
-      "id": "or-deepseek-v4-1-flash-1214",
-      "provider": "openrouter",
-      "providerName": "OpenRouter",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "cachedInputPer1M": 0.018,
-      "blendedPer1M": 0.04,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "global",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
-    },
-    {
-      "id": "or-qwen4-35b-a3b",
-      "provider": "openrouter",
-      "providerName": "OpenRouter",
-      "model": "Qwen4 35B A3B",
-      "modelSlug": "qwen4-35b-a3b",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.15,
-      "cachedInputPer1M": null,
-      "blendedPer1M": 0.0525,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "global",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
     {
       "id": "venice-qwen4-35b-a3b",
@@ -120,7 +103,7 @@
       "contextK": 262,
       "quantization": "int4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -154,7 +137,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -171,7 +154,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -193,23 +176,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
-      "id": "or-hy4-flash",
-      "provider": "openrouter",
-      "providerName": "OpenRouter",
-      "model": "Tencent Hy4 Flash",
-      "modelSlug": "hy4-flash",
-      "inputPer1M": 0.035,
-      "outputPer1M": 0.1405,
-      "cachedInputPer1M": 0.0015,
-      "blendedPer1M": 0.0614,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "global",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/tencent/hy4-flash",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/hy4-flash/"
-    },
-    {
       "id": "fireworks-hy4-flash",
       "provider": "fireworks",
       "providerName": "Fireworks AI",
@@ -222,7 +188,7 @@
       "contextK": 524,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/tencent/hy4-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/hy4-flash/"
     },
@@ -256,7 +222,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-5-nano",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-nano/"
     },
@@ -273,7 +239,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-5-nano",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-nano/"
     },
@@ -290,7 +256,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -312,23 +278,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
-      "id": "baidu-deepseek-v4-1-flash-1214",
-      "provider": "baidu",
-      "providerName": "Baidu Qianfan",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.0375,
-      "outputPer1M": 0.15,
-      "cachedInputPer1M": 0.0008,
-      "blendedPer1M": 0.0656,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
-    },
-    {
       "id": "primeintellect-qwen4-35b-a3b",
       "provider": "primeintellect",
       "providerName": "PrimeIntellect",
@@ -341,7 +290,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -358,7 +307,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://pass.wafer.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -380,6 +329,23 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
+      "id": "or-gemma-4-31b-it",
+      "provider": "openrouter",
+      "providerName": "OpenRouter",
+      "model": "Gemma 4 31B IT",
+      "modelSlug": "gemma-4-31b-it",
+      "inputPer1M": 0.059,
+      "outputPer1M": 0.098,
+      "cachedInputPer1M": 0.029,
+      "blendedPer1M": 0.0688,
+      "contextK": 262,
+      "quantization": null,
+      "region": "global",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
+    },
+    {
       "id": "akashml-gpt-oss-120b",
       "provider": "akashml",
       "providerName": "AkashML",
@@ -392,7 +358,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -409,7 +375,7 @@
       "contextK": 131,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -443,7 +409,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -460,7 +426,7 @@
       "contextK": 131,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-3-27b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-3-27b/"
     },
@@ -482,23 +448,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/hy4-flash/"
     },
     {
-      "id": "or-gemma-4-31b-it",
-      "provider": "openrouter",
-      "providerName": "OpenRouter",
-      "model": "Gemma 4 31B IT",
-      "modelSlug": "gemma-4-31b-it",
-      "inputPer1M": 0.08,
-      "outputPer1M": 0.133,
-      "cachedInputPer1M": 0.04,
-      "blendedPer1M": 0.0932,
-      "contextK": 262,
-      "quantization": null,
-      "region": "global",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
-    },
-    {
       "id": "or-gemma-4-26b-a4b-it",
       "provider": "openrouter",
       "providerName": "OpenRouter",
@@ -511,7 +460,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -528,7 +477,7 @@
       "contextK": 131,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -579,7 +528,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6-luna",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -596,7 +545,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -613,7 +562,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "si",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.entrim.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -630,7 +579,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -650,23 +599,6 @@
       "verifiedAt": "2026-12-16",
       "sourceUrl": "https://api.edenai.run/v3/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
-    },
-    {
-      "id": "morph-deepseek-v4-1-flash-1214",
-      "provider": "morph",
-      "providerName": "Morph",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.045,
-      "outputPer1M": 0.27,
-      "cachedInputPer1M": 0.002,
-      "blendedPer1M": 0.1013,
-      "contextK": 1049,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "direct-primeintellect-glm-5-3-flash",
@@ -698,7 +630,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -715,7 +647,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -732,7 +664,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -788,6 +720,23 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
     {
+      "id": "direct-io-net-gemma-4-26b-a4b-it",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "Gemma 4 26B A4B IT",
+      "modelSlug": "gemma-4-26b-a4b-it",
+      "inputPer1M": 0.0699,
+      "outputPer1M": 0.2345,
+      "cachedInputPer1M": 0.0349,
+      "blendedPer1M": 0.111,
+      "contextK": 262,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
+    },
+    {
       "id": "direct-trusted-router-qwen3-8-27b",
       "provider": "trusted-router",
       "providerName": "TrustedRouter",
@@ -817,7 +766,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -829,12 +778,12 @@
       "modelSlug": "deepseek-v4-1-flash-1214",
       "inputPer1M": 0.036,
       "outputPer1M": 0.35,
-      "cachedInputPer1M": 0.0045,
+      "cachedInputPer1M": 0.01,
       "blendedPer1M": 0.1145,
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -851,7 +800,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -868,7 +817,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -885,7 +834,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -936,7 +885,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -953,7 +902,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -970,7 +919,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/tencent/hy4-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/hy4-flash/"
     },
@@ -987,7 +936,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/hy4-flash/"
     },
@@ -1004,7 +953,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-5-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-flash/"
     },
@@ -1021,7 +970,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-5-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-flash/"
     },
@@ -1038,9 +987,26 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-nano/"
+    },
+    {
+      "id": "morph-deepseek-v4-1-flash-1214",
+      "provider": "morph",
+      "providerName": "Morph",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "modelSlug": "deepseek-v4-1-flash-1214",
+      "inputPer1M": 0.075,
+      "outputPer1M": 0.27,
+      "cachedInputPer1M": 0.004,
+      "blendedPer1M": 0.1237,
+      "contextK": 1049,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "direct-novita-qwen4-35b-a3b",
@@ -1055,7 +1021,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1072,7 +1038,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1089,26 +1055,9 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-3-27b/"
-    },
-    {
-      "id": "cloudflare-deepseek-v4-1-flash-1017",
-      "provider": "cloudflare",
-      "providerName": "Cloudflare Workers AI",
-      "model": "DeepSeek V4.1 Flash",
-      "modelSlug": "deepseek-v4-1-flash-1017",
-      "inputPer1M": 0.075,
-      "outputPer1M": 0.3,
-      "cachedInputPer1M": 0.003,
-      "blendedPer1M": 0.1312,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-28",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
     {
       "id": "fireworks-deepseek-v4-1-flash-1017",
@@ -1123,7 +1072,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -1157,7 +1106,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1174,7 +1123,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1191,26 +1140,9 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
-    },
-    {
-      "id": "direct-io-net-gemma-4-26b-a4b-it",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "Gemma 4 26B A4B IT",
-      "modelSlug": "gemma-4-26b-a4b-it",
-      "inputPer1M": 0.0868,
-      "outputPer1M": 0.2703,
-      "cachedInputPer1M": 0.0434,
-      "blendedPer1M": 0.1327,
-      "contextK": 262,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
     {
       "id": "novita-glm-5-3-flash",
@@ -1242,7 +1174,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1259,7 +1191,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1276,7 +1208,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1293,7 +1225,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.deepinfra.com/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1310,7 +1242,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://morphllm.com/api/models/json?prices=list",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1344,7 +1276,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -1378,7 +1310,7 @@
       "contextK": 198,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-3-27b/"
     },
@@ -1412,7 +1344,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-ember-1.1",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-ember-1-1/"
     },
@@ -1429,7 +1361,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-ember-1.1",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-ember-1-1/"
     },
@@ -1446,7 +1378,7 @@
       "contextK": 1024,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1463,7 +1395,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1480,9 +1412,26 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
+    },
+    {
+      "id": "direct-inference-net-deepseek-v4-1-flash-1214",
+      "provider": "inference-net",
+      "providerName": "Inference.net",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "modelSlug": "deepseek-v4-1-flash-1214",
+      "inputPer1M": 0.14,
+      "outputPer1M": 0.154,
+      "cachedInputPer1M": 0.006,
+      "blendedPer1M": 0.1435,
+      "contextK": 1040,
+      "quantization": null,
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.inference.net/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "deepinfra-deepseek-v4-1-flash-1214",
@@ -1497,7 +1446,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1508,13 +1457,13 @@
       "model": "Qwen4 35B A3B",
       "modelSlug": "qwen4-35b-a3b",
       "inputPer1M": 0.066,
-      "outputPer1M": 0.394,
+      "outputPer1M": 0.398,
       "cachedInputPer1M": 0.033,
-      "blendedPer1M": 0.148,
+      "blendedPer1M": 0.149,
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-35b-a3b/"
     },
@@ -1531,7 +1480,7 @@
       "contextK": 128,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -1548,7 +1497,7 @@
       "contextK": 262,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -1565,9 +1514,26 @@
       "contextK": 256,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
+    },
+    {
+      "id": "baseten-gpt-oss-120b",
+      "provider": "baseten",
+      "providerName": "BaseTen",
+      "model": "gpt-oss-120b",
+      "modelSlug": "gpt-oss-120b",
+      "inputPer1M": 0.077,
+      "outputPer1M": 0.385,
+      "cachedInputPer1M": 0.077,
+      "blendedPer1M": 0.154,
+      "contextK": 128,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
       "id": "digitalocean-glm-5-3-flash",
@@ -1582,7 +1548,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1599,7 +1565,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -1616,26 +1582,9 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
-    },
-    {
-      "id": "direct-inference-net-deepseek-v4-1-flash-1214",
-      "provider": "inference-net",
-      "providerName": "Inference.net",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.14,
-      "outputPer1M": 0.22,
-      "cachedInputPer1M": 0.006,
-      "blendedPer1M": 0.16,
-      "contextK": 1040,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.inference.net/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "coreweave-gemma-4-31b-it",
@@ -1650,7 +1599,7 @@
       "contextK": 262,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -1667,7 +1616,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "si",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.entrim.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1701,7 +1650,7 @@
       "contextK": 262,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -1718,7 +1667,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1752,7 +1701,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -1769,7 +1718,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-3-27b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-3-27b/"
     },
@@ -1786,7 +1735,7 @@
       "contextK": 131,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-3-27b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-3-27b/"
     },
@@ -1803,7 +1752,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1820,7 +1769,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1837,7 +1786,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1854,7 +1803,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1871,7 +1820,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -1888,7 +1837,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1910,23 +1859,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
     {
-      "id": "baseten-glm-5-3-flash",
-      "provider": "baseten",
-      "providerName": "BaseTen",
-      "model": "GLM 5.3 Flash",
-      "modelSlug": "glm-5-3-flash",
-      "inputPer1M": 0.1155,
-      "outputPer1M": 0.385,
-      "cachedInputPer1M": 0.0231,
-      "blendedPer1M": 0.1829,
-      "contextK": 1049,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
-    },
-    {
       "id": "streamlake-deepseek-v4-1-flash-1017",
       "provider": "streamlake",
       "providerName": "StreamLake",
@@ -1939,7 +1871,7 @@
       "contextK": 1024,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -1973,7 +1905,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -1990,7 +1922,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2007,7 +1939,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2024,7 +1956,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2041,7 +1973,7 @@
       "contextK": 1049,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2058,7 +1990,7 @@
       "contextK": 1040,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -2075,7 +2007,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -2092,7 +2024,7 @@
       "contextK": 262,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -2109,7 +2041,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -2126,7 +2058,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -2143,7 +2075,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2160,7 +2092,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6-luna",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -2177,7 +2109,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2194,7 +2126,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2211,7 +2143,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2228,7 +2160,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-haiku-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2245,7 +2177,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6-luna",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -2262,7 +2194,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6-luna",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -2279,9 +2211,26 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6-luna",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
+    },
+    {
+      "id": "deepinfra-gemma-4-31b-it",
+      "provider": "deepinfra",
+      "providerName": "DeepInfra",
+      "model": "Gemma 4 31B IT",
+      "modelSlug": "gemma-4-31b-it",
+      "inputPer1M": 0.16,
+      "outputPer1M": 0.32,
+      "cachedInputPer1M": null,
+      "blendedPer1M": 0.2,
+      "contextK": 262,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
     {
       "id": "direct-inference-net-gpt-6-luna",
@@ -2296,7 +2245,7 @@
       "contextK": 922,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -2313,7 +2262,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-luna/"
     },
@@ -2330,7 +2279,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-haiku-5-5/"
     },
@@ -2381,7 +2330,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inceptron.io/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -2398,7 +2347,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2415,7 +2364,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2432,7 +2381,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -2449,7 +2398,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.friendli.ai/serverless/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2483,7 +2432,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -2500,7 +2449,7 @@
       "contextK": 1024,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -2517,7 +2466,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -2568,7 +2517,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2585,26 +2534,26 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
-      "id": "deepinfra-gemma-4-31b-it",
-      "provider": "deepinfra",
-      "providerName": "DeepInfra",
-      "model": "Gemma 4 31B IT",
-      "modelSlug": "gemma-4-31b-it",
-      "inputPer1M": 0.135,
-      "outputPer1M": 0.51,
-      "cachedInputPer1M": 0.075,
-      "blendedPer1M": 0.2288,
-      "contextK": 262,
-      "quantization": "fp4",
+      "id": "morph-deepseek-v4-1-flash-1017",
+      "provider": "morph",
+      "providerName": "Morph",
+      "model": "DeepSeek V4.1 Flash",
+      "modelSlug": "deepseek-v4-1-flash-1017",
+      "inputPer1M": 0.258,
+      "outputPer1M": 0.116,
+      "cachedInputPer1M": 0.021,
+      "blendedPer1M": 0.2225,
+      "contextK": 1049,
+      "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
     {
       "id": "akashml-gemma-4-31b-it",
@@ -2619,7 +2568,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2636,7 +2585,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -2653,7 +2602,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2670,7 +2619,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2687,7 +2636,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2704,7 +2653,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2721,7 +2670,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2738,7 +2687,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2755,7 +2704,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2772,7 +2721,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.friendli.ai/serverless/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2789,7 +2738,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -2806,7 +2755,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inceptron.io/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -2823,7 +2772,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-5-flash/"
     },
@@ -2840,7 +2789,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -2874,7 +2823,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -2891,7 +2840,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -2908,7 +2857,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -2925,7 +2874,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -2959,7 +2908,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -2976,7 +2925,7 @@
       "contextK": 131,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -3027,7 +2976,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -3044,7 +2993,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3.1-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -3061,7 +3010,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-26b-a4b-it/"
     },
@@ -3078,7 +3027,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -3095,7 +3044,7 @@
       "contextK": 1000,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -3112,7 +3061,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -3129,7 +3078,7 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -3146,7 +3095,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inceptron.io/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3197,7 +3146,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -3214,7 +3163,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -3236,23 +3185,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
     {
-      "id": "direct-morph-deepseek-v4-1-flash-1017",
-      "provider": "morph",
-      "providerName": "Morph",
-      "model": "DeepSeek V4.1 Flash 1017",
-      "modelSlug": "deepseek-v4-1-flash-1017",
-      "inputPer1M": 0.12,
-      "outputPer1M": 0.8,
-      "cachedInputPer1M": 0.008,
-      "blendedPer1M": 0.29,
-      "contextK": 1049,
-      "quantization": "fp8",
-      "region": "us",
-      "verifiedAt": "2026-12-16",
-      "sourceUrl": "https://morphllm.com/api/models/json?prices=list",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
-    },
-    {
       "id": "or-qwen3-coder-next",
       "provider": "openrouter",
       "providerName": "OpenRouter",
@@ -3265,7 +3197,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3-coder-next",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-coder-next/"
     },
@@ -3282,7 +3214,7 @@
       "contextK": 262,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3-coder-next",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-coder-next/"
     },
@@ -3299,7 +3231,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -3333,9 +3265,26 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "si",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.entrim.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
+    },
+    {
+      "id": "direct-io-net-gpt-oss-120b",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "gpt-oss-120b",
+      "modelSlug": "gpt-oss-120b",
+      "inputPer1M": 0.1948,
+      "outputPer1M": 0.636,
+      "cachedInputPer1M": 0.0974,
+      "blendedPer1M": 0.3051,
+      "contextK": 131,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
       "id": "direct-trusted-router-qwen3-coder-next",
@@ -3384,7 +3333,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.sambanova.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -3401,7 +3350,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3435,7 +3384,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3457,23 +3406,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
     {
-      "id": "direct-io-net-gpt-oss-120b",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "gpt-oss-120b",
-      "modelSlug": "gpt-oss-120b",
-      "inputPer1M": 0.22,
-      "outputPer1M": 0.732,
-      "cachedInputPer1M": 0.11,
-      "blendedPer1M": 0.348,
-      "contextK": 131,
-      "quantization": "fp4",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
-    },
-    {
       "id": "together-deepseek-v4-1-flash-1017",
       "provider": "together",
       "providerName": "Together AI",
@@ -3486,7 +3418,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3503,7 +3435,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -3520,7 +3452,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -3537,7 +3469,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3554,7 +3486,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3571,7 +3503,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -3605,7 +3537,7 @@
       "contextK": 524,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3/"
     },
@@ -3622,7 +3554,7 @@
       "contextK": 1024,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -3639,7 +3571,7 @@
       "contextK": 262,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -3656,7 +3588,7 @@
       "contextK": 262,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3/"
     },
@@ -3673,7 +3605,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -3690,7 +3622,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3707,7 +3639,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -3741,7 +3673,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3775,7 +3707,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -3792,7 +3724,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -3809,7 +3741,7 @@
       "contextK": 131,
       "quantization": "fp16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-oss-120b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
     },
@@ -3826,9 +3758,26 @@
       "contextK": 131,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-oss-120b/"
+    },
+    {
+      "id": "primeintellect-qwen3-8-27b",
+      "provider": "primeintellect",
+      "providerName": "PrimeIntellect",
+      "model": "Qwen3.8 27B",
+      "modelSlug": "qwen3-8-27b",
+      "inputPer1M": 0.051,
+      "outputPer1M": 1.667,
+      "cachedInputPer1M": 0.043,
+      "blendedPer1M": 0.455,
+      "contextK": 262,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
     {
       "id": "coreweave-qwen3-8-27b",
@@ -3843,7 +3792,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -3860,7 +3809,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3-coder",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-coder/"
     },
@@ -3877,7 +3826,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.deepinfra.com/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-coder/"
     },
@@ -3928,7 +3877,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -3979,7 +3928,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3/"
     },
@@ -3996,7 +3945,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -4013,7 +3962,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -4047,7 +3996,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3/"
     },
@@ -4081,7 +4030,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
@@ -4098,7 +4047,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.sambanova.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3-1-flash/"
     },
@@ -4132,7 +4081,7 @@
       "contextK": 524,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m3/"
     },
@@ -4149,7 +4098,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -4166,7 +4115,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -4183,7 +4132,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "fi",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -4200,24 +4149,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
-    },
-    {
-      "id": "primeintellect-qwen3-8-27b",
-      "provider": "primeintellect",
-      "providerName": "PrimeIntellect",
-      "model": "Qwen3.8 27B",
-      "modelSlug": "qwen3-8-27b",
-      "inputPer1M": 0.06,
-      "outputPer1M": 1.95,
-      "cachedInputPer1M": 0.05,
-      "blendedPer1M": 0.5325,
-      "contextK": 262,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4234,7 +4166,7 @@
       "contextK": 1024,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4251,7 +4183,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4268,7 +4200,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4285,9 +4217,26 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
+    },
+    {
+      "id": "baseten-deepseek-v4-1-flash-1214",
+      "provider": "baseten",
+      "providerName": "BaseTen",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "modelSlug": "deepseek-v4-1-flash-1214",
+      "inputPer1M": 0.325,
+      "outputPer1M": 1.3,
+      "cachedInputPer1M": 0.0065,
+      "blendedPer1M": 0.5688,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "direct-sambanova-gemma-4-31b-it",
@@ -4302,7 +4251,7 @@
       "contextK": 131,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.sambanova.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
     },
@@ -4319,7 +4268,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -4336,7 +4285,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4353,7 +4302,7 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4370,7 +4319,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flash",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3-flash/"
     },
@@ -4404,7 +4353,7 @@
       "contextK": 256,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-coder/"
     },
@@ -4421,7 +4370,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4477,6 +4426,23 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
     },
     {
+      "id": "baseten-deepseek-v4-1-flash-1017",
+      "provider": "baseten",
+      "providerName": "BaseTen",
+      "model": "DeepSeek V4.1 Flash",
+      "modelSlug": "deepseek-v4-1-flash-1017",
+      "inputPer1M": 0.39,
+      "outputPer1M": 1.56,
+      "cachedInputPer1M": 0.0091,
+      "blendedPer1M": 0.6825,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
+    },
+    {
       "id": "crusoe-qwen3-8-27b",
       "provider": "crusoe",
       "providerName": "Crusoe",
@@ -4489,7 +4455,7 @@
       "contextK": 262,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4523,7 +4489,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4540,7 +4506,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4557,7 +4523,7 @@
       "contextK": 66,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4591,26 +4557,9 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemma-4-31b-it",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemma-4-31b-it/"
-    },
-    {
-      "id": "or-glm-5-3",
-      "provider": "openrouter",
-      "providerName": "OpenRouter",
-      "model": "GLM 5.3",
-      "modelSlug": "glm-5-3",
-      "inputPer1M": 0.45,
-      "outputPer1M": 2,
-      "cachedInputPer1M": 0,
-      "blendedPer1M": 0.8375,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "global",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
     {
       "id": "deepinfra-glm-5-3",
@@ -4625,7 +4574,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4642,7 +4591,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4659,7 +4608,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4676,7 +4625,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "si",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.entrim.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4744,7 +4693,7 @@
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4761,7 +4710,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4812,7 +4761,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4846,7 +4795,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -4863,7 +4812,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -4880,7 +4829,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-large-4-0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-large-4-0/"
     },
@@ -4897,7 +4846,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/mistralai/mistral-large-4-0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/mistral-large-4-0/"
     },
@@ -4914,7 +4863,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4931,7 +4880,7 @@
       "contextK": 1044,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -4948,7 +4897,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -4982,7 +4931,7 @@
       "contextK": 66,
       "quantization": "fp16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
     },
@@ -4999,7 +4948,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inceptron.io/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5016,26 +4965,9 @@
       "contextK": 262,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-27b",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-27b/"
-    },
-    {
-      "id": "baseten-deepseek-v4-1-flash-1214-native-1048576-priority",
-      "provider": "baseten",
-      "providerName": "BaseTen",
-      "model": "DeepSeek V4.1 Flash 1214",
-      "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.65,
-      "outputPer1M": 2.6,
-      "cachedInputPer1M": 0.013,
-      "blendedPer1M": 1.1375,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
     {
       "id": "relace-glm-5-3",
@@ -5050,7 +4982,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5077,14 +5009,14 @@
       "providerName": "io.net",
       "model": "DeepSeek V4.1 Flash 1214",
       "modelSlug": "deepseek-v4-1-flash-1214",
-      "inputPer1M": 0.6722,
-      "outputPer1M": 2.689,
-      "cachedInputPer1M": 0.3361,
-      "blendedPer1M": 1.1764,
+      "inputPer1M": 0.6846,
+      "outputPer1M": 2.716,
+      "cachedInputPer1M": 0.3423,
+      "blendedPer1M": 1.1925,
       "contextK": 262,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1214/"
     },
@@ -5101,7 +5033,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://pass.wafer.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -5118,7 +5050,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5169,7 +5101,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5186,7 +5118,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5203,7 +5135,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -5220,7 +5152,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -5237,7 +5169,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -5254,7 +5186,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5271,7 +5203,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5288,26 +5220,26 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
     {
-      "id": "baseten-deepseek-v4-1-flash-1017-native-1048576-priority",
-      "provider": "baseten",
-      "providerName": "BaseTen",
-      "model": "DeepSeek V4.1 Flash",
-      "modelSlug": "deepseek-v4-1-flash-1017",
-      "inputPer1M": 0.78,
-      "outputPer1M": 3.12,
-      "cachedInputPer1M": 0.0182,
-      "blendedPer1M": 1.365,
+      "id": "wafer-deepseek-v4-pro-0813",
+      "provider": "wafer",
+      "providerName": "Wafer",
+      "model": "DeepSeek V4 Pro 0813",
+      "modelSlug": "deepseek-v4-pro-0813",
+      "inputPer1M": 0.9,
+      "outputPer1M": 2.6,
+      "cachedInputPer1M": 0.0873,
+      "blendedPer1M": 1.325,
       "contextK": 1049,
       "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-1-flash-1017/"
+      "region": "us",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
     {
       "id": "or-minimax-m4",
@@ -5322,7 +5254,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m4/"
     },
@@ -5339,7 +5271,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m4/"
     },
@@ -5373,7 +5305,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m4/"
     },
@@ -5390,9 +5322,26 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m4/"
+    },
+    {
+      "id": "morph-ergo-1-0",
+      "provider": "morph",
+      "providerName": "Morph",
+      "model": "Amazon Ergo 1.0",
+      "modelSlug": "ergo-1-0",
+      "inputPer1M": 0.934,
+      "outputPer1M": 2.732,
+      "cachedInputPer1M": 0.03,
+      "blendedPer1M": 1.3835,
+      "contextK": 1049,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
     {
       "id": "digitalocean-glm-5-3",
@@ -5407,26 +5356,9 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
-    },
-    {
-      "id": "morph-ergo-1-0",
-      "provider": "morph",
-      "providerName": "Morph",
-      "model": "Amazon Ergo 1.0",
-      "modelSlug": "ergo-1-0",
-      "inputPer1M": 1,
-      "outputPer1M": 2.673,
-      "cachedInputPer1M": 0.03,
-      "blendedPer1M": 1.4183,
-      "contextK": 1049,
-      "quantization": "fp4",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
     {
       "id": "or-step-5",
@@ -5441,7 +5373,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/stepfun/step-5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/step-5/"
     },
@@ -5458,7 +5390,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/stepfun/step-5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/step-5/"
     },
@@ -5475,7 +5407,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/step-5/"
     },
@@ -5495,23 +5427,6 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://api.greenpt.ai/v1/pricing",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-235b-a22b-instruct-2507/"
-    },
-    {
-      "id": "wafer-deepseek-v4-pro-0813",
-      "provider": "wafer",
-      "providerName": "Wafer",
-      "model": "DeepSeek V4 Pro 0813",
-      "modelSlug": "deepseek-v4-pro-0813",
-      "inputPer1M": 0.9,
-      "outputPer1M": 3.1,
-      "cachedInputPer1M": 0.0873,
-      "blendedPer1M": 1.45,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "us",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
     {
       "id": "direct-trusted-router-minimax-m4",
@@ -5543,7 +5458,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5560,7 +5475,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-hydrogen/"
     },
@@ -5577,7 +5492,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5594,7 +5509,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5611,7 +5526,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5628,7 +5543,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/amazon/ergo-1.0",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/ergo-1-0/"
     },
@@ -5645,7 +5560,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-helium",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-helium/"
     },
@@ -5667,6 +5582,57 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
     {
+      "id": "direct-io-net-deepseek-v4-pro",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "DeepSeek V4 Pro 0423",
+      "modelSlug": "deepseek-v4-pro",
+      "inputPer1M": 1.3056,
+      "outputPer1M": 2.5128,
+      "cachedInputPer1M": 0.6528,
+      "blendedPer1M": 1.6074,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
+    },
+    {
+      "id": "baseten-glm-5-3",
+      "provider": "baseten",
+      "providerName": "BaseTen",
+      "model": "GLM 5.3",
+      "modelSlug": "glm-5-3",
+      "inputPer1M": 1.078,
+      "outputPer1M": 3.388,
+      "cachedInputPer1M": 0.1078,
+      "blendedPer1M": 1.6555,
+      "contextK": 1049,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
+    },
+    {
+      "id": "morph-glm-5-4",
+      "provider": "morph",
+      "providerName": "Morph",
+      "model": "GLM-5.4",
+      "modelSlug": "glm-5-4",
+      "inputPer1M": 1.12,
+      "outputPer1M": 3.5,
+      "cachedInputPer1M": 0.18,
+      "blendedPer1M": 1.715,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
+    },
+    {
       "id": "direct-venice-minimax-m4",
       "provider": "venice",
       "providerName": "Venice",
@@ -5679,7 +5645,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/minimax-m4/"
     },
@@ -5696,7 +5662,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5730,7 +5696,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -5747,7 +5713,7 @@
       "contextK": 1000,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -5764,7 +5730,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -5781,7 +5747,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.friendli.ai/serverless/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -5798,26 +5764,9 @@
       "contextK": 1000,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
-    },
-    {
-      "id": "direct-io-net-deepseek-v4-pro",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "DeepSeek V4 Pro 0423",
-      "modelSlug": "deepseek-v4-pro",
-      "inputPer1M": 1.4717,
-      "outputPer1M": 2.9043,
-      "cachedInputPer1M": 0.7359,
-      "blendedPer1M": 1.8298,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
     {
       "id": "novita-deepseek-v4-pro-0813",
@@ -5849,7 +5798,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.pinference.ai/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -5866,26 +5815,26 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
     {
-      "id": "morph-kimi-k3-1-pro",
-      "provider": "morph",
-      "providerName": "Morph",
-      "model": "Kimi K3.1 Pro",
-      "modelSlug": "kimi-k3-1-pro",
-      "inputPer1M": 0.822,
-      "outputPer1M": 5.229,
-      "cachedInputPer1M": 0.1,
-      "blendedPer1M": 1.9238,
+      "id": "reka-ai-glm-5-4",
+      "provider": "reka-ai",
+      "providerName": "Reka AI",
+      "model": "GLM-5.4",
+      "modelSlug": "glm-5-4",
+      "inputPer1M": 1.2,
+      "outputPer1M": 4,
+      "cachedInputPer1M": 0.22,
+      "blendedPer1M": 1.9,
       "contextK": 1049,
-      "quantization": "fp8",
+      "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
     {
       "id": "together-glm-5-3",
@@ -5900,26 +5849,9 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
-    },
-    {
-      "id": "morph-glm-5-4",
-      "provider": "morph",
-      "providerName": "Morph",
-      "model": "GLM-5.4",
-      "modelSlug": "glm-5-4",
-      "inputPer1M": 1.12,
-      "outputPer1M": 4.4,
-      "cachedInputPer1M": 0.18,
-      "blendedPer1M": 1.94,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
     {
       "id": "coreweave-deepseek-v4-pro-0813",
@@ -5934,7 +5866,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -5985,7 +5917,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6002,7 +5934,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6019,7 +5951,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6036,7 +5968,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6070,7 +6002,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6087,7 +6019,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6104,7 +6036,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6121,25 +6053,8 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
-    },
-    {
-      "id": "direct-io-net-deepseek-v4-pro-0813",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "DeepSeek V4 Pro 0813",
-      "modelSlug": "deepseek-v4-pro-0813",
-      "inputPer1M": 1.248,
-      "outputPer1M": 4.252,
-      "cachedInputPer1M": 0.624,
-      "blendedPer1M": 1.999,
-      "contextK": 1049,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
     {
@@ -6155,7 +6070,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -6172,7 +6087,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-spark-open",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6189,7 +6104,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-spark-open",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6206,7 +6121,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-spark-open",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6223,7 +6138,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-spark-open",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6240,7 +6155,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/meta/muse-spark-open",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6277,6 +6192,40 @@
       "verifiedAt": "2026-12-28",
       "sourceUrl": "https://api.greenpt.ai/v1/pricing",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
+    },
+    {
+      "id": "wafer-kimi-k3-1-pro",
+      "provider": "wafer",
+      "providerName": "Wafer",
+      "model": "Kimi K3.1 Pro",
+      "modelSlug": "kimi-k3-1-pro",
+      "inputPer1M": 0.54,
+      "outputPer1M": 6.5,
+      "cachedInputPer1M": 0.117,
+      "blendedPer1M": 2.03,
+      "contextK": 1049,
+      "quantization": null,
+      "region": "us",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
+    },
+    {
+      "id": "sail-research-kimi-k3-1-pro",
+      "provider": "sail-research",
+      "providerName": "Sail Research",
+      "model": "Kimi K3.1 Pro",
+      "modelSlug": "kimi-k3-1-pro",
+      "inputPer1M": 0.54,
+      "outputPer1M": 6.5,
+      "cachedInputPer1M": 0.11,
+      "blendedPer1M": 2.03,
+      "contextK": 1049,
+      "quantization": "fp4",
+      "region": "us",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
     {
       "id": "direct-greenpt-glm-5-2",
@@ -6330,6 +6279,23 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
     {
+      "id": "morph-kimi-k3-1-pro",
+      "provider": "morph",
+      "providerName": "Morph",
+      "model": "Kimi K3.1 Pro",
+      "modelSlug": "kimi-k3-1-pro",
+      "inputPer1M": 0.88,
+      "outputPer1M": 5.7,
+      "cachedInputPer1M": 0.108,
+      "blendedPer1M": 2.085,
+      "contextK": 1049,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
+    },
+    {
       "id": "direct-trusted-router-deepseek-v4-pro-0813",
       "provider": "trusted-router",
       "providerName": "TrustedRouter",
@@ -6376,7 +6342,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -6393,7 +6359,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.deepinfra.com/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-max/"
     },
@@ -6410,7 +6376,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-max/"
     },
@@ -6444,7 +6410,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-max",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-max/"
     },
@@ -6461,7 +6427,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-max",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen4-max/"
     },
@@ -6478,7 +6444,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6495,7 +6461,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6512,7 +6478,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6529,7 +6495,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.friendli.ai/serverless/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6546,7 +6512,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6563,7 +6529,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6580,7 +6546,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6597,7 +6563,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6614,7 +6580,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6631,7 +6597,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6648,7 +6614,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6665,7 +6631,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6682,9 +6648,43 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
+    },
+    {
+      "id": "venice-glm-5-4",
+      "provider": "venice",
+      "providerName": "Venice",
+      "model": "GLM-5.4",
+      "modelSlug": "glm-5-4",
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "cachedInputPer1M": 0.26,
+      "blendedPer1M": 2.15,
+      "contextK": 1000,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
+    },
+    {
+      "id": "direct-io-net-deepseek-v4-pro-0813",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "DeepSeek V4 Pro 0813",
+      "modelSlug": "deepseek-v4-pro-0813",
+      "inputPer1M": 1.442,
+      "outputPer1M": 4.356,
+      "cachedInputPer1M": 0.721,
+      "blendedPer1M": 2.1705,
+      "contextK": 1049,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
     {
       "id": "or-kimi-k3-1-pro",
@@ -6699,7 +6699,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -6750,7 +6750,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -6772,21 +6772,21 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
     {
-      "id": "wafer-kimi-k3-1-pro",
-      "provider": "wafer",
-      "providerName": "Wafer",
-      "model": "Kimi K3.1 Pro",
-      "modelSlug": "kimi-k3-1-pro",
-      "inputPer1M": 0.54,
-      "outputPer1M": 8.1,
-      "cachedInputPer1M": 0.15,
-      "blendedPer1M": 2.43,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "us",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
+      "id": "direct-io-net-glm-5-3",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "GLM 5.3",
+      "modelSlug": "glm-5-3",
+      "inputPer1M": 1.5988,
+      "outputPer1M": 5.0248,
+      "cachedInputPer1M": 0.7994,
+      "blendedPer1M": 2.4553,
+      "contextK": 262,
+      "quantization": "fp8",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
     {
       "id": "alibaba-cloud-glm-5-4",
@@ -6801,7 +6801,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-4/"
     },
@@ -6818,7 +6818,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro-0813/"
     },
@@ -6835,7 +6835,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/muse-spark-open/"
     },
@@ -6852,26 +6852,9 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
-    },
-    {
-      "id": "direct-io-net-glm-5-3",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "GLM 5.3",
-      "modelSlug": "glm-5-3",
-      "inputPer1M": 1.6618,
-      "outputPer1M": 5.2228,
-      "cachedInputPer1M": 0.8309,
-      "blendedPer1M": 2.5521,
-      "contextK": 262,
-      "quantization": "fp8",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
     {
       "id": "bedrock-glm-5-3",
@@ -6886,7 +6869,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6903,7 +6886,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://morphllm.com/api/models/json?prices=list",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6937,7 +6920,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/deepseek-v4-pro/"
     },
@@ -6971,7 +6954,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -6988,7 +6971,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -7005,26 +6988,9 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
-    },
-    {
-      "id": "wafer-kimi-k3",
-      "provider": "wafer",
-      "providerName": "Wafer",
-      "model": "Kimi K3",
-      "modelSlug": "kimi-k3",
-      "inputPer1M": 0.398,
-      "outputPer1M": 10.656,
-      "cachedInputPer1M": 0.187,
-      "blendedPer1M": 2.9625,
-      "contextK": 1049,
-      "quantization": null,
-      "region": "us",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
     {
       "id": "or-qwen3-8-max-0902",
@@ -7039,7 +7005,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-max-0902",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-max-0902/"
     },
@@ -7056,7 +7022,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -7073,7 +7039,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/qwen/qwen3.8-max-0902",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/qwen3-8-max-0902/"
     },
@@ -7107,7 +7073,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-hydrogen/"
     },
@@ -7124,7 +7090,7 @@
       "contextK": 500,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/x-ai/grok-4.7",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/grok-4-7/"
     },
@@ -7141,7 +7107,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-neon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-neon/"
     },
@@ -7158,7 +7124,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-hydrogen/"
     },
@@ -7175,7 +7141,7 @@
       "contextK": 500,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/x-ai/grok-4.7",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/grok-4-7/"
     },
@@ -7192,7 +7158,7 @@
       "contextK": 500,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/x-ai/grok-4.7",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/grok-4-7/"
     },
@@ -7209,7 +7175,7 @@
       "contextK": 500,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/x-ai/grok-4.7",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/grok-4-7/"
     },
@@ -7226,7 +7192,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-hydrogen/"
     },
@@ -7243,7 +7209,7 @@
       "contextK": 500,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/grok-4-7/"
     },
@@ -7294,7 +7260,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-helium",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-helium/"
     },
@@ -7311,7 +7277,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-helium",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-helium/"
     },
@@ -7328,26 +7294,26 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-helium/"
     },
     {
-      "id": "sail-research-kimi-k3-1-pro",
-      "provider": "sail-research",
-      "providerName": "Sail Research",
-      "model": "Kimi K3.1 Pro",
-      "modelSlug": "kimi-k3-1-pro",
-      "inputPer1M": 1.2,
-      "outputPer1M": 8.5,
-      "cachedInputPer1M": 0.05,
-      "blendedPer1M": 3.025,
+      "id": "wafer-kimi-k3",
+      "provider": "wafer",
+      "providerName": "Wafer",
+      "model": "Kimi K3",
+      "modelSlug": "kimi-k3",
+      "inputPer1M": 0.517,
+      "outputPer1M": 10.656,
+      "cachedInputPer1M": 0.243,
+      "blendedPer1M": 3.0518,
       "contextK": 1049,
-      "quantization": "fp4",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
+      "quantization": null,
+      "region": "us",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
     {
       "id": "direct-trusted-router-gemini-4-hydrogen",
@@ -7396,7 +7362,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-hydrogen/"
     },
@@ -7413,7 +7379,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-helium/"
     },
@@ -7447,7 +7413,7 @@
       "contextK": 1049,
       "quantization": "bf16",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7464,7 +7430,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7481,7 +7447,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7515,7 +7481,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7532,7 +7498,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7549,7 +7515,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7583,7 +7549,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "fi",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7600,7 +7566,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7617,7 +7583,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7634,7 +7600,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7651,7 +7617,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7668,7 +7634,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7685,7 +7651,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7702,7 +7668,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7719,7 +7685,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7736,7 +7702,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7753,7 +7719,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7770,7 +7736,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7787,7 +7753,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7804,7 +7770,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7821,7 +7787,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7838,7 +7804,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-carbon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-carbon/"
     },
@@ -7855,7 +7821,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-sol/"
     },
@@ -7872,7 +7838,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-sonnet-5-5/"
     },
@@ -7923,7 +7889,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7940,7 +7906,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -7957,7 +7923,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8008,7 +7974,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.sambanova.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/glm-5-3/"
     },
@@ -8025,7 +7991,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8042,7 +8008,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -8059,7 +8025,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -8144,7 +8110,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8161,9 +8127,26 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
+    },
+    {
+      "id": "direct-io-net-kimi-k3-1-pro",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "Kimi K3.1 Pro",
+      "modelSlug": "kimi-k3-1-pro",
+      "inputPer1M": 2.4902,
+      "outputPer1M": 14,
+      "cachedInputPer1M": 1.2451,
+      "blendedPer1M": 5.3677,
+      "contextK": 1049,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
     {
       "id": "direct-morph-kimi-k3",
@@ -8178,7 +8161,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://morphllm.com/api/models/json?prices=list",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8195,7 +8178,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.deepinfra.com/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8217,23 +8200,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
     {
-      "id": "direct-io-net-kimi-k3-1-pro",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "Kimi K3.1 Pro",
-      "modelSlug": "kimi-k3-1-pro",
-      "inputPer1M": 2.9802,
-      "outputPer1M": 14.7,
-      "cachedInputPer1M": 1.4901,
-      "blendedPer1M": 5.9101,
-      "contextK": 1049,
-      "quantization": "fp4",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
-    },
-    {
       "id": "bedrock-kimi-k3",
       "provider": "bedrock",
       "providerName": "Amazon Bedrock",
@@ -8246,7 +8212,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8263,7 +8229,7 @@
       "contextK": 1049,
       "quantization": "fp4",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8280,7 +8246,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8297,7 +8263,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8314,7 +8280,7 @@
       "contextK": 1049,
       "quantization": "fp8",
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8331,7 +8297,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.novita.ai/openai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8348,7 +8314,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8365,7 +8331,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-neon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-neon/"
     },
@@ -8382,7 +8348,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-neon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-neon/"
     },
@@ -8399,7 +8365,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-neon/"
     },
@@ -8455,23 +8421,6 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
     {
-      "id": "direct-io-net-kimi-k3",
-      "provider": "io-net",
-      "providerName": "io.net",
-      "model": "Kimi K3",
-      "modelSlug": "kimi-k3",
-      "inputPer1M": 3.134,
-      "outputPer1M": 17.4,
-      "cachedInputPer1M": 1.567,
-      "blendedPer1M": 6.7005,
-      "contextK": 1049,
-      "quantization": "fp4",
-      "region": "unspecified",
-      "verifiedAt": "2026-12-29",
-      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
-      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
-    },
-    {
       "id": "alibaba-cloud-kimi-k3",
       "provider": "alibaba-cloud",
       "providerName": "Alibaba Cloud",
@@ -8484,7 +8433,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8506,6 +8455,23 @@
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
     {
+      "id": "direct-io-net-kimi-k3",
+      "provider": "io-net",
+      "providerName": "io.net",
+      "model": "Kimi K3",
+      "modelSlug": "kimi-k3",
+      "inputPer1M": 3.66,
+      "outputPer1M": 18.3,
+      "cachedInputPer1M": 1.83,
+      "blendedPer1M": 7.32,
+      "contextK": 1049,
+      "quantization": "fp4",
+      "region": "unspecified",
+      "verifiedAt": "2026-12-30",
+      "sourceUrl": "https://api.intelligence.io.solutions/api/v1/models",
+      "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
+    },
+    {
       "id": "direct-venice-kimi-k3",
       "provider": "venice",
       "providerName": "Venice",
@@ -8518,7 +8484,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3/"
     },
@@ -8535,7 +8501,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-neon/"
     },
@@ -8552,7 +8518,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "us",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/kimi-k3-1-pro/"
     },
@@ -8569,7 +8535,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-carbon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-carbon/"
     },
@@ -8586,7 +8552,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8603,7 +8569,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8620,7 +8586,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8637,7 +8603,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8654,7 +8620,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.5",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8671,7 +8637,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/google/gemini-4-carbon",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-carbon/"
     },
@@ -8688,7 +8654,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8705,7 +8671,7 @@
       "contextK": 1049,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-carbon/"
     },
@@ -8722,7 +8688,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-opus-5-5/"
     },
@@ -8807,7 +8773,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gemini-4-carbon/"
     },
@@ -8824,7 +8790,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8841,7 +8807,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-fable-5-2/"
     },
@@ -8858,7 +8824,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-fable-5-2/"
     },
@@ -8875,7 +8841,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-fable-5-2/"
     },
@@ -8892,7 +8858,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8909,7 +8875,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8926,7 +8892,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8943,7 +8909,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8960,7 +8926,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -8977,7 +8943,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.venice.ai/api/v1/models?type=text",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-fable-5-2/"
     },
@@ -9028,7 +8994,7 @@
       "contextK": 922,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-2-astra/"
     },
@@ -9045,7 +9011,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9062,7 +9028,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "global",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-mythos-5.2",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-mythos-5-2/"
     },
@@ -9079,7 +9045,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9096,7 +9062,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9113,7 +9079,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9130,7 +9096,7 @@
       "contextK": 922,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.inference.net/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9147,7 +9113,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://cloud-api.near.ai/v1/models",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9164,7 +9130,7 @@
       "contextK": 1050,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/gpt-6-3-astra/"
     },
@@ -9215,7 +9181,7 @@
       "contextK": 1000,
       "quantization": null,
       "region": "unspecified",
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
       "offersNinjaUrl": "https://offers.ninja/inference/cheapest/claude-fable-5-2/"
     }

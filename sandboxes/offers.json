@@ -20,7 +20,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-10",
       "exampleHourUsd": 0.004,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -30,7 +30,7 @@
       "providerName": "Lizard",
       "name": "Lizard nano",
       "exampleHourUsd": 0.004,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -40,7 +40,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-20",
       "exampleHourUsd": 0.008,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -50,7 +50,7 @@
       "providerName": "Lizard",
       "name": "Lizard mini",
       "exampleHourUsd": 0.0081,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -60,7 +60,7 @@
       "providerName": "Upstash Box",
       "name": "Upstash Box small keep-alive",
       "exampleHourUsd": 0.0111,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://upstash.com/pricing/box.md",
       "offersNinjaUrl": "https://offers.ninja/provider/upstash/"
     },
@@ -70,7 +70,7 @@
       "providerName": "Lizard",
       "name": "Lizard small",
       "exampleHourUsd": 0.0162,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -80,7 +80,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-50",
       "exampleHourUsd": 0.017,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -90,7 +90,7 @@
       "providerName": "Boat",
       "name": "small",
       "exampleHourUsd": 0.018,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://docs.boat.dev/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/boat/"
     },
@@ -100,7 +100,7 @@
       "providerName": "Upstash Box",
       "name": "Upstash Box medium keep-alive",
       "exampleHourUsd": 0.0222,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://upstash.com/pricing/box.md",
       "offersNinjaUrl": "https://offers.ninja/provider/upstash/"
     },
@@ -120,7 +120,7 @@
       "providerName": "Beam",
       "name": "Beam Sandbox spot",
       "exampleHourUsd": 0.0234,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.beam.cloud/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/beam/"
     },
@@ -130,7 +130,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-100-1",
       "exampleHourUsd": 0.025,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -150,7 +150,7 @@
       "providerName": "Lizard",
       "name": "Lizard medium",
       "exampleHourUsd": 0.0324,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -160,7 +160,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-100-2",
       "exampleHourUsd": 0.033,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -170,7 +170,7 @@
       "providerName": "InstaBox",
       "name": "InstaBox 4 vCPU / 8 GiB",
       "exampleHourUsd": 0.034,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://instabox.sh/docs/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/instabox/"
     },
@@ -180,7 +180,7 @@
       "providerName": "Boat",
       "name": "default",
       "exampleHourUsd": 0.036,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://docs.boat.dev/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/boat/"
     },
@@ -190,7 +190,7 @@
       "providerName": "Upstash Box",
       "name": "Upstash Box large keep-alive",
       "exampleHourUsd": 0.0444,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://upstash.com/pricing/box.md",
       "offersNinjaUrl": "https://offers.ninja/provider/upstash/"
     },
@@ -250,7 +250,7 @@
       "providerName": "Sprites",
       "name": "Sprites Compute",
       "exampleHourUsd": 0.0604,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://fly.io/pricing/",
       "offersNinjaUrl": "https://offers.ninja/provider/sprites/"
     },
@@ -260,7 +260,7 @@
       "providerName": "Lizard",
       "name": "Lizard large",
       "exampleHourUsd": 0.0648,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -270,7 +270,7 @@
       "providerName": "Beam",
       "name": "Beam Sandbox shared",
       "exampleHourUsd": 0.066,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.beam.cloud/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/beam/"
     },
@@ -280,7 +280,7 @@
       "providerName": "Superserve",
       "name": "Superserve default sandbox",
       "exampleHourUsd": 0.0666,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://api.superserve.ai/billing/pricing/public",
       "offersNinjaUrl": "https://offers.ninja/provider/superserve/"
     },
@@ -290,7 +290,7 @@
       "providerName": "HopX",
       "name": "HopX 1 vCPU / 1 GB reference",
       "exampleHourUsd": 0.0666,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://hopx.ai/pricing/",
       "offersNinjaUrl": "https://offers.ninja/provider/hopx/"
     },
@@ -310,7 +310,7 @@
       "providerName": "Docker",
       "name": "Docker Sandboxes Micro",
       "exampleHourUsd": 0.07,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.docker.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/docker/"
     },
@@ -330,7 +330,7 @@
       "providerName": "Cloudflare Workers AI",
       "name": "Cloudflare Containers standard-1",
       "exampleHourUsd": 0.074,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://developers.cloudflare.com/containers/platform/pricing/",
       "offersNinjaUrl": "https://offers.ninja/provider/cloudflare/"
     },
@@ -340,7 +340,7 @@
       "providerName": "CodeSandbox",
       "name": "CodeSandbox SDK Pico",
       "exampleHourUsd": 0.0743,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://codesandbox.stream/docs/sdk/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/codesandbox/"
     },
@@ -360,7 +360,7 @@
       "providerName": "Modal",
       "name": "Modal Functions (standard)",
       "exampleHourUsd": 0.0791,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://modal.com/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/modal/"
     },
@@ -370,7 +370,7 @@
       "providerName": "Platinum",
       "name": "Platinum 2 vCPU / 2 GiB reference",
       "exampleHourUsd": 0.0864,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.platinum.dev/docs/billing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/platinum/"
     },
@@ -380,7 +380,7 @@
       "providerName": "Vercel",
       "name": "Vercel Sandbox default (10% CPU reference)",
       "exampleHourUsd": 0.1104,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://vercel.com/docs/sandbox/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/vercel/"
     },
@@ -400,7 +400,7 @@
       "providerName": "Lizard",
       "name": "Lizard big",
       "exampleHourUsd": 0.1296,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://lizard.build/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/lizard/"
     },
@@ -410,7 +410,7 @@
       "providerName": "Docker",
       "name": "Docker Sandboxes Small",
       "exampleHourUsd": 0.14,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.docker.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/docker/"
     },
@@ -420,7 +420,7 @@
       "providerName": "CodeSandbox",
       "name": "CodeSandbox SDK Nano",
       "exampleHourUsd": 0.1486,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://codesandbox.stream/docs/sdk/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/codesandbox/"
     },
@@ -450,7 +450,7 @@
       "providerName": "E2B",
       "name": "E2B Sandbox",
       "exampleHourUsd": 0.1656,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://e2b.dev/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/e2b/"
     },
@@ -470,7 +470,7 @@
       "providerName": "Beam",
       "name": "Beam Sandbox performance",
       "exampleHourUsd": 0.18,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.beam.cloud/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/beam/"
     },
@@ -490,7 +490,7 @@
       "providerName": "boxd",
       "name": "boxd default (full-use reference)",
       "exampleHourUsd": 0.206,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://boxd.sh/pricing?currency=usd",
       "offersNinjaUrl": "https://offers.ninja/provider/boxd/"
     },
@@ -500,7 +500,7 @@
       "providerName": "BaseTen",
       "name": "Baseten Sandbox 2 vCPU / 4 GB",
       "exampleHourUsd": 0.2154,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://docs.baseten.co/deployment/resources.md",
       "offersNinjaUrl": "https://offers.ninja/provider/baseten/"
     },
@@ -510,7 +510,7 @@
       "providerName": "Modal",
       "name": "Modal Sandbox (non-preemptible)",
       "exampleHourUsd": 0.238,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://modal.com/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/modal/"
     },
@@ -520,7 +520,7 @@
       "providerName": "Freestyle",
       "name": "Freestyle default VM",
       "exampleHourUsd": 0.2645,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://www.freestyle.sh/docs/vms/pricing-and-limits.md",
       "offersNinjaUrl": "https://offers.ninja/provider/freestyle/"
     },
@@ -530,7 +530,7 @@
       "providerName": "CodeSandbox",
       "name": "CodeSandbox SDK Micro",
       "exampleHourUsd": 0.2972,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://codesandbox.stream/docs/sdk/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/codesandbox/"
     },
@@ -550,7 +550,7 @@
       "providerName": "Blaxel",
       "name": "Blaxel 8 GB sandbox",
       "exampleHourUsd": 0.3312,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://blaxel.ai/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/blaxel/"
     },
@@ -560,7 +560,7 @@
       "providerName": "Luxor Agent Cloud",
       "name": "Luxor Starter 4 cores / 8 GB",
       "exampleHourUsd": 0.3312,
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2026-12-30",
       "sourceUrl": "https://luxor.ai/docs/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/tenki/"
     }
