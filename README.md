@@ -5,7 +5,7 @@
 
 Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastructure pricing, exported daily from **[offers.ninja](https://offers.ninja/)**.
 
-- **Last updated:** `2026-12-29`
+- **Last updated:** `2026-12-30`
 - **Coverage:** **227** providers · **1814** VPS plans · **274** in-stock dedicated servers (330 tracked) · **554** GPU routes · **542** deduplicated LLM API routes (751 regional variants) · **56** agent sandboxes · **88** verified free-credit programs
 - **Interactive web index, TCO calculators & comparisons:** [https://offers.ninja](https://offers.ninja/)
 - **Live JSON/CSV API:** [https://offers.ninja/data/manifest.json](https://offers.ninja/data/manifest.json)
@@ -13,7 +13,7 @@ Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastru
 - **Kaggle mirror:** [Open Compute Price Index on Kaggle](https://www.kaggle.com/datasets/jan64346/open-compute-price-index-vps-gpu-and-llm-apis)
 - **Methodology & verification rules:** [https://offers.ninja/methodology/](https://offers.ninja/methodology/)
 
-## Key Market Numbers (2026-12-29)
+## Key Market Numbers (2026-12-30)
 
 - **Median VPS RAM cost:** $2.38/GB RAM/month
 - **Cheapest verified VPS:** Khanwebhost 256 MB NAT FR ($0.44/mo)

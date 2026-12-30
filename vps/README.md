@@ -1,6 +1,6 @@
 # VPS Pricing Dataset
 
-Updated: **2026-12-29** · **1814** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
+Updated: **2026-12-30** · **1814** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
 
 ## RAM-Tier Medians
 

@@ -1,6 +1,6 @@
 # AI Agent Sandbox Pricing Dataset
 
-Updated: **2026-12-29** · **56** verified routes · Live table: [https://offers.ninja/sandboxes/](https://offers.ninja/sandboxes/)
+Updated: **2026-12-30** · **56** verified routes · Live table: [https://offers.ninja/sandboxes/](https://offers.ninja/sandboxes/)
 
 | Provider | Plan | Example $/hr | Verified |
 |---|---|---:|---|
