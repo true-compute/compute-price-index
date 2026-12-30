@@ -6,13 +6,13 @@ Updated: **2026-12-30** · **1867** verified rankable plans · Full interactive 
 
 | RAM | Median / mo | Offers | Providers |
 |---:|---:|---:|---:|
-| 1 GB | $2.66 | 90 | 38 |
+| 1 GB | $2.65 | 90 | 38 |
 | 2 GB | $4.99 | 176 | 64 |
-| 4 GB | $9.59 | 267 | 79 |
+| 4 GB | $9.53 | 267 | 79 |
 | 8 GB | $15.99 | 294 | 77 |
 | 16 GB | $40.00 | 272 | 68 |
-| 32 GB | $69.64 | 156 | 52 |
-| 64 GB | $123.79 | 105 | 34 |
+| 32 GB | $69.43 | 156 | 52 |
+| 64 GB | $123.03 | 105 | 34 |
 
 ## Top 25 Lowest-Priced VPS Plans
 
@@ -20,8 +20,8 @@ Updated: **2026-12-30** · **1867** verified rankable plans · Full interactive 
 |---|---|---:|---:|---:|---:|---:|---|---|
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 256 MB NAT FR | $0.44 | $1.77 | 1 | 0.25 GB | 5 GB | year | global |
 | [Scaleway](https://offers.ninja/provider/scaleway/) | STARDUST1-S | $0.47 | $0.47 | 1 | 1 GB | 0 GB | month | fr-par-1 |
-| [DeluxHost](https://offers.ninja/provider/deluxhost/) | GAMMA Series \| Intel Xeon E5 | $0.49 | $0.98 | 1 | 0.5 GB | 5 GB | year | global |
-| [DeluxHost](https://offers.ninja/provider/deluxhost/) | BETA Series \| Intel Xeon Gold | $0.49 | $0.98 | 1 | 0.5 GB | 5 GB | year | global |
+| [DeluxHost](https://offers.ninja/provider/deluxhost/) | GAMMA Series \| Intel Xeon E5 | $0.49 | $0.97 | 1 | 0.5 GB | 5 GB | year | global |
+| [DeluxHost](https://offers.ninja/provider/deluxhost/) | BETA Series \| Intel Xeon Gold | $0.49 | $0.97 | 1 | 0.5 GB | 5 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | FR-NAT-KVM-1024MB | $0.58 | $0.58 | 1 | 1 GB | 10 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 512 MB (SG,JP,HK,SA,SE,PK) | $0.58 | $1.17 | 1 | 0.5 GB | 5 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 512 MB NAT VPS | $0.58 | $1.17 | 1 | 0.5 GB | 5 GB | year | global |
