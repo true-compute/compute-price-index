@@ -1,18 +1,18 @@
 # VPS Pricing Dataset
 
-Updated: **2026-12-31** · **1866** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
+Updated: **2026-12-31** · **1861** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
 
 ## RAM-Tier Medians
 
 | RAM | Median / mo | Offers | Providers |
 |---:|---:|---:|---:|
 | 1 GB | $2.65 | 89 | 38 |
-| 2 GB | $4.99 | 177 | 63 |
-| 4 GB | $9.53 | 268 | 78 |
+| 2 GB | $5.00 | 175 | 63 |
+| 4 GB | $9.52 | 268 | 78 |
 | 8 GB | $15.99 | 291 | 76 |
-| 16 GB | $40.13 | 272 | 68 |
-| 32 GB | $79.99 | 155 | 52 |
-| 64 GB | $119.61 | 106 | 34 |
+| 16 GB | $40.00 | 271 | 68 |
+| 32 GB | $79.99 | 153 | 52 |
+| 64 GB | $119.48 | 106 | 34 |
 
 ## Top 25 Lowest-Priced VPS Plans
 
@@ -27,7 +27,7 @@ Updated: **2026-12-31** · **1866** verified rankable plans · Full interactive 
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 512 MB NAT VPS | $0.58 | $1.17 | 1 | 0.5 GB | 5 GB | year | global |
 | [Centrixnodes](https://offers.ninja/provider/centrixnodes/) | LET-IPv6 512MB | $0.58 | $1.17 | 1 | 0.5 GB | 15 GB | year | global |
 | [Pawnhoster](https://offers.ninja/provider/pawnhoster/) | LXC-NAT | $0.58 | $1.17 | 1 | 0.5 GB | 10 GB | year | global |
-| [DeluxHost](https://offers.ninja/provider/deluxhost/) | DELTA Series \| AMD Ryzen 9 | $0.62 | $1.24 | 1 | 0.5 GB | 5 GB | year | global |
+| [DeluxHost](https://offers.ninja/provider/deluxhost/) | DELTA Series \| AMD Ryzen 9 | $0.62 | $1.23 | 1 | 0.5 GB | 5 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | Canada 1024MB NAt | $0.67 | $0.67 | 1 | 1 GB | 5 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | Canada HAproxy 512Mb | $0.69 | $1.38 | 1 | 0.5 GB | 5 GB | year | global |
 | [DeluxHost](https://offers.ninja/provider/deluxhost/) | ALPHA Series \| Intel Xeon E5 | $0.71 | $0.71 | 1 | 1 GB | 10 GB | year | global |
