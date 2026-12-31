@@ -1,6 +1,6 @@
 # LLM API Inference Pricing Dataset
 
-Updated: **2026-12-30** · **540** deduplicated routes (759 total regional variants) · Full interactive table: [https://offers.ninja/inference/](https://offers.ninja/inference/)
+Updated: **2026-12-31** · **540** deduplicated routes (759 total regional variants) · Full interactive table: [https://offers.ninja/inference/](https://offers.ninja/inference/)
 
 ## Top 25 Lowest Blended-Cost Routes (3:1 Input:Output)
 

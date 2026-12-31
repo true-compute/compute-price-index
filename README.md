@@ -5,17 +5,17 @@
 
 Auto-updated, affiliate-free structured dataset of verified cloud & AI infrastructure pricing, exported daily from **[offers.ninja](https://offers.ninja/)**.
 
-- **Last updated:** `2026-12-30`
-- **Coverage:** **229** providers · **1867** VPS plans · **304** in-stock dedicated servers (360 tracked) · **554** GPU routes · **540** deduplicated LLM API routes (759 regional variants) · **60** agent sandboxes · **88** verified free-credit programs
+- **Last updated:** `2026-12-31`
+- **Coverage:** **229** providers · **1851** VPS plans · **304** in-stock dedicated servers (360 tracked) · **554** GPU routes · **540** deduplicated LLM API routes (759 regional variants) · **60** agent sandboxes · **88** verified free-credit programs
 - **Interactive web index, TCO calculators & comparisons:** [https://offers.ninja](https://offers.ninja/)
 - **Live JSON/CSV API:** [https://offers.ninja/data/manifest.json](https://offers.ninja/data/manifest.json)
 - **Permanent academic DOI (CERN Zenodo):** [10.5281/zenodo.25759225](https://doi.org/10.5281/zenodo.25759225)
 - **Kaggle mirror:** [Open Compute Price Index on Kaggle](https://www.kaggle.com/datasets/jan64346/open-compute-price-index-vps-gpu-and-llm-apis)
 - **Methodology & verification rules:** [https://offers.ninja/methodology/](https://offers.ninja/methodology/)
 
-## Key Market Numbers (2026-12-30)
+## Key Market Numbers (2026-12-31)
 
-- **Median VPS RAM cost:** $2.34/GB RAM/month
+- **Median VPS RAM cost:** $2.38/GB RAM/month
 - **Cheapest verified VPS:** Khanwebhost 256 MB NAT FR ($0.44/mo)
 - **Cheapest verified 4 GB RAM VPS:** Smokyhosts IDay vps.4 ($2.22/mo)
 - **NVIDIA H100 hourly spread:** $1.99/hr to $6.98/hr (median $3.46/hr across 42 routes)
