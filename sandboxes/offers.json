@@ -20,7 +20,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-10",
       "exampleHourUsd": 0.004,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -40,7 +40,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-20",
       "exampleHourUsd": 0.008,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -90,7 +90,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-50",
       "exampleHourUsd": 0.017,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -120,7 +120,7 @@
       "providerName": "Orgo",
       "name": "Small",
       "exampleHourUsd": 0.023,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://orgo.ai/",
       "offersNinjaUrl": "https://offers.ninja/provider/orgo/"
     },
@@ -150,7 +150,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-100-1",
       "exampleHourUsd": 0.025,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -160,7 +160,7 @@
       "providerName": "Tensorlake",
       "name": "Tensorlake default (20% CPU floor)",
       "exampleHourUsd": 0.029,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://docs.tensorlake.ai/platform/billing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/tensorlake/"
     },
@@ -180,7 +180,7 @@
       "providerName": "Northflank",
       "name": "Northflank nf-compute-100-2",
       "exampleHourUsd": 0.033,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.northflank.com/v1/plans",
       "offersNinjaUrl": "https://offers.ninja/provider/northflank/"
     },
@@ -260,7 +260,7 @@
       "providerName": "Orgo",
       "name": "Medium",
       "exampleHourUsd": 0.055,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://orgo.ai/",
       "offersNinjaUrl": "https://offers.ninja/provider/orgo/"
     },
@@ -280,7 +280,7 @@
       "providerName": "Sprites",
       "name": "Sprites Compute",
       "exampleHourUsd": 0.0604,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://fly.io/pricing/",
       "offersNinjaUrl": "https://offers.ninja/provider/sprites/"
     },
@@ -310,7 +310,7 @@
       "providerName": "Superserve",
       "name": "Superserve default sandbox",
       "exampleHourUsd": 0.0666,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://api.superserve.ai/billing/pricing/public",
       "offersNinjaUrl": "https://offers.ninja/provider/superserve/"
     },
@@ -340,7 +340,7 @@
       "providerName": "Docker",
       "name": "Docker Sandboxes Micro",
       "exampleHourUsd": 0.07,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://www.docker.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/docker/"
     },
@@ -380,7 +380,7 @@
       "providerName": "Together AI",
       "name": "Together Code Sandbox default",
       "exampleHourUsd": 0.0744,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://www.together.ai/pricing#sandbox",
       "offersNinjaUrl": "https://offers.ninja/provider/together/"
     },
@@ -390,7 +390,7 @@
       "providerName": "Modal",
       "name": "Modal Functions (standard)",
       "exampleHourUsd": 0.0791,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://modal.com/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/modal/"
     },
@@ -450,7 +450,7 @@
       "providerName": "Docker",
       "name": "Docker Sandboxes Small",
       "exampleHourUsd": 0.14,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://www.docker.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/docker/"
     },
@@ -470,7 +470,7 @@
       "providerName": "Morph",
       "name": "GitHub Actions Runner Small",
       "exampleHourUsd": 0.15,
-      "verifiedAt": "2026-12-29",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://cloud.morph.so/web/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/morph/"
     },
@@ -490,7 +490,7 @@
       "providerName": "E2B",
       "name": "E2B Sandbox",
       "exampleHourUsd": 0.1656,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://e2b.dev/pricing.md",
       "offersNinjaUrl": "https://offers.ninja/provider/e2b/"
     },
@@ -550,7 +550,7 @@
       "providerName": "Modal",
       "name": "Modal Sandbox (non-preemptible)",
       "exampleHourUsd": 0.238,
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2026-12-31",
       "sourceUrl": "https://modal.com/pricing",
       "offersNinjaUrl": "https://offers.ninja/provider/modal/"
     },
