@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-31",
-  "offers": 1861,
-  "medianUsdMonth": 21.06,
+  "asOf": "2027-01-01",
+  "offers": 1871,
+  "medianUsdMonth": 20.99,
   "rows": [
     {
       "ramGb": 1,
@@ -13,29 +13,29 @@
     {
       "ramGb": 2,
       "medianUsdMonth": 5,
-      "offers": 175,
-      "providers": 63,
+      "offers": 177,
+      "providers": 64,
       "changePct": null
     },
     {
       "ramGb": 4,
-      "medianUsdMonth": 9.52,
-      "offers": 268,
-      "providers": 78,
+      "medianUsdMonth": 9.53,
+      "offers": 271,
+      "providers": 79,
       "changePct": null
     },
     {
       "ramGb": 8,
-      "medianUsdMonth": 15.99,
-      "offers": 291,
-      "providers": 76,
+      "medianUsdMonth": 16,
+      "offers": 294,
+      "providers": 77,
       "changePct": null
     },
     {
       "ramGb": 16,
       "medianUsdMonth": 40,
-      "offers": 271,
-      "providers": 68,
+      "offers": 273,
+      "providers": 69,
       "changePct": null
     },
     {

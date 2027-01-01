@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31",
-  "count": 229,
+  "generatedAt": "2027-01-01",
+  "count": 231,
   "records": [
     {
       "slug": "hetzner",
@@ -2086,6 +2086,24 @@
       ],
       "url": "https://cubicle.sh/",
       "offersNinjaUrl": "https://offers.ninja/provider/cubicle/"
+    },
+    {
+      "slug": "infron",
+      "name": "Infron",
+      "categories": [
+        "inference"
+      ],
+      "url": "https://infron.ai/",
+      "offersNinjaUrl": "https://offers.ninja/provider/infron/"
+    },
+    {
+      "slug": "siliconkiwi",
+      "name": "SiliconKiwi by BTIT",
+      "categories": [
+        "vps"
+      ],
+      "url": "https://siliconkiwi.nz/",
+      "offersNinjaUrl": "https://offers.ninja/provider/siliconkiwi/"
     }
   ]
 }

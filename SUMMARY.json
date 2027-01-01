@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "site": "https://offers.ninja",
   "counts": {
-    "providers": 229,
-    "vps": 1861,
+    "providers": 231,
+    "vps": 1871,
     "dedicated": 351,
     "dedicatedInStock": 297,
     "gpu": 554,
-    "inferenceDeduplicated": 538,
-    "inferenceRawRoutes": 757,
+    "inferenceDeduplicated": 569,
+    "inferenceRawRoutes": 937,
     "sandboxes": 60,
     "codingPlans": 70,
     "freeCredits": 88
   },
   "benchmarks": {
-    "vpsMedianUsdPerGbRam": 2.34,
+    "vpsMedianUsdPerGbRam": 2.33,
     "vpsCheapestMonthlyUsd": 0.44,
     "vpsCheapest4GbMonthlyUsd": 2.22,
     "dedicatedCheapestInStockUsd": 30,

@@ -1,12 +1,14 @@
 # LLM API Inference Pricing Dataset
 
-Updated: **2026-12-31** · **538** deduplicated routes (757 total regional variants) · Full interactive table: [https://offers.ninja/inference/](https://offers.ninja/inference/)
+Updated: **2027-01-01** · **569** deduplicated routes (937 total regional variants) · Full interactive table: [https://offers.ninja/inference/](https://offers.ninja/inference/)
 
 ## Top 25 Lowest Blended-Cost Routes (3:1 Input:Output)
 
 | Model | Provider | Input / 1M | Output / 1M | Cached / 1M | Context | Verified |
 |---|---|---:|---:|---:|---:|---|
+| MiniMax M3.1 Flash | [Infron](https://offers.ninja/provider/infron/) | $0.020 | $0.080 | $0.0020 | 1049K | 2026-12-31 |
 | GLM 5.3 Flash | [Eden AI](https://offers.ninja/provider/eden-ai/) | $0.025 | $0.070 | $0.025 | 1049K | 2026-12-16 |
+| DeepSeek V4.1 Flash 1214 | [Infron](https://offers.ninja/provider/infron/) | $0.020 | $0.090 | $0.0026 | 1049K | 2026-12-31 |
 | GLM 5.3 Flash | [TrustedRouter](https://offers.ninja/provider/trusted-router/) | $0.026 | $0.074 | $0.026 | 1049K | 2026-12-12 |
 | Qwen4 35B A3B | [Darkbloom](https://offers.ninja/provider/darkbloom/) | $0.024 | $0.144 | $0.0012 | 1049K | 2026-12-31 |
 | Gemma 4 26B A4B IT | [Darkbloom](https://offers.ninja/provider/darkbloom/) | $0.033 | $0.121 | $0.0092 | 262K | 2026-12-31 |
@@ -22,14 +24,12 @@ Updated: **2026-12-31** · **538** deduplicated routes (757 total regional varia
 | gpt-oss-120b | [Eden AI](https://offers.ninja/provider/eden-ai/) | $0.030 | $0.170 | $0.0045 | 131K | 2026-12-16 |
 | Qwen4 35B A3B | [PrimeIntellect](https://offers.ninja/provider/primeintellect/) | $0.030 | $0.180 | $0.0015 | 1049K | 2026-12-31 |
 | Qwen4 35B A3B | [Wafer](https://offers.ninja/provider/wafer/) | $0.030 | $0.180 | $0.0030 | 262K | 2026-12-31 |
+| Qwen4 35B A3B | [Infron](https://offers.ninja/provider/infron/) | $0.030 | $0.180 | $0.0015 | 1049K | 2026-12-31 |
 | gpt-oss-120b | [TrustedRouter](https://offers.ninja/provider/trusted-router/) | $0.032 | $0.179 | $0.032 | 131K | 2026-12-12 |
 | gpt-oss-120b | [AkashML](https://offers.ninja/provider/akashml/) | $0.030 | $0.187 | $0.030 | 131K | 2026-12-31 |
 | gpt-oss-120b | [DeepInfra](https://offers.ninja/provider/deepinfra/) | $0.037 | $0.170 | $0.018 | 131K | 2026-12-31 |
+| gpt-oss-120b | [Infron](https://offers.ninja/provider/infron/) | $0.037 | $0.170 | $0.018 | 131K | 2026-12-31 |
 | Gemma 4 26B A4B IT | [TrustedRouter](https://offers.ninja/provider/trusted-router/) | $0.046 | $0.168 | $0.010 | 262K | 2026-12-12 |
 | GLM 5.3 Flash | [Wafer](https://offers.ninja/provider/wafer/) | $0.042 | $0.184 | $0.041 | 1049K | 2026-12-31 |
-| Tencent Hy4 Flash | [OpenRouter](https://offers.ninja/provider/openrouter/) | $0.050 | $0.200 | $0.0030 | 1049K | 2026-12-31 |
-| Gemma 4 26B A4B IT | [OpenRouter](https://offers.ninja/provider/openrouter/) | $0.045 | $0.221 | $0.023 | 262K | 2026-12-31 |
-| Tencent Hy4 Flash | [TrustedRouter](https://offers.ninja/provider/trusted-router/) | $0.053 | $0.211 | $0.010 | 1049K | 2026-12-12 |
-| gpt-oss-120b | [Crusoe](https://offers.ninja/provider/crusoe/) | $0.050 | $0.250 | $0.050 | 131K | 2026-12-31 |
 
 Files: [`offers.csv`](./offers.csv) · [`offers.json`](./offers.json)
