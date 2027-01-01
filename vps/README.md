@@ -1,27 +1,27 @@
 # VPS Pricing Dataset
 
-Updated: **2027-01-01** · **1871** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
+Updated: **2027-01-01** · **1873** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
 
 ## RAM-Tier Medians
 
 | RAM | Median / mo | Offers | Providers |
 |---:|---:|---:|---:|
 | 1 GB | $2.65 | 89 | 38 |
-| 2 GB | $5.00 | 177 | 64 |
-| 4 GB | $9.53 | 271 | 79 |
-| 8 GB | $16.00 | 294 | 77 |
-| 16 GB | $40.00 | 273 | 69 |
-| 32 GB | $79.99 | 153 | 52 |
-| 64 GB | $119.48 | 106 | 34 |
+| 2 GB | $4.99 | 179 | 64 |
+| 4 GB | $9.52 | 273 | 79 |
+| 8 GB | $15.99 | 294 | 77 |
+| 16 GB | $40.00 | 272 | 68 |
+| 32 GB | $74.99 | 152 | 52 |
+| 64 GB | $116.06 | 105 | 34 |
 
 ## Top 25 Lowest-Priced VPS Plans
 
 | Provider | Plan | Monthly USD | $/GB RAM | vCPU | RAM | Storage | Billing | Region |
 |---|---|---:|---:|---:|---:|---:|---|---|
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 256 MB NAT FR | $0.44 | $1.77 | 1 | 0.25 GB | 5 GB | year | global |
-| [Scaleway](https://offers.ninja/provider/scaleway/) | STARDUST1-S | $0.47 | $0.47 | 1 | 1 GB | 0 GB | month | fr-par-1 |
 | [DeluxHost](https://offers.ninja/provider/deluxhost/) | GAMMA Series \| Intel Xeon E5 | $0.49 | $0.97 | 1 | 0.5 GB | 5 GB | year | global |
 | [DeluxHost](https://offers.ninja/provider/deluxhost/) | BETA Series \| Intel Xeon Gold | $0.49 | $0.97 | 1 | 0.5 GB | 5 GB | year | global |
+| [Scaleway](https://offers.ninja/provider/scaleway/) | STARDUST1-S | $0.52 | $0.52 | 1 | 1 GB | 0 GB | month | fr-par-1 |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | FR-NAT-KVM-1024MB | $0.58 | $0.58 | 1 | 1 GB | 10 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 512 MB (SG,JP,HK,SA,SE,PK) | $0.58 | $1.17 | 1 | 0.5 GB | 5 GB | year | global |
 | [Khanwebhost](https://offers.ninja/provider/khanwebhost/) | 512 MB NAT VPS | $0.58 | $1.17 | 1 | 0.5 GB | 5 GB | year | global |
