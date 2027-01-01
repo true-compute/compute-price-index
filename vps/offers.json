@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2027-01-01",
   "source": "https://offers.ninja/vps/",
-  "count": 1873,
+  "count": 1872,
   "records": [
     {
       "id": "khanwebhost-256-mb-nat-fr",
@@ -27832,29 +27832,6 @@
       "availability": null,
       "verifiedAt": "2026-12-31",
       "sourceUrl": "https://x-zoneservers.com/vps-hosting",
-      "offersNinjaUrl": "https://offers.ninja/provider/x-zoneservers/"
-    },
-    {
-      "id": "x-zoneservers-pro-39960c911808-2",
-      "provider": "x-zoneservers",
-      "providerName": "x-zoneservers",
-      "name": "Pro",
-      "monthlyUsd": 31.76,
-      "perGbRamUsd": 1.32,
-      "billingUnit": "month",
-      "nativeAmount": 30,
-      "currency": "EUR",
-      "vcpu": 6,
-      "ramGb": 24,
-      "storageGb": 100,
-      "storageType": "SSD",
-      "cpuModel": null,
-      "ramType": null,
-      "transferTb": null,
-      "region": "global",
-      "availability": null,
-      "verifiedAt": "2026-12-30",
-      "sourceUrl": "https://x-zoneservers.com/",
       "offersNinjaUrl": "https://offers.ninja/provider/x-zoneservers/"
     },
     {
