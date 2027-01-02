@@ -1523,8 +1523,7 @@ servitro-virtual-8-annual,servitro,Virtual-8,58.67,0.92,year,704,USD,8,64,300,ss
 myhbd-rdp-server-5-annual,myhbd,RDP-server-5,58.97,3.69,year,668.49,EUR,8,16,180,nvme,,,global,,2027-01-02,https://offers.ninja/provider/myhbd/
 myhbd-managed-vps-5-annual,myhbd,Managed-VPS-5,58.97,3.69,year,668.49,EUR,6,16,180,nvme,,,global,,2027-01-02,https://offers.ninja/provider/myhbd/
 solidvps-ryzen-ai-inference-plus,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,150,NVMe,AMD Ryzen,9,global,,2026-12-25,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-inference-plus-ca9641a1c7be,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,20,global,,2026-12-31,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-inference-plus-ca9641a1c7be-2,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,,global,,2027-01-02,https://offers.ninja/provider/solidvps/
+solidvps-ryzen-ai-inference-plus-ca9641a1c7be-2,solidvps,Ryzen AI Inference Plus,59,3.69,month,59,USD,8,16,200,NVMe,AMD Ryzen,20,global,,2027-01-02,https://offers.ninja/provider/solidvps/
 cherry-g1-4-24gb-100nv-arm64-ded-quarterly,cherry-servers,Cloud ARM VDS 4,59.33,2.47,month,56.05,EUR,4,24,100,nvme,4 x AmpereONE A192-32X,10,lt,,2027-01-02,https://offers.ninja/provider/cherry-servers/
 cherry-g2-4-16gb-100nv-ded-quarterly,cherry-servers,Cloud VDS 2 (Gen 2),59.33,3.71,month,56.05,EUR,2,16,100,nvme,2 x AMD EPYC 9354P,3,global,,2027-01-02,https://offers.ninja/provider/cherry-servers/
 netcup-vps8000,netcup,VPS 8000 G12.5,59.69,0.93,month,56.39,EUR,16,64,1024,ssd,,,eu,,2027-01-02,https://offers.ninja/provider/netcup/
@@ -1666,8 +1665,7 @@ cherry-g1-12-48gb-300nv-ded-annual,cherry-servers,Cloud VDS 6,98.07,2.04,year,11
 cherry-p1-8-32gb-200nv-ded-annual,cherry-servers,Premium VDS 4,98.07,3.06,year,1111.8,EUR,4,32,200,nvme,4x AMD EPYC 9554P,10,global,,2027-01-02,https://offers.ninja/provider/cherry-servers/
 d4networks-business-32g-8c,d4networks,Business+,99,3.09,month,99,USD,8,32,480,NVMe,,,us,,2026-11-25,https://offers.ninja/provider/d4networks/
 solidvps-ryzen-ai-large-model,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,200,NVMe,AMD Ryzen,12,global,,2026-12-25,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-large-model-0acdf2c1d11c,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,30,global,,2026-12-31,https://offers.ninja/provider/solidvps/
-solidvps-ryzen-ai-large-model-0acdf2c1d11c-2,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,,global,,2027-01-02,https://offers.ninja/provider/solidvps/
+solidvps-ryzen-ai-large-model-0acdf2c1d11c-2,solidvps,Ryzen AI Large Model,99,3.09,month,99,USD,12,32,400,NVMe,AMD Ryzen,30,global,,2027-01-02,https://offers.ninja/provider/solidvps/
 cherry-g2-8-32gb-200nv-ded-quarterly,cherry-servers,Cloud VDS 4 (Gen 2),99.55,3.11,month,94.05,EUR,4,32,200,nvme,4 x AMD EPYC 9354P,3,global,,2027-01-02,https://offers.ninja/provider/cherry-servers/
 solidvps-flex-business,solidvps,Flex Business,100,3.13,month,100,USD,32,32,400,NVMe,,35,global,,2026-11-24,https://offers.ninja/provider/solidvps/
 hostnoc-deepseek-simple-workloads,hostnoc,DeepSeek Simple Workloads,100,3.13,month,100,USD,8,32,240,nvme,,,global,,2026-12-27,https://offers.ninja/provider/hostnoc/

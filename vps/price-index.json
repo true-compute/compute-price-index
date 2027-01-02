@@ -1,7 +1,7 @@
 {
   "asOf": "2027-01-02",
-  "offers": 1891,
-  "medianUsdMonth": 20.83,
+  "offers": 1889,
+  "medianUsdMonth": 20.82,
   "rows": [
     {
       "ramGb": 1,
@@ -34,14 +34,14 @@
     {
       "ramGb": 16,
       "medianUsdMonth": 40,
-      "offers": 275,
+      "offers": 274,
       "providers": 69,
       "changePct": null
     },
     {
       "ramGb": 32,
-      "medianUsdMonth": 74.99,
-      "offers": 154,
+      "medianUsdMonth": 69.99,
+      "offers": 153,
       "providers": 52,
       "changePct": null
     },

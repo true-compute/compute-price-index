@@ -1,6 +1,6 @@
 # VPS Pricing Dataset
 
-Updated: **2027-01-02** · **1891** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
+Updated: **2027-01-02** · **1889** verified rankable plans · Full interactive table: [https://offers.ninja/vps/](https://offers.ninja/vps/)
 
 ## RAM-Tier Medians
 
@@ -10,8 +10,8 @@ Updated: **2027-01-02** · **1891** verified rankable plans · Full interactive 
 | 2 GB | $4.99 | 181 | 65 |
 | 4 GB | $9.47 | 274 | 79 |
 | 8 GB | $15.99 | 296 | 78 |
-| 16 GB | $40.00 | 275 | 69 |
-| 32 GB | $74.99 | 154 | 52 |
+| 16 GB | $40.00 | 274 | 69 |
+| 32 GB | $69.99 | 153 | 52 |
 | 64 GB | $114.03 | 106 | 34 |
 
 ## Top 25 Lowest-Priced VPS Plans

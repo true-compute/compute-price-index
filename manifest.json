@@ -4,9 +4,9 @@
   "site": "https://offers.ninja",
   "counts": {
     "providers": 231,
-    "vps": 1891,
-    "dedicated": 347,
-    "dedicatedInStock": 293,
+    "vps": 1889,
+    "dedicated": 354,
+    "dedicatedInStock": 301,
     "gpu": 560,
     "inferenceDeduplicated": 564,
     "inferenceRawRoutes": 932,
