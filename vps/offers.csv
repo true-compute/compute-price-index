@@ -17,7 +17,7 @@ khanwebhost-hongkong-512mb-nat,khanwebhost,HongKong 512MB NAT,0.75,1.5,year,8.99
 khanwebhost-nl-512mb-nat,khanwebhost,NL 512MB NAT,0.75,1.5,year,8.99,USD,1,0.5,5,SSD,,1,global,,2026-12-31,https://offers.ninja/provider/khanwebhost/
 khanwebhost-se-512mb-nat,khanwebhost,SE 512MB NAT,0.75,1.5,year,8.99,USD,1,0.5,5,SSD,,1,global,,2026-12-31,https://offers.ninja/provider/khanwebhost/
 centrixnodes-let-ipv6-512mb-252,centrixnodes,LET-IPv6 512MB,0.75,1.5,month,0.75,USD,1,0.5,15,ssd,,30,global,,2027-01-02,https://offers.ninja/provider/centrixnodes/
-softshellweb-lxc-ipv6-only,softshellweb,LXC IPv6 Only,0.83,0.83,year,9.95,USD,1,1,15,ssd,Intel Xeon Gold 6138,0.75,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-ipv6-only,softshellweb,LXC IPv6 Only,0.83,0.83,year,9.95,USD,1,1,15,ssd,Intel Xeon Gold 6138,0.75,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 smokyhosts-vps-1-triennially,smokyhosts,vps.1,0.83,0.83,year,9.983333333333333,USD,1,1,10,ssd,,0.8,global,,2027-01-02,https://offers.ninja/provider/smokyhosts/
 khanwebhost-ca-nat-kvm-1024mb,khanwebhost,CA-NAT-KVM-1024MB,0.83,0.83,year,9.99,USD,1,1,7,NVME,,,global,,2027-01-02,https://offers.ninja/provider/khanwebhost/
 khanwebhost-france-1024mb,khanwebhost,France 1024MB,0.83,0.83,year,9.99,USD,1,1,10,SSD,,,global,,2027-01-02,https://offers.ninja/provider/khanwebhost/
@@ -39,7 +39,7 @@ centrixnodes-let-1g-246,centrixnodes,LET-1G,1.25,1.25,year,15,USD,1,1,30,ssd,,30
 khanwebhost-redditch-uk-2gb-kvm,khanwebhost,Redditch UK 2GB KVM,1.33,0.67,year,16,USD,1,2,16,SSD,,1,global,,2027-01-02,https://offers.ninja/provider/khanwebhost/
 smokyhosts-vps-3-triennially,smokyhosts,vps.3,1.39,0.46,year,16.650000000000002,USD,2,3,20,ssd,,1,global,,2027-01-02,https://offers.ninja/provider/smokyhosts/
 smokyhosts-iday-vps-2-triennially,smokyhosts,IDay vps.2,1.39,0.69,year,16.650000000000002,USD,1,2,20,ssd,,1,global,limited,2027-01-02,https://offers.ninja/provider/smokyhosts/
-softshellweb-lxc-one,softshellweb,LXC One,1.5,1.5,year,17.95,USD,1,1,20,ssd,Intel Xeon Gold 6138,1.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-one,softshellweb,LXC One,1.5,1.5,year,17.95,USD,1,1,20,ssd,Intel Xeon Gold 6138,1.5,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 serverhost-2-gb-linux-kvm,serverhost,2 GB Linux KVM,1.5,0.75,year,17.99,USD,1,2,30,NVMe,Intel Xeon,,global,limited,2027-01-02,https://offers.ninja/provider/serverhost/
 hosteons-kvm512-vps,hosteons,KVM512 VPS,1.5,3,year,18,USD,1,0.5,10,SSD,,,global,,2027-01-02,https://offers.ninja/provider/hosteons/
 centrixnodes-let-1g-239,centrixnodes,LET-1G,1.5,1.5,month,1.5,USD,1,1,30,ssd,,30,global,,2027-01-02,https://offers.ninja/provider/centrixnodes/
@@ -59,7 +59,7 @@ datapasa-vps-1,datapasa,VPS-1,1.99,1.99,month,1.99,USD,1,1,16,ssd,,1,de,in_stock
 datapasa-vps-1-gb-2b6e171f,datapasa,VPS-1,1.99,1.99,month,1.99,USD,1,1,16,ssd,,1,gb,in_stock,2027-01-02,https://offers.ninja/provider/datapasa/
 privatebyte-nano,privatebyte,Nano,1.99,3.98,month,1.99,USD,1,0.5,10,SSD,,,global,,2026-12-29,https://offers.ninja/provider/privatebyte/
 privatebyte-nano-c3faf47d31e7-2,privatebyte,Nano,1.99,3.98,month,1.99,USD,1,0.5,10,SSD,,,global,,2027-01-02,https://offers.ninja/provider/privatebyte/
-softshellweb-lxc-two,softshellweb,LXC Two,2.08,1.04,year,24.95,USD,2,2,30,ssd,Intel Xeon Gold 6138,2.5,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-two,softshellweb,LXC Two,2.08,1.04,year,24.95,USD,2,2,30,ssd,Intel Xeon Gold 6138,2.5,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 dedirock-dedirock-high-ram-vps-ny-core,dedirock,DediRock High-RAM VPS NY Core,2.08,0.26,year,24.99,USD,1,8,20,hdd,,2,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 centrixnodes-let-2g-248,centrixnodes,LET-2G,2.08,1.04,year,25,USD,2,2,60,ssd,,30,global,,2027-01-02,https://offers.ninja/provider/centrixnodes/
 vpsnerds-pixel-annual,vpsnerds,Pixel,2.08,2.08,year,25,USD,1,1,25,ssd,,,global,,2027-01-02,https://offers.ninja/provider/vpsnerds/
@@ -164,7 +164,7 @@ hostup-vps-nano,hostup,VPS Nano,3.7,1.85,month,3.5,EUR,1,2,25,nvme,,1,se,,2026-1
 novacloudhosting-xeon-nova-205dbc63ca88,novacloudhosting,XEON Nova,3.7,0.46,month,3.5,EUR,2,8,40,NVMe SSD,Intel Xeon v4,,global,,2026-12-22,https://offers.ninja/provider/novacloudhosting/
 novacloudhosting-entry-xeon-nova-d04f77c8110f,novacloudhosting,Entry XEON Nova,3.7,0.46,month,3.5,EUR,2,8,40,NVMe SSD,Intel Xeon E5-2697v4/2699v4,,global,,2027-01-02,https://offers.ninja/provider/novacloudhosting/
 hostup-vps-nano-9d03e5f7d279-2,hostup,VPS Nano,3.7,1.85,month,3.5,EUR,1,2,25,NVMe,AMD EPYC,1,global,,2027-01-02,https://offers.ninja/provider/hostup/
-softshellweb-lxc-three,softshellweb,LXC Three,3.75,0.94,year,44.95,USD,3,4,60,ssd,Intel Xeon Gold 6138,4,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-three,softshellweb,LXC Three,3.75,0.94,year,44.95,USD,3,4,60,ssd,Intel Xeon Gold 6138,4,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 dedirock-i9-vps-ny-plus,dedirock,i9 VPS NY Plus,3.75,1.25,year,44.99,USD,1,3,40,nvme,,4,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 noez-vps-1-lxc-hdd,noez,VPS 1 LXC HDD,3.78,1.89,month,3.57,EUR,1,2,40,HDD,3.5 - 3.8 GHz,,global,,2026-11-24,https://offers.ninja/provider/noez/
 nexonhost-nexonhost-srl-romania-founded-2015-nex1,nexonhost-nexonhost-srl-romania-founded-2015,NEX1,3.8,1.9,month,3.59,EUR,1,2,40,SSD,,4,Romania,,2027-01-02,https://offers.ninja/provider/nexonhost-nexonhost-srl-romania-founded-2015/
@@ -434,7 +434,7 @@ phylex-rzx1,phylex,RZX 1,7.41,1.85,month,7,EUR,1,4,30,NVMe,AMD Ryzen 9 9950X,,Gl
 vm6-uk-fx-2g-annual,vm6,UK FX 2G,7.41,3.71,year,70,GBP,2,2,50,nvme,,,gb,,2027-01-02,https://offers.ninja/provider/vm6/
 vpsnerds-inferno-annual,vpsnerds,Inferno,7.42,1.85,year,89,USD,2,4,100,nvme,,,global,,2027-01-02,https://offers.ninja/provider/vpsnerds/
 centrixnodes-let-8g-242,centrixnodes,LET-8G,7.49,0.94,month,7.49,USD,4,8,160,ssd,,30,global,,2027-01-02,https://offers.ninja/provider/centrixnodes/
-softshellweb-lxc-four,softshellweb,LXC Four,7.5,0.94,year,89.95,USD,4,8,100,ssd,Intel Xeon Gold 6138,6,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-four,softshellweb,LXC Four,7.5,0.94,year,89.95,USD,4,8,100,ssd,Intel Xeon Gold 6138,6,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 dedirock-dedirock-high-ram-vps-ny-power,dedirock,DediRock High-RAM VPS NY Power,7.5,0.23,year,89.99,USD,2,32,50,hdd,,4,us,,2026-11-29,https://offers.ninja/provider/dedirock/
 hostodo-epyc-8g3c128gn-year,hostodo,EPYC-8G3C128GN,7.5,0.94,year,90,USD,3,8,128,NVMe,,6.144,global,,2026-11-27,https://offers.ninja/provider/hostodo/
 cloudblast-vma31,cloudblast,VMA31,7.62,1.27,month,7.2,EUR,3,6,40,NVMe,AMD EPYC 7C13,5,global,,2027-01-02,https://offers.ninja/provider/cloudblast/
@@ -700,7 +700,7 @@ netzdachs-badger-of-theseus-annual,netzdachs,Badger of Theseus,13.01,0.54,year,1
 vpspioneer-cloud-vps-m-annual,vpspioneer,Cloud VPS M,13.25,1.66,year,159,USD,4,8,75,nvme,,,global,,2027-01-02,https://offers.ninja/provider/vpspioneer/
 vpspioneer-ai-agent-vps-m-annual,vpspioneer,AI Agent VPS M,13.33,1.67,year,159.9,USD,4,8,75,nvme,,,global,,2027-01-02,https://offers.ninja/provider/vpspioneer/
 airnode-vps-4-semiannually,airnode,VPS-4,13.33,1.67,month,12.591666666666667,EUR,3,8,75,ssd,,,global,limited,2027-01-02,https://offers.ninja/provider/airnode/
-softshellweb-lxc-five,softshellweb,LXC Five,13.33,0.83,year,159.95,USD,6,16,200,ssd,Intel Xeon Gold 6138,10,global,,2026-12-26,https://offers.ninja/provider/softshellweb/
+softshellweb-lxc-five,softshellweb,LXC Five,13.33,0.83,year,159.95,USD,6,16,200,ssd,Intel Xeon Gold 6138,10,global,,2027-01-02,https://offers.ninja/provider/softshellweb/
 centrixnodes-budget-vps-developer-78-quarterly,centrixnodes,BUDGET-VPS-DEVELOPER,13.33,1.67,month,13.333333333333334,USD,2,8,65,ssd,,,gb,,2027-01-02,https://offers.ninja/provider/centrixnodes/
 myhbd-nl-2-semiannually,myhbd,NL 2,13.34,0.83,month,12.6,EUR,4,16,100,nvme,,6,nl,,2027-01-02,https://offers.ninja/provider/myhbd/
 siliconkiwi-kiwi-zoom,siliconkiwi,Kiwi Zoom,13.35,3.34,month,25,NZD,8,4,80,ssd,,4,nz,,2026-12-31,https://offers.ninja/provider/siliconkiwi/
