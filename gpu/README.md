@@ -1,6 +1,6 @@
 # Cloud GPU Pricing Dataset
 
-Updated: **2027-01-01** · **560** verified GPU routes · Full interactive table: [https://offers.ninja/gpu/](https://offers.ninja/gpu/)
+Updated: **2027-01-02** · **560** verified GPU routes · Full interactive table: [https://offers.ninja/gpu/](https://offers.ninja/gpu/)
 
 ## Cheapest Verified Hourly Rates (Popular Models)
 

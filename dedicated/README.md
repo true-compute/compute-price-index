@@ -1,6 +1,6 @@
 # Dedicated Servers & Bare Metal Pricing Dataset
 
-Updated: **2027-01-01** · **354** verified bare-metal servers (**302** in stock / limited) · Live table: [https://offers.ninja/dedicated/](https://offers.ninja/dedicated/)
+Updated: **2027-01-02** · **354** verified bare-metal servers (**302** in stock / limited) · Live table: [https://offers.ninja/dedicated/](https://offers.ninja/dedicated/)
 
 ## Top 25 Lowest-Priced In-Stock Dedicated Servers
 
